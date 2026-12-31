@@ -7,6 +7,7 @@ import type { ReactNode } from 'react'
 import { LANGS, dirOf, getDict, isLang } from '@/i18n'
 import { I18n } from '@/components/I18n'
 import { Boot } from '@/components/Boot'
+import { SITE } from '@/lib/site'
 
 type P = { params: Promise<{ lang: string }> }
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }))
@@ -17,11 +18,12 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!isLang(lang)) return {}
   const d = await getDict(lang)
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+    metadataBase: new URL(SITE),
     title: { default: `FreePrep. ${d.tagline}`, template: '%s | FreePrep' },
     description: d['home.lead'],
     alternates: { languages: Object.fromEntries(LANGS.map((l) => [l, `/${l}`])) },
-    openGraph: { title: 'FreePrep', description: d['home.lead'], type: 'website' },
+    openGraph: { title: 'FreePrep', description: d['home.lead'], type: 'website', locale: lang },
+    twitter: { card: 'summary_large_image' },
   }
 }
 

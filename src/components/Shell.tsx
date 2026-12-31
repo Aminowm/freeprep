@@ -26,7 +26,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <div style={{ marginTop: 'auto' }}><Settings /></div>
       </aside>
       <header className="topbar">{brand}<LangSelect compact /></header>
-      <main className="main" id="main" tabIndex={-1} style={{ outline: 'none' }}><div className="page">{children}</div></main>
+      <main className="main" id="main" tabIndex={-1} style={{ outline: 'none' }}><div className="page">{children}</div><footer className="foot small muted">{t('legal')}</footer></main>
       <nav className="tabbar" aria-label={t('nav.menu')}>
         {TABS.map(item)}
         <button type="button" onClick={() => menu.current?.showModal()}><Icon name="more" />{t('nav.more')}</button>

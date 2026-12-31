@@ -37,6 +37,7 @@ Reintentar
 Esta página no existe
 Puede que la dirección tenga un error. Tu progreso está a salvo.
 Ir a la página de estudio
+FreePrep es un proyecto independiente y gratuito. No tiene relación con las entidades que organizan los exámenes. Los nombres de los exámenes pertenecen a sus propietarios.
 # home
 Tu carta de admisión espera a ser enviada
 Elige dónde quieres estudiar, escoge cinco cursos y empieza hoy. Gratis, sin anuncios y en diez idiomas.
@@ -184,7 +185,7 @@ Preguntas en esta serie
 {n} preguntas coinciden
 Ninguna pregunta coincide. Cambia los filtros.
 Empezar la serie
-Bancos de preguntas oficiales
+Bancos de preguntas en otros sitios
 Las preguntas del simulacro aparecen aquí después de que lo hagas.
 # mock
 Simulacros

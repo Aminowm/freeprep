@@ -17,24 +17,58 @@ export async function signIn(lang: string) {
   const s = await supabase()
   return s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${location.origin}/${lang}/account` } })
 }
+/** The progress stays in the account. The copy in this browser goes, so the next person here starts clean. */
 export async function signOut() {
-  await push()
+  const saved = await push()
   await (await supabase()).auth.signOut()
+  if (saved) { useStore.getState().replace(emptyProgress); localStorage.removeItem(OWNER) }
 }
 
-async function pull(user: User) {
-  const s = await supabase()
-  const { data, error } = await s.from('user_state').select('data').eq('user_id', user.id).maybeSingle()
-  if (error) return useAccount.setState({ state: 'error' })
-  if (data?.data) useStore.getState().replace(mergeProgress({ ...emptyProgress, ...(data.data as Progress) }, snapshot()))
-  await push()
+/** Whose progress is in this browser. */
+const OWNER = 'freeprep-owner'
+/** Time of the last change already seen in the account. A later one came from another device. */
+let synced = 0
+
+async function read(user: User): Promise<Progress | null> {
+  const { data, error } = await (await supabase()).from('user_state').select('data').eq('user_id', user.id).maybeSingle()
+  if (error) throw error
+  return data ? { ...emptyProgress, ...(data.data as Progress) } : null
 }
+
+/** First load after signing in. Until it succeeds nothing is written to the account. */
+async function pull(user: User) {
+  try {
+    const saved = await read(user)
+    const owner = localStorage.getItem(OWNER)
+    const other = owner !== null && owner !== user.id
+    if (other) useStore.getState().replace(saved ?? emptyProgress)
+    else if (saved) useStore.getState().replace(mergeProgress(saved, snapshot()))
+    localStorage.setItem(OWNER, user.id)
+    synced = saved?.at ?? 0
+    return await push()
+  } catch {
+    useAccount.setState({ state: 'error' })
+    return false
+  }
+}
+
 async function push() {
   const { user } = useAccount.getState()
-  if (!user) return
+  if (!user) return false
   useAccount.setState({ state: 'saving' })
-  const { error } = await (await supabase()).from('user_state').upsert({ user_id: user.id, data: snapshot(), updated_at: new Date().toISOString() })
-  useAccount.setState({ state: error ? 'error' : 'saved' })
+  try {
+    const saved = await read(user)
+    if (saved && saved.at > synced) useStore.getState().replace(mergeProgress(saved, snapshot()))
+    const now = snapshot()
+    const { error } = await (await supabase()).from('user_state').upsert({ user_id: user.id, data: now, updated_at: new Date().toISOString() })
+    if (error) throw error
+    synced = now.at
+    useAccount.setState({ state: 'saved' })
+    return true
+  } catch {
+    useAccount.setState({ state: 'error' })
+    return false
+  }
 }
 
 export function startSync() {
@@ -42,22 +76,29 @@ export function startSync() {
   let timer: ReturnType<typeof setTimeout>
   let ready = false
   let stopAuth = () => {}
-  const stopStore = useStore.subscribe((a, b) => {
-    if (!ready || a.at === b.at) return
+  const later = () => {
     clearTimeout(timer)
-    timer = setTimeout(() => void push(), 2500)
+    timer = setTimeout(() => void sync(), 2500)
+  }
+  const sync = async () => {
+    const { user } = useAccount.getState()
+    if (user) ready = ready ? (await push(), true) : await pull(user)
+  }
+  const stopStore = useStore.subscribe((a, b) => {
+    if (a.at > synced && a.at !== b.at && useAccount.getState().user) later()
   })
+  window.addEventListener('online', later)
   void supabase().then((s) => {
     const { data } = s.auth.onAuthStateChange((_e, session) => {
       const user = session?.user ?? null
       const before = useAccount.getState().user
       useAccount.setState({ user })
-      if (user && user.id !== before?.id) setTimeout(() => void pull(user).then(() => { ready = true }), 0)
-      if (!user) { ready = false; useAccount.setState({ state: 'idle' }) }
+      if (user && user.id !== before?.id) { ready = false; setTimeout(() => void sync(), 0) }
+      if (!user) { ready = false; clearTimeout(timer); useAccount.setState({ state: 'idle' }) }
     })
     stopAuth = () => data.subscription.unsubscribe()
   })
-  return () => { clearTimeout(timer); stopStore(); stopAuth() }
+  return () => { clearTimeout(timer); window.removeEventListener('online', later); stopStore(); stopAuth() }
 }
 
 /** Removes the saved copy from the account. The local copy is cleared by the page. */

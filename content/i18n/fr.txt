@@ -37,6 +37,7 @@ Réessayer
 Cette page n’existe pas
 L’adresse contient peut-être une erreur. Votre progression est conservée.
 Aller à la page d’étude
+FreePrep est un projet indépendant et gratuit. Il n’est pas lié aux organisateurs des examens. Les noms des examens appartiennent à leurs propriétaires.
 # home
 Votre lettre d’admission attend d’être envoyée
 Choisissez où vous voulez étudier, prenez cinq cours et commencez aujourd’hui. Gratuit, sans publicité, en dix langues.
@@ -184,7 +185,7 @@ Questions dans la série
 {n} questions correspondent
 Aucune question ne correspond. Modifiez les filtres.
 Commencer la série
-Banques de questions officielles
+Banques de questions sur d’autres sites
 Les questions de l’examen blanc s’affichent ici une fois que vous l’avez passé.
 # mock
 Examens blancs

@@ -70,10 +70,10 @@ export async function POST(req: Request) {
   const client = new Anthropic()
   const stream = client.beta.messages.stream({
     model: model(),
-    max_tokens: 3000,
+    max_tokens: 6000,
     output_config: { effort: 'low' },
-    betas: ['server-side-fallback-2026-07-01'],
-    fallbacks: 'default',
+    // If a safety filter stops a harmless question, another model answers. The Haiku family has no such fallback.
+    ...(model().includes('haiku') ? {} : { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const }),
     system: [
       { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
       { type: 'text', text: `Reply in ${names[body.lang]}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<results>\n${body.brief.replace(/<\/?results>/g, '')}\n</results>` },
