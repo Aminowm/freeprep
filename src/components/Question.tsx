@@ -11,7 +11,7 @@ const KEYS = 'ABCDEFGHIJ'
 
 export function PassageView({ p, lang, exam }: { p: Passage; lang: string; exam?: boolean }) {
   return (
-    <section className="passage stack" lang={lang}>
+    <section className="passage stack" lang={lang} dir="ltr">
       {p.title && <h2>{p.title}</h2>}
       {p.audio && <Audio lines={p.audio} lang={lang === 'ko' ? 'ko' : 'en'} exam={exam} />}
       {p.text && <Rich text={p.text} />}
@@ -36,9 +36,9 @@ export function QuestionView({ q, lang, value, onChange, shown }: { q: Question;
     const multi = q.k === 'multi'
     const sel = multi ? ((value as number[]) ?? []) : []
     return (
-      <div className="q">
+      <div className="q" dir="ltr">
         {stem}
-        {multi && <p className="small muted">{t('q.multi')}</p>}
+        {multi && <p className="small muted" dir="auto">{t('q.multi')}</p>}
         <div className="opts" role={multi ? 'group' : 'radiogroup'} aria-labelledby={id} lang={lang}>
           {q.c.map((c, i) => {
             const on = multi ? sel.includes(i) : value === i
@@ -58,9 +58,9 @@ export function QuestionView({ q, lang, value, onChange, shown }: { q: Question;
   if (q.k === 'match') {
     const got = (value as number[]) ?? q.l.map(() => -1)
     return (
-      <div className="q">
+      <div className="q" dir="ltr">
         {stem}
-        <p className="small muted">{t('q.match')}</p>
+        <p className="small muted" dir="auto">{t('q.match')}</p>
         <ul className="stack" lang={lang}>
           {q.l.map((l, i) => (
             <li key={i} className="stack" style={{ gap: '0.5rem' }}>
@@ -78,9 +78,9 @@ export function QuestionView({ q, lang, value, onChange, shown }: { q: Question;
       </div>
     )
   }
-  if (q.k === 'open') return <div className="q">{stem}</div>
+  if (q.k === 'open') return <div className="q" dir="ltr">{stem}</div>
   return (
-    <div className="q">
+    <div className="q" dir="ltr">
       {stem}
       <input className="input" style={{ maxWidth: '22rem' }} aria-labelledby={id} lang={lang} dir="ltr" placeholder={t('q.type')} autoComplete="off" autoCapitalize="off" spellCheck={false} inputMode={q.k === 'num' ? 'text' : undefined} disabled={shown} value={(value as string) ?? ''} onChange={(e) => onChange(e.target.value)} />
     </div>

@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "content": "python3 content/build.py",
+    "content": "python3 content/build.py && python3 content/career.py && python3 content/library.py && python3 content/i18n.py",
     "videos": "node scripts/videos.mjs",
     "typecheck": "tsc --noEmit",
     "check": "tsc --noEmit && node scripts/check.mjs"

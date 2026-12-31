@@ -1,6 +1,6 @@
 import library from '@/data/library.json'
 import videos from '@/data/videos.json'
-import { topicName, trackName } from './catalog'
+import { byId, topicName, trackName } from './catalog'
 import type { Exam } from './types'
 
 export type Resource = {
@@ -17,12 +17,15 @@ export type Resource = {
 export type VideoRef = { id: string; title: string; by: string; lang: string }
 
 export const resources = library as Resource[]
+export const tracksOf = (r: Resource) => [...new Set(r.for.map((f) => byId[f]?.track ?? f))]
 const order = { official: 0, practice: 1, video: 2, text: 3, tool: 4, info: 5 }
-/** Materials for one course: those made for it first, then those for the whole exam. */
-export const linksFor = (e: Exam) => {
+/** Materials for one course: those made for it first, then those for the whole exam.
+    After the official ones, materials in the reader's language come first. */
+export const linksFor = (e: Exam, lang = 'en') => {
   const own = resources.filter((r) => r.for.includes(e.id))
   const track = resources.filter((r) => r.for.includes(e.track) && !own.includes(r))
-  const sort = (a: Resource, b: Resource) => order[a.type] - order[b.type]
+  const rank = (r: Resource) => (r.type === 'official' ? 0 : lang !== 'en' && r.lang === lang ? 1 : 2 + order[r.type])
+  const sort = (a: Resource, b: Resource) => rank(a) - rank(b)
   return [...own.sort(sort), ...track.sort(sort)]
 }
 

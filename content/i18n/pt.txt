@@ -1,0 +1,310 @@
+# common
+Preparação gratuita para os exames que levam você ao exterior
+Estudo
+Cursos
+Banco de questões
+Simulados
+Resultados
+Orientador
+Teste de profissão
+Biblioteca
+Conta
+Mais
+Menu principal
+Ir para o conteúdo
+Idioma
+Tema
+Como no aparelho
+Claro
+Escuro
+Fechar
+Voltar
+Avançar
+Salvar
+Cancelar
+Começar
+Continuar
+Remover
+Adicionar
+Tudo
+Buscar
+{n} min
+{n} questões
+{a} de {b}
+Carregando…
+Esta parte não carregou. Verifique a conexão e tente de novo.
+Tentar de novo
+Esta página não existe
+Pode haver um erro no endereço. Seu progresso está salvo.
+Ir para a página de estudo
+# home
+Sua carta de admissão está pronta para ser enviada
+Escolha onde quer estudar, pegue cinco cursos e comece hoje. Grátis, sem anúncios, em dez idiomas.
+Ir para meus cursos
+Ir direto para os cursos
+Para onde vai a carta?
+Vamos sugerir os exames que as universidades de lá costumam pedir.
+Universidade dos sonhos (opcional)
+Por exemplo, KAIST
+Ano em que quer começar
+Quais exames você vai fazer?
+Cada exame é um portão no caminho. Escolha um ou vários. Dá para mudar depois.
+Escolha cinco cursos
+Cada curso é um selo. Sem selos, a carta não parte.
+{n} de 5 selos
+Você já tem cinco. Remova um para adicionar outro.
+Um teste rápido no ar
+Seis perguntas curtas dos seus cursos. Elas mostram por onde começar. Não vale nota.
+Os cursos escolhidos ainda não têm questões neste site, então você pode seguir em frente.
+{n} de {m} certas. Já colocamos isso no seu plano.
+A carta chegou. Agora falta merecer a resposta.
+Seu primeiro passo está pronto.
+Escolha pelo menos um curso e o primeiro passo aparece aqui.
+Começar por este tema
+Prezada comissão de admissão,
+Eu gostaria de estudar em
+Feito para estudantes. Sempre grátis e sem anúncios.
+# dest
+EUA
+China
+Coreia do Sul
+Reino Unido
+Cazaquistão
+União Europeia
+Japão
+Canadá
+# learn
+Estudo
+Próximo passo
+Houve erros aqui. Reveja o tema mais uma vez.
+O próximo tema novo deste curso.
+Resolva questões misturadas para dominar o tema.
+Meus cinco cursos
+Trocar cursos
+Ainda não há cursos
+Escolha até cinco. Eles estarão nesta página sempre que você voltar.
+Escolher cursos
+Esta semana
+{n} de {goal} questões
+Questões por semana
+A meta da semana foi cumprida. O resto é bônus.
+Dias até o exame
+{n} dias
+Hoje
+Definir a data do exame
+Vale rever
+Responda algumas questões dos seus cursos e os temas fracos aparecem aqui.
+{n}% dominado
+Lugar livre
+# courses
+Cursos
+Os seus cinco ficam no topo. Todos os outros estão abaixo, e você pode trocar quando quiser.
+Buscar por exame ou tema
+Curso completo
+Resumos, questões próprias e simulado com tempo
+Temas e vídeos
+Plano de temas, vídeos e materiais oficiais
+Qual curso trocar por “{name}”?
+Nada encontrado. Tente uma palavra mais curta.
+Exames: {n}
+# course
+Temas
+Materiais oficiais
+As provas reais pertencem aos seus autores, por isso colocamos links. Depois anote sua nota, e ela entra nos resultados.
+Adicionar aos meus cursos
+Nos meus cursos
+Simulado
+{q} questões, {m} minutos, no formato do exame.
+Fazer o simulado
+Formato do exame
+{q} questões, {m} minutos
+Anotar minha nota
+{a} de {b} temas seguros ou dominados
+# level
+Não iniciado
+Iniciado
+Conhecido
+Seguro
+Dominado
+Conhecido: 70% certas. Seguro: 85% em pelo menos 5 respostas. Dominado: certo também em um simulado.
+# topic
+Vídeo
+Canal: {name}
+Mais vídeos no YouTube
+Ainda não escolhemos um vídeo para este tema.
+Resumo
+Ainda não há resumo deste tema. O vídeo e os materiais oficiais explicam o assunto.
+Exemplo
+Atenção
+Prática
+Ainda não há questões deste tema no site. Use os materiais oficiais.
+Aprendi este tema
+Aprendido
+Próximo tema
+Perguntar ao orientador
+# q
+Conferir
+Certo
+Ainda não
+Certo em parte
+Resposta: {a}
+Próxima questão
+Concluir
+Escreva sua resposta
+Pode haver mais de uma resposta certa
+Escolha o par de cada linha
+Ouvir
+Parar
+Mostrar o texto
+Seu navegador não tem voz para este idioma, por isso mostramos o texto.
+Ver uma resposta modelo
+Confira você mesmo
+Salvar minha conferência
+Escreva sua resposta aqui. Ela fica neste aparelho.
+Palavras: {n}
+Dificuldade
+Fácil
+Média
+Difícil
+Série concluída
+{r} de {n} certas
+Outra série
+Texto
+# bank
+Banco de questões
+{n} questões com explicação, escritas para este site.
+Curso
+Tema
+Todos os temas
+Mostrar
+Novas
+Meus erros
+Questões nesta série
+{n} questões encontradas
+Nenhuma questão encontrada. Mude os filtros.
+Começar a série
+Bancos de questões oficiais
+As questões do simulado aparecem aqui depois que você o fizer.
+# mock
+Simulados
+Com tempo, sem dicas e com análise por tema no final.
+Neste site
+Simulados oficiais
+Antes de começar
+O tempo não para, então procure um lugar tranquilo.
+Dentro de uma seção você pode ir e voltar entre as questões e marcá-las.
+Se fechar a página, você pode continuar de onde parou.
+Começar o simulado
+Continuar o simulado
+Seção {a} de {b}
+Tempo restante
+Marcar
+Marcada
+Encerrar a seção
+Encerrar esta seção? Não será possível voltar a ela.
+Sem resposta: {n}
+Continuar resolvendo
+Último resultado: {s}
+# results
+Resultados
+Todos os seus simulados, os nossos e os oficiais.
+Ainda não há resultados
+Faça um simulado neste site ou anote a nota de um oficial.
+Anotar uma nota oficial
+Exame
+Nome da prova
+Por exemplo, Bluebook Practice Test 4
+Nota
+De {a} a {b}
+Data
+A nota deve ficar entre {a} e {b}.
+Notas ao longo do tempo
+Porcentagem da nota possível
+Por tema
+Tabela
+Gráfico
+Rever as respostas
+Sua resposta
+Sem resposta
+Este é o número de acertos. A nota oficial é calculada de um jeito diferente em cada prova, por isso não a adivinhamos.
+Nota aproximada: {n}. A tabela oficial muda um pouco entre as provas.
+Remover este resultado?
+Praticar este tema
+Oficial
+Nosso simulado
+Primeiro {n}%, último {m}%
+# adv
+Orientador
+Ele lê seus resultados e diz o que fazer em seguida.
+Como está indo
+Ainda há poucos dados. Responda 10 questões ou faça um simulado, e a análise aparece.
+Respondidas
+Acertos
+Indo bem
+Precisa de atenção
+Plano para esta semana
+{topic}: leia o resumo e resolva 10 questões. Agora está em {n}%.
+{topic}: veja o vídeo e resolva 5 questões.
+Faça um simulado de “{course}”. O último foi há {n} dias.
+Faça o primeiro simulado de “{course}” para ver seu ponto de partida.
+Faltam {d} dias para o exame de “{course}” e {n} temas. São cerca de {k} temas por semana.
+Perguntar ao orientador
+Isto é uma IA. Ela vê seus cursos e resultados sem o seu nome, e pode errar.
+O que devo revisar antes do exame?
+Enviar
+O chat ainda não está conectado. A análise desta página funciona sem ele.
+O orientador não respondeu. Tente de novo em um minuto.
+Muitas perguntas seguidas. Tente de novo em {n} min.
+Onde estou perdendo mais pontos?
+Faça um plano para sete dias
+Explique meu tema mais fraco de forma simples
+Limpar o chat
+# career
+Teste de profissão
+Duas partes curtas: como você gosta de pensar e trabalhar, e o que lhe interessa. Cerca de seis minutos.
+Este é um exercício de reflexão, não um diagnóstico. Ele mostra caminhos que vale a pena olhar e não decide por você.
+Parte 1. O que combina mais com você?
+Parte 2. Você gostaria de fazer isto?
+Não
+Não sei
+Sim
+Mais perto da esquerda
+No meio
+Mais perto da direita
+Seu resultado
+Tipo {code}
+Seus interesses
+Profissões para conhecer
+Foram escolhidas pelos seus interesses. O tipo só muda a ordem.
+Exames que ajudam
+Fazer de novo
+Nós mesmos escrevemos as perguntas. Elas seguem duas ideias conhecidas: as preferências de Jung e os seis tipos de interesse de Holland. O teste não foi validado cientificamente.
+# lib
+Biblioteca
+{n} materiais: provas oficiais, vídeos, livros e prática.
+Oficiais
+Vídeos
+Livros
+Prática
+Ferramentas
+Admissão
+Abre em outro site
+Grátis em parte
+# acc
+Conta
+Seu progresso fica salvo neste aparelho. Entre para vê-lo no celular e no computador.
+Entrar com o Google
+O login ainda não está conectado. Seu progresso fica salvo neste aparelho.
+Você entrou como {name}
+Sair
+Progresso salvo na conta
+Salvando…
+Não foi possível salvar na conta. Seu progresso continua neste aparelho.
+Baixar meus dados
+Carregar de um arquivo
+Este arquivo não é do FreePrep.
+Progresso carregado
+Apagar meus dados
+Apagar todo o progresso? Não será possível recuperar.
+Dados apagados
+Guardamos seus cursos, respostas e resultados. Não vendemos dados nem mostramos anúncios.

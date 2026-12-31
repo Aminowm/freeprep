@@ -8,7 +8,7 @@ import { fontsReady, gateTexture, letterTexture, patternTexture, signTexture, st
 export type SceneProps = {
   /** Where the reader is: 0 desk, 1 goal, 2 exams, 3 courses, 4 check, 5 campus. */
   s: RefObject<number>
-  letter: { dear: string; ask: string; dest: string; place: string; year: string }
+  letter: { dear: string; ask: string; dest: string; place: string }
   rtl: boolean
   gates: string[]
   stamps: { id: string; name: string; color: string }[]
@@ -207,6 +207,7 @@ function Box({ at, size, color, turn }: { at: V; size: V; color: string; turn?: 
 }
 
 function Desk({ refer }: { refer: RefObject<THREE.Group | null> }) {
+  const wide = useThree((s) => s.size.width > 860)
   const blob = useMemo(() => {
     const c = document.createElement('canvas'); c.width = c.height = 128
     const g = c.getContext('2d')!; const r = g.createRadialGradient(64, 64, 20, 64, 64, 64)
@@ -227,8 +228,8 @@ function Desk({ refer }: { refer: RefObject<THREE.Group | null> }) {
         <mesh rotation={[Math.PI / 2, 0, 0]} position={[0, 0, 1.12]}><cylinderGeometry args={[0.082, 0.082, 0.16, 12]} /><meshLambertMaterial color="#d9483b" /></mesh>
       </group>
       <Shadow at={[1.8, -0.01, 0.62]} size={[0.7, 2.9]} turn={0.32} />
-      {/* Rubber stamp */}
-      <group position={[-2.5, 0, -3]}><Shadow at={[0.1, -0.01, 0.08]} size={[1.7, 1.7]} />
+      {/* Rubber stamp. On a phone it would stand behind the logo. */}
+      <group position={[-2.5, 0, -3]} visible={wide}><Shadow at={[0.1, -0.01, 0.08]} size={[1.7, 1.7]} />
         <mesh position={[0, 0.13, 0]}><cylinderGeometry args={[0.46, 0.46, 0.26, 28]} /><meshLambertMaterial color="#10243a" /></mesh>
         <mesh position={[0, 0.6, 0]}><cylinderGeometry args={[0.13, 0.2, 0.75, 20]} /><meshLambertMaterial color="#1f55a0" /></mesh>
         <mesh position={[0, 1.08, 0]}><sphereGeometry args={[0.25, 20, 14]} /><meshLambertMaterial color="#1f55a0" /></mesh></group>

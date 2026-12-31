@@ -12,7 +12,7 @@ import type { Answer } from '@/lib/types'
 import { useCourse } from '@/lib/useCourse'
 
 export function ResultView({ id }: { id: string }) {
-  const { t, date, lang } = useT()
+  const { t, date, lang, list: join } = useT()
   const { mocks, hydrated } = useStore()
   const m = mocks.find((x) => x.id === id)
   const [wrongOnly, setWrongOnly] = useState(true)
@@ -30,7 +30,7 @@ export function ResultView({ id }: { id: string }) {
       <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) auto', gap: '1.25rem', alignItems: 'start' }}>
         <Head title={<span lang={e.lang}>{e.title}</span>}>
           <p className="num" style={{ font: '800 clamp(3.5rem, 12vw, 6rem)/0.95 var(--display)', color: 'var(--ink)' }}>{m.score}<span className="muted" style={{ fontSize: '0.5em' }}>/{m.max}</span></p>
-          <p>{date(m.at)}, {t('minutes', { n: mins })}</p>{note && <p className="small">{note}</p>}
+          <p>{join(date(m.at), t('minutes', { n: mins }))}</p>{note && <p className="small">{note}</p>}
         </Head>
         <Stamp exam={e} mark={`${m.score}`} width="clamp(6rem, 18vw, 9rem)" />
       </div>

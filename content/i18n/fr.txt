@@ -1,0 +1,310 @@
+# common
+Préparation gratuite aux examens qui mènent à l’étranger
+Étudier
+Cours
+Banque de questions
+Examens blancs
+Résultats
+Conseiller
+Test métier
+Bibliothèque
+Compte
+Plus
+Menu principal
+Aller au contenu
+Langue
+Thème
+Comme l’appareil
+Clair
+Sombre
+Fermer
+Retour
+Suivant
+Enregistrer
+Annuler
+Commencer
+Continuer
+Retirer
+Ajouter
+Tout
+Rechercher
+{n} min
+{n} questions
+{a} sur {b}
+Chargement…
+Cette partie ne s’est pas chargée. Vérifiez la connexion et réessayez.
+Réessayer
+Cette page n’existe pas
+L’adresse contient peut-être une erreur. Votre progression est conservée.
+Aller à la page d’étude
+# home
+Votre lettre d’admission attend d’être envoyée
+Choisissez où vous voulez étudier, prenez cinq cours et commencez aujourd’hui. Gratuit, sans publicité, en dix langues.
+Aller à mes cours
+Passer au choix des cours
+Où va la lettre ?
+Nous vous proposerons les examens que les universités de ce pays demandent en général.
+Université de vos rêves (facultatif)
+Par exemple, KAIST
+Année d’entrée souhaitée
+Quels examens passerez-vous ?
+Chaque examen est une porte sur le chemin. Choisissez-en un ou plusieurs. Vous pourrez changer plus tard.
+Choisissez cinq cours
+Chaque cours est un timbre. Sans timbres, la lettre ne part pas.
+{n} timbres sur 5
+Vous en avez déjà cinq. Retirez-en un pour en ajouter un autre.
+Un petit contrôle en vol
+Six questions courtes tirées de vos cours. Elles montrent par où commencer. Il n’y a pas de note.
+Les cours choisis n’ont pas encore de questions sur ce site, vous pouvez donc continuer.
+{n} bonnes réponses sur {m}. Nous en tenons compte dans votre plan.
+La lettre est arrivée. Reste à mériter la réponse.
+Votre première étape est prête.
+Choisissez au moins un cours, et la première étape s’affichera ici.
+Commencer par ce thème
+Madame, Monsieur,
+Je souhaite étudier ici :
+Fait pour les élèves. Gratuit pour toujours, sans publicité.
+# dest
+États-Unis
+Chine
+Corée du Sud
+Royaume-Uni
+Kazakhstan
+Union européenne
+Japon
+Canada
+# learn
+Étudier
+Prochaine étape
+Il y a eu des erreurs ici. Reprenez ce thème encore une fois.
+Le prochain nouveau thème de ce cours.
+Faites des questions mélangées pour le maîtriser.
+Mes cinq cours
+Changer de cours
+Pas encore de cours
+Choisissez-en jusqu’à cinq. Ils vous attendront sur cette page.
+Choisir des cours
+Cette semaine
+{n} questions sur {goal}
+Questions par semaine
+L’objectif de la semaine est atteint. Le reste est du bonus.
+Jours avant l’examen
+{n} jours
+Aujourd’hui
+Indiquer la date de l’examen
+À revoir
+Répondez à quelques questions de vos cours, et les thèmes fragiles s’afficheront ici.
+Maîtrisé à {n} %
+Place libre
+# courses
+Cours
+Vos cinq cours sont en haut. Tous les autres sont en dessous, et vous pouvez changer à tout moment.
+Chercher un examen ou un thème
+Cours complet
+Fiches, questions originales et examen blanc chronométré
+Thèmes et vidéos
+Plan des thèmes, vidéos et documents officiels
+Quel cours remplacer par « {name} » ?
+Aucun résultat. Essayez un mot plus court.
+Examens : {n}
+# course
+Thèmes
+Documents officiels
+Les vrais sujets appartiennent à leurs auteurs, nous donnons donc des liens. Notez ensuite votre score, il comptera dans vos résultats.
+Ajouter à mes cours
+Dans mes cours
+Examen blanc
+{q} questions, {m} minutes, au format de l’examen.
+Passer l’examen blanc
+Format de l’examen
+{q} questions, {m} minutes
+Saisir mon score
+{a} thèmes sur {b} sûrs ou maîtrisés
+# level
+Pas commencé
+Commencé
+Connu
+Sûr
+Maîtrisé
+Connu : 70 % de bonnes réponses. Sûr : 85 % sur au moins 5 réponses. Maîtrisé : juste aussi dans un examen blanc.
+# topic
+Vidéo
+Chaîne : {name}
+Autres vidéos sur YouTube
+Nous n’avons pas encore choisi de vidéo pour ce thème.
+Fiche
+Il n’y a pas encore de fiche pour ce thème. La vidéo et les documents officiels l’expliquent.
+Exemple
+Attention
+Exercices
+Il n’y a pas encore de questions sur ce thème. Utilisez les documents officiels.
+J’ai appris ce thème
+Appris
+Thème suivant
+Demander au conseiller
+# q
+Vérifier
+Juste
+Pas encore
+Juste en partie
+Réponse : {a}
+Question suivante
+Terminer
+Écrivez votre réponse
+Plusieurs réponses peuvent être justes
+Associez chaque ligne
+Écouter
+Arrêter
+Afficher le texte
+Votre navigateur n’a pas de voix pour cette langue, le texte est donc affiché.
+Voir une réponse modèle
+Vérifiez vous-même
+Enregistrer ma vérification
+Écrivez votre réponse ici. Elle reste sur cet appareil.
+Mots : {n}
+Difficulté
+Facile
+Moyen
+Difficile
+Série terminée
+{r} bonnes réponses sur {n}
+Une autre série
+Texte
+# bank
+Banque de questions
+{n} questions expliquées, écrites pour ce site.
+Cours
+Thème
+Tous les thèmes
+Afficher
+Nouvelles
+Mes erreurs
+Questions dans la série
+{n} questions correspondent
+Aucune question ne correspond. Modifiez les filtres.
+Commencer la série
+Banques de questions officielles
+Les questions de l’examen blanc s’affichent ici une fois que vous l’avez passé.
+# mock
+Examens blancs
+Un chronomètre, aucun indice, et un bilan par thème à la fin.
+Sur ce site
+Examens blancs officiels
+Avant de commencer
+Le chronomètre ne s’arrête pas, installez-vous au calme.
+Dans une section, vous pouvez passer d’une question à l’autre et les marquer.
+Si vous fermez la page, vous pourrez reprendre au même endroit.
+Commencer l’examen blanc
+Reprendre l’examen blanc
+Section {a} sur {b}
+Temps restant
+Marquer
+Marquée
+Terminer la section
+Terminer cette section ? Vous ne pourrez pas y revenir.
+Sans réponse : {n}
+Continuer à répondre
+Dernier résultat : {s}
+# results
+Résultats
+Tous vos examens blancs, les nôtres et les officiels.
+Pas encore de résultats
+Passez un examen blanc sur ce site ou saisissez le score d’un test officiel.
+Saisir un score officiel
+Examen
+Nom du test
+Par exemple, Bluebook Practice Test 4
+Score
+De {a} à {b}
+Date
+Le score doit être compris entre {a} et {b}.
+Évolution des scores
+Pourcentage du score possible
+Par thème
+Tableau
+Graphique
+Revoir les réponses
+Votre réponse
+Pas de réponse
+C’est le nombre de bonnes réponses. Le score officiel se calcule différemment à chaque test, nous ne le devinons donc pas.
+Niveau approximatif : {n}. Le barème officiel varie un peu d’un sujet à l’autre.
+Supprimer ce résultat ?
+Travailler ce thème
+Officiel
+Notre examen blanc
+Premier {n} %, dernier {m} %
+# adv
+Conseiller
+Il lit vos résultats et vous dit quoi faire ensuite.
+Où vous en êtes
+Il n’y a pas encore assez de données. Répondez à 10 questions ou passez un examen blanc, et l’analyse s’affichera.
+Questions faites
+Bonnes réponses
+Ça va bien
+À travailler
+Plan de la semaine
+{topic} : lisez la fiche et faites 10 questions. Vous en êtes à {n} %.
+{topic} : regardez la vidéo et faites 5 questions.
+Passez un examen blanc de « {course} ». Le dernier date de {n} jours.
+Passez le premier examen blanc de « {course} » pour voir votre point de départ.
+L’examen de « {course} » est dans {d} jours et il reste {n} thèmes, soit environ {k} par semaine.
+Demander au conseiller
+C’est une IA. Elle voit vos cours et vos résultats sans votre nom, et elle peut se tromper.
+Que dois-je réviser avant l’examen ?
+Envoyer
+La discussion n’est pas encore connectée. L’analyse de cette page fonctionne sans elle.
+Le conseiller n’a pas répondu. Réessayez dans une minute.
+Trop de questions à la suite. Réessayez dans {n} min.
+Où est-ce que je perds le plus de points ?
+Fais un plan pour sept jours
+Explique simplement mon thème le plus faible
+Effacer la discussion
+# career
+Test métier
+Deux parties courtes : comment vous aimez penser et travailler, et ce qui vous intéresse. Environ six minutes.
+C’est un exercice de réflexion, pas un diagnostic. Il montre des pistes à regarder et ne décide pas à votre place.
+Partie 1. Qu’est-ce qui vous ressemble le plus ?
+Partie 2. Aimeriez-vous faire cela ?
+Non
+Je ne sais pas
+Oui
+Plus proche de la gauche
+Au milieu
+Plus proche de la droite
+Votre résultat
+Type {code}
+Vos intérêts
+Métiers à découvrir
+Ils sont choisis selon vos intérêts. Le type ne change que l’ordre.
+Examens utiles
+Refaire le test
+Nous avons écrit les questions nous-mêmes. Elles s’appuient sur deux idées connues : les préférences de Jung et les six types d’intérêts de Holland. Le test n’a pas été validé scientifiquement.
+# lib
+Bibliothèque
+{n} ressources : tests officiels, vidéos, manuels et exercices.
+Officiel
+Vidéos
+Manuels
+Exercices
+Outils
+Admission
+S’ouvre sur un autre site
+Gratuit en partie
+# acc
+Compte
+Votre progression est enregistrée sur cet appareil. Connectez-vous pour la voir sur le téléphone et l’ordinateur.
+Se connecter avec Google
+La connexion n’est pas encore disponible. Votre progression est enregistrée sur cet appareil.
+Connexion : {name}
+Se déconnecter
+Progression enregistrée dans le compte
+Enregistrement…
+Impossible d’enregistrer dans le compte. Votre progression est toujours sur cet appareil.
+Télécharger mes données
+Charger un fichier
+Ce fichier ne vient pas de FreePrep.
+Progression chargée
+Supprimer mes données
+Supprimer toute la progression ? Elle ne pourra pas être récupérée.
+Données supprimées
+Nous conservons vos cours, vos réponses et vos résultats. Nous ne vendons pas de données et n’affichons pas de publicité.

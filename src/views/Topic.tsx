@@ -6,7 +6,7 @@ import { LevelMark } from '@/components/Level'
 import { Practice } from '@/components/Practice'
 import { Rich } from '@/components/Rich'
 import { LoadState } from '@/components/Shell'
-import { Links } from './Course'
+import { Links } from '@/components/Links'
 import { byId, topicsOf } from '@/lib/catalog'
 import { linksFor, videoFor, videoSearch } from '@/lib/library'
 import { levelOf } from '@/lib/progress'
@@ -41,7 +41,7 @@ export function Topic({ id, topic }: { id: string; topic: string }) {
       </section>
       <section className="sect" aria-labelledby="practice">
         <h2 id="practice">{t('topic.practice')}</h2>
-        {!e.deep ? <><p className="muted">{t('topic.noPractice')}</p><Links items={linksFor(e).slice(0, 4)} />
+        {!e.deep ? <><p className="muted">{t('topic.noPractice')}</p><Links items={linksFor(e, lang).slice(0, 4)} />
           <div className="row"><button type="button" className={`btn ${done ? 'line' : ''}`} disabled={done} onClick={() => s.markRead(id, topic)}>{done && <Icon name="check" />}{done ? t('topic.done') : t('topic.markDone')}</button></div></>
           : !data.data ? <LoadState error={data.error} retry={data.retry} /> : <Practice course={id} lang={e.lang} data={data.data} set={set} onAgain={() => setRound(round + 1)} />}
       </section>

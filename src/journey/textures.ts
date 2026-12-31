@@ -23,7 +23,7 @@ function fit(g: CanvasRenderingContext2D, text: string, max: number, size: numbe
 export function letterTexture() {
   const { c, g } = canvas(1024, 1449)
   const t = texture(c)
-  const draw = (o: { dear: string; ask: string; dest: string; place: string; year: string; rtl: boolean }) => {
+  const draw = (o: { dear: string; ask: string; dest: string; place: string; rtl: boolean }) => {
     const W = c.width, HH = c.height, b = 34
     g.fillStyle = '#fbfdff'; g.fillRect(0, 0, W, HH)
     g.save(); g.beginPath(); g.rect(0, 0, W, HH); g.rect(b, b, W - 2 * b, HH - 2 * b); g.clip('evenodd')
@@ -40,7 +40,7 @@ export function letterTexture() {
     g.strokeStyle = '#8fa5b9'; g.lineWidth = 3
     if (o.dest) { fit(g, o.dest, W - 240, 170, 800, font('--display')); g.fillStyle = '#1f55a0'; g.fillText(o.dest, x, 720) }
     g.beginPath(); g.moveTo(120, 752); g.lineTo(W - 120, 752); g.stroke()
-    const second = [o.place, o.year].filter(Boolean).join(', ')
+    const second = o.place
     if (second) { g.fillStyle = '#10243a'; fit(g, second, W - 240, 84, 700, font('--display')); g.fillText(second, x, 860) }
     g.beginPath(); g.moveTo(120, 890); g.lineTo(W - 120, 890); g.stroke()
     g.strokeStyle = '#c9d6e2'

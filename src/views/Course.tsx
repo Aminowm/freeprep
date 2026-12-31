@@ -10,16 +10,17 @@ import { byId } from '@/lib/catalog'
 import { useStore } from '@/lib/store'
 import { courseProgress, nextStep } from '@/lib/progress'
 import { linksFor } from '@/lib/library'
+import { Links } from '@/components/Links'
 
 export function Course({ id }: { id: string }) {
-  const { t } = useT()
+  const { t, lang } = useT()
   const s = useStore()
   const e = byId[id]
   const dlg = useRef<HTMLDialogElement>(null)
   const p = courseProgress(e, s)
   const step = nextStep(e, s)
   const mine = s.courses.includes(id)
-  const links = linksFor(e)
+  const links = linksFor(e, lang)
   const total = e.mock?.reduce((a, m) => ({ q: a.q + m.n, m: a.m + m.minutes }), { q: 0, m: 0 })
   return (
     <>
@@ -57,16 +58,5 @@ export function Course({ id }: { id: string }) {
       </section>
       <SwapDialog dlg={dlg} exam={e} />
     </>
-  )
-}
-
-export function Links({ items }: { items: ReturnType<typeof linksFor> }) {
-  const { t } = useT()
-  return (
-    <ul className="list">{items.map((r) => (
-      <li key={r.url}><a className="item" style={{ gridTemplateColumns: 'minmax(0,1fr) auto' }} href={r.url} target="_blank" rel="noopener noreferrer">
-        <span><span style={{ fontWeight: 600, color: 'var(--sky)' }} lang={r.lang}>{r.title}</span><br /><span className="small muted">{t(`lib.type.${r.type}`)}{r.by ? `, ${r.by}` : ''}</span></span>
-        <span className="muted"><Icon name="out" /><span className="vh">{t('lib.opens')}</span></span></a></li>
-    ))}</ul>
   )
 }

@@ -51,7 +51,7 @@ function cells(row: string) {
 export const Rich = memo(function Rich({ text, className = '', labels }: { text: string; className?: string; labels?: { example: string; careful: string } }) {
   const blocks = text.trim().replace(/\n?(\$\$[\s\S]+?\$\$)\n?/g, '\n\n$1\n\n').split(/\n{2,}/).map((b) => b.trim()).filter(Boolean)
   return (
-    <div className={`rich ${className}`}>
+    <div className={`rich ${className}`} dir="auto">
       {blocks.map((b, i) => {
         if (b.startsWith('$$')) return <div key={i} className="katex-block" dir="ltr" dangerouslySetInnerHTML={{ __html: tex(b.slice(2, -2), true) }} />
         const rows = b.split('\n')

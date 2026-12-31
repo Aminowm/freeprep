@@ -66,7 +66,7 @@ function Pair({ p, value, set }: { p: [string, string, string]; value?: number; 
 }
 
 function Result({ data, again }: { data: Data; again: () => void }) {
-  const { t, date } = useT()
+  const { t, date, list } = useT()
   const career = useStore((s) => s.career)!
   const code = AXES.map((x, i) => (career.axes[i] > 0 ? x[1] : x[0])).join('')
   const top = SIX.map((k, i) => ({ k, v: career.interests[i] })).sort((x, y) => y.v - x.v)
@@ -78,9 +78,9 @@ function Result({ data, again }: { data: Data; again: () => void }) {
     <>
       <Head title={t('career.result')} lead={date(career.at)} />
       <section aria-labelledby="int"><h2 id="int" style={{ marginBottom: '0.75rem' }}>{t('career.interests')}</h2>
-        <ul className="stack" style={{ gap: '0.7rem', maxWidth: '44rem' }}>{top.map(({ k, v }) => <li key={k} style={{ display: 'grid', gridTemplateColumns: 'minmax(8rem, 14rem) 1fr 2.5rem', gap: '1rem', alignItems: 'center' }}><span>{data.interests[k]}</span><span className="bar"><i style={{ width: `${v}%` }} /></span><span className="num" style={{ textAlign: 'end' }}>{v}</span></li>)}</ul></section>
+        <ul className="stack" style={{ gap: '0.7rem', maxWidth: '44rem' }}>{top.map(({ k, v }) => <li key={k} className="interest"><span>{data.interests[k]}</span><span className="bar"><i style={{ width: `${v}%` }} /></span><span className="num" style={{ textAlign: 'end' }}>{v}</span></li>)}</ul></section>
       <section className="sect" aria-labelledby="jobs"><div><h2 id="jobs">{t('career.jobs')}</h2><p className="muted" style={{ marginTop: '0.35rem' }}>{t('career.jobsText')}</p></div>
-        <ol style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 17rem), 1fr))', columnGap: '2.5rem' }}>{jobs.map((j) => <li key={j[3]} className="item" style={{ borderTop: '1px solid var(--line)' }}><b>{j[3]}</b><span className="small muted">{[...j[0]].slice(0, 2).map((k) => data.interests[k]).join(', ')}</span></li>)}</ol></section>
+        <ol style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 17rem), 1fr))', columnGap: '2.5rem' }}>{jobs.map((j) => <li key={j[3]} className="item" style={{ borderTop: '1px solid var(--line)' }}><b>{j[3]}</b><span className="small muted">{list(...[...j[0]].slice(0, 2).map((k) => data.interests[k]))}</span></li>)}</ol></section>
       <section className="sect" aria-labelledby="ex"><h2 id="ex">{t('career.subjects')}</h2>
         <ul className="row" style={{ gap: '1rem' }}>{exams.map((x) => <li key={x}><L href={`/course/${x}`} aria-label={byId[x].title}><Stamp exam={byId[x]} width="6.2rem" /></L></li>)}</ul></section>
       <section className="sect" aria-labelledby="ty"><h2 id="ty">{t('career.type', { code })}</h2>

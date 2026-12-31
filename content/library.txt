@@ -1,0 +1,323 @@
+# type | title | by | url | for (track codes or course ids) | lang | part (only a part is free)
+
+# SAT
+official | Bluebook: full practice tests | College Board | https://bluebook.collegeboard.org/students | SAT | en
+official | My Practice: scores and tailored questions | College Board | https://mypractice.collegeboard.org/ | SAT | en
+official | How to use the Student Question Bank | College Board | https://satsuite.collegeboard.org/practice/student-question-bank | SAT | en
+official | Full-length SAT practice tests, digital and paper | College Board | https://satsuite.collegeboard.org/practice/practice-tests | SAT | en
+official | SAT practice and preparation | College Board | https://satsuite.collegeboard.org/practice | SAT | en
+official | All official SAT practice in one PDF | College Board | https://satsuite.collegeboard.org/media/pdf/sats-free-official-practice-resources.pdf | SAT | en
+official | Guía del alumno del SAT Weekend | College Board | https://satsuite.collegeboard.org/media/pdf/sat-student-guide-spanish.pdf | SAT | es
+practice | SAT Math course | Khan Academy | https://www.khanacademy.org/test-prep/v2-sat-math | sat-math | en
+practice | SAT Reading and Writing course | Khan Academy | https://www.khanacademy.org/test-prep/sat-reading-and-writing | sat-rw | en
+practice | Get ready for SAT prep: Math | Khan Academy | https://www.khanacademy.org/test-prep/get-ready-for-sat-prep-math | sat-math | en
+practice | SAT Bootcamp: free small-group tutoring | Schoolhouse.world | https://schoolhouse.world/sat-bootcamp | SAT | en
+practice | SAT Math practice tests and flashcards | Varsity Tutors | https://www.varsitytutors.com/sat_math-practice-tests | sat-math | en
+text | SAT math facts and formulas | Erik the Red | https://www.erikthered.com/tutor/ | sat-math | en
+text | Grammar overview | Khan Academy | https://www.khanacademy.org/humanities/grammar | sat-rw, act | en
+info | BigFuture: colleges, careers, scholarships | College Board | https://bigfuture.collegeboard.org/ | SAT, AP | en
+info | Common App: one application for many US universities | Common App | https://www.commonapp.org/ | SAT, AP, ACT | en
+info | EducationUSA: five steps to US study | U.S. Department of State | https://educationusa.state.gov/ | SAT, ACT, TOEFL, AP | en
+info | College admissions guide | Khan Academy | https://www.khanacademy.org/college-careers-more/college-admissions | SAT, ACT, AP | en
+
+# ACT
+official | Free ACT practice tests | ACT | https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html | ACT | en
+official | ACT test preparation | ACT | https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html | ACT | en
+
+# IELTS
+official | IELTS preparation resources | IELTS | https://ielts.org/take-a-test/preparation-resources | IELTS | en
+official | IELTS sample test questions | IELTS | https://ielts.org/take-a-test/preparation-resources/sample-test-questions | IELTS | en
+official | IELTS Academic sample tasks | IELTS | https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test | IELTS | en
+official | IELTS trial test | IELTS | https://ielts.org/take-a-test/preparation-resources/ielts-trial-test | IELTS | en
+official | Writing test resources and marking criteria | IELTS | https://ielts.org/take-a-test/preparation-resources/writing-test-resources | IELTS | en
+official | What to expect on test day | IELTS | https://ielts.org/take-a-test/preparation-resources/on-test-day | IELTS | en
+official | Free IELTS practice tests | British Council | https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests | IELTS | en
+official | IELTS preparation and practice materials | IDP | https://ielts.idp.com/prepare | IELTS | en
+official | IELTS test format and preparation | Cambridge English | https://www.cambridgeenglish.org/exams-and-tests/ielts/preparation | IELTS | en
+tool | Write & Improve: instant feedback on your writing | Cambridge | https://writeandimprove.com/ | IELTS, TOEFL, DET, ent-english | en
+text | IELTS Liz: listening lessons and tips | IELTS Liz | https://ieltsliz.com/ielts-listening/ | IELTS | en
+text | IELTS Liz: reading lessons and tips | IELTS Liz | https://ieltsliz.com/ielts-reading-lessons-information-and-tips/ | IELTS | en
+text | IELTS Liz: writing task 1 | IELTS Liz | https://ieltsliz.com/ielts-writing-task-1-lessons-and-tips/ | IELTS | en
+text | IELTS Liz: writing task 2 | IELTS Liz | https://ieltsliz.com/ielts-writing-task-2/ | IELTS | en
+text | IELTS Liz: speaking lessons | IELTS Liz | https://ieltsliz.com/ielts-speaking-free-lessons-essential-tips/ | IELTS | en
+text | IELTS Liz: vocabulary | IELTS Liz | https://ieltsliz.com/vocabulary/ | IELTS | en
+text | IELTS Liz: how bands are counted | IELTS Liz | https://ieltsliz.com/ielts-band-scores/ | IELTS | en
+text | IELTS Simon: short lessons from a former examiner | IELTS Simon | https://www.ielts-simon.com/ | IELTS | en
+text | IELTS writing lessons and model answers | IELTS buddy | https://www.ieltsbuddy.com/ielts-writing.html | IELTS | en
+practice | IELTS listening practice | IELTS buddy | https://www.ieltsbuddy.com/ielts-listening.html | IELTS | en
+practice | IELTS reading practice | IELTS buddy | https://www.ieltsbuddy.com/ielts-reading.html | IELTS | en
+practice | IELTS speaking practice | IELTS buddy | https://www.ieltsbuddy.com/ielts-speaking.html | IELTS | en
+text | IELTS study plan for one, two or three months | IELTS buddy | https://www.ieltsbuddy.com/how-to-prepare-for-ielts.html | IELTS | en
+practice | IELTS practice tests and lessons | IELTS-up | https://ielts-up.com/ | IELTS | en
+practice | LearnEnglish: skills, grammar and vocabulary | British Council | https://learnenglish.britishcouncil.org/ | IELTS, TOEFL, DET, ent-english | en
+video | BBC Learning English | BBC | https://www.bbc.co.uk/learningenglish | IELTS, TOEFL, DET, ent-english | en
+video | TED Talks with subtitles | TED | https://www.ted.com/talks | IELTS, TOEFL, DET | en
+text | VOA Learning English: news in simple English | VOA | https://learningenglish.voanews.com/ | IELTS, TOEFL, DET, ent-english | en
+text | Oxford 3000 and 5000 word lists | Oxford | https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000 | IELTS, TOEFL, DET, sat-rw, ent-english | en
+tool | Cambridge Dictionary | Cambridge | https://dictionary.cambridge.org/ | IELTS, TOEFL, DET, sat-rw, ent-english | en
+info | Study UK | British Council | https://study-uk.britishcouncil.org/ | IELTS, UK | en
+info | Study Australia | Australian Government | https://www.studyaustralia.gov.au/ | IELTS | en
+info | EduCanada: study and scholarships in Canada | Government of Canada | https://www.educanada.ca/ | IELTS, TOEFL | en
+info | Study in NL | Nuffic | https://www.studyinholland.nl/ | IELTS, TOEFL | en
+info | Study in Hungary | Tempus | https://www.studyinhungary.hu/ | IELTS, TOEFL | en
+info | Stipendium Hungaricum: full scholarships | Tempus | https://stipendiumhungaricum.hu/ | IELTS, TOEFL, ENT | en
+info | QS World University Rankings | QS | https://www.topuniversities.com/ | IELTS, SAT, TOEFL | en
+
+# TOEFL and Duolingo
+official | TOEFL iBT: free preparation | ETS | https://www.ets.org/toefl/test-takers/ibt/prepare.html | TOEFL | en
+official | TOEFL iBT full practice test 1 (2026 format) | ETS | https://ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-1.pdf | TOEFL | en
+official | TOEFL iBT full practice test 2 (2026 format) | ETS | https://ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-2.pdf | TOEFL | en
+official | TOEFL writing scoring guide | ETS | https://ets.org/pdfs/toefl/writing-rubrics.pdf | TOEFL | en
+official | TOEFL speaking scoring guide | ETS | https://ets.org/pdfs/toefl/speaking-rubrics.pdf | TOEFL | en
+text | TOEFL writing guides | TOEFL Resources | https://www.toeflresources.com/writing-section/ | TOEFL | en | part
+text | TOEFL speaking guides | TOEFL Resources | https://www.toeflresources.com/speaking-section/ | TOEFL | en | part
+text | TOEFL sample answers | TOEFL Resources | https://www.toeflresources.com/sample-toefl-essays/ | TOEFL | en
+official | Duolingo English Test: free practice test | Duolingo | https://englishtest.duolingo.com/practice | DET | en
+official | Duolingo English Test: readiness guide | Duolingo | https://englishtest.duolingo.com/readiness | DET | en
+official | Duolingo English Test: how it works | Duolingo | https://englishtest.duolingo.com/ | DET | en
+
+# TOPIK
+official | TOPIK past papers board | NIIED | https://www.topik.go.kr/TWSTDY/TWSTDY0100.do | TOPIK | ko
+official | TOPIK I, 102nd test (2025): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=135648 | topik-1 | ko
+official | TOPIK I, 96th test (2024): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=129779 | topik-1 | ko
+official | TOPIK I, 91st test (2023): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=124195 | topik-1 | ko
+official | TOPIK I, 83rd test (2022): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=115756 | topik-1 | ko
+official | TOPIK 64th test (2019): papers and answers | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=60381 | TOPIK | ko
+official | TOPIK I, 64th test (2019): audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=60382 | topik-1 | ko
+official | TOPIK II, 102nd test (2025): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=135647 | topik-2 | ko
+official | TOPIK II, 96th test (2024): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=129778 | topik-2 | ko
+official | TOPIK II, 91st test (2023): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=124194 | topik-2 | ko
+official | TOPIK II, 83rd test (2022): paper, answers, audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=115757 | topik-2 | ko
+official | TOPIK II, 64th test (2019): audio | NIIED | https://topik.go.kr/TWSTDY/TWSTDY0101.do?bbsId=BBSMSTR00078&nttId=60383 | topik-2 | ko
+practice | TOPIK timed mock tests | TOPIK Guide | https://www.topikguide.com/topik-mock-tests/ | TOPIK | en
+text | TOPIK grammar lessons | TOPIK Guide | https://www.topikguide.com/category/topik-grammar/ | TOPIK | en
+text | TOPIK vocabulary lessons | TOPIK Guide | https://www.topikguide.com/category/topik-vocabulary/ | TOPIK | en
+practice | Graded reader: 500 Korean texts | TOPIK Guide | https://www.topikguide.com/graded-reader/ | TOPIK | en
+info | TOPIK schedule for 2027 | TOPIK Guide | https://www.topikguide.com/topik-test-schedule/ | TOPIK | en
+info | Global Korea Scholarship 2027: undergraduate guide | TOPIK Guide | https://www.topikguide.com/global-korea-scholarship-niied-kgsp-undergraduate-scholarship/ | TOPIK | en
+text | How to Study Korean: full grammar course | How to Study Korean | https://www.howtostudykorean.com/ | TOPIK | en
+text | Talk To Me In Korean | TTMIK | https://talktomeinkorean.com/ | TOPIK | en | part
+practice | Nuri Sejong Hakdang: online Korean courses | King Sejong Institute | https://nuri.iksi.or.kr/front/main/main.do | TOPIK | ko
+tool | Корейско-русский учебный словарь | National Institute of Korean Language | https://krdict.korean.go.kr/rus/mainAction | TOPIK | ru
+tool | Korean-English learners' dictionary | National Institute of Korean Language | https://krdict.korean.go.kr/eng/mainAction | TOPIK | en
+info | Study in Korea | Korean Government | https://www.studyinkorea.go.kr/en/main.do | TOPIK | en
+info | KAIST | KAIST | https://www.kaist.ac.kr/en/ | TOPIK, SAT | en
+
+# CSCA
+official | CSCA: registration and dates | CSCA | https://www.csca.cn/home | CSCA | zh
+official | About the CSCA exam | CSCA | https://csca.cn/about/examintro | CSCA | zh
+official | CSCA preparation materials | CSCA | https://csca.cn/about/testprep | CSCA | zh
+official | CSCA Mathematics: official sample | CSCA | https://csca.cn/files/CSCA_%E6%95%B0%E5%AD%A6%E6%A0%B7%E9%A2%98_Mathematics%20Sample.pdf | csca-math | en
+official | CSCA Physics: official sample | CSCA | https://csca.cn/files/CSCA_%E7%89%A9%E7%90%86%E6%A0%B7%E9%A2%98_Physics%20Sample.pdf | csca-physics | en
+official | CSCA Chemistry: official sample | CSCA | https://csca.cn/files/CSCA_%E5%8C%96%E5%AD%A6%E6%A0%B7%E9%A2%98_Chemistry%20Sample.pdf | csca-chemistry | en
+official | CSCA Mathematics syllabus | CSCA | https://csca.cn/files/CSCA%20Mathematics%20Examination%20Syllabus-2025.pdf | csca-math | en
+official | CSCA Physics syllabus | CSCA | https://csca.cn/files/CSCA%20Physics%20Examination%20Syllabus-2025.pdf | csca-physics | en
+official | CSCA Chemistry syllabus | CSCA | https://csca.cn/files/CSCA%20Chemistry%20Examination%20Syllabus-2025.pdf | csca-chemistry | en
+official | CSCA考试大纲：数学 | CSCA | https://csca.cn/files/CSCA%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2-%E6%95%B0%E5%AD%A6-2025%E7%89%88.pdf | csca-math | zh
+official | CSCA考试大纲：文科中文 | CSCA | https://csca.cn/files/CSCA%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2-%E6%96%87%E7%A7%91%E4%B8%AD%E6%96%87-2025%E7%89%88.pdf | csca-chinese-humanities | zh
+official | CSCA考试大纲：理科中文 | CSCA | https://csca.cn/files/CSCA%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2-%E7%90%86%E7%A7%91%E4%B8%AD%E6%96%87-2025%E7%89%88.pdf | csca-chinese-stem | zh
+info | Campus China: scholarships and universities | China Scholarship Council | https://www.campuschina.org/ | CSCA, HSK | en
+info | Chinese Government Scholarship application | China Scholarship Council | https://studyinchina.csc.edu.cn/ | CSCA, HSK | zh
+
+# HSK
+official | HSK: registration, dates, samples | Chinese Testing International | https://www.chinesetest.cn/ | HSK | zh
+text | Mandarin Bean: graded reading by HSK level | Mandarin Bean | https://mandarinbean.com/ | HSK, csca-chinese-humanities, csca-chinese-stem, ap-chinese-language-and-culture | en
+text | Chinese Grammar Wiki | AllSet Learning | https://resources.allsetlearning.com/chinese/grammar/Main_Page | HSK, csca-chinese-humanities, csca-chinese-stem, ap-chinese-language-and-culture | en
+tool | MDBG Chinese dictionary | MDBG | https://www.mdbg.net/chinese/dictionary | HSK, csca-chinese-humanities, csca-chinese-stem, ap-chinese-language-and-culture | en
+video | Chinese for Beginners | Peking University, Coursera | https://www.coursera.org/learn/learn-chinese | HSK | en | part
+
+# JLPT
+official | JLPT sample questions by level | JLPT | https://www.jlpt.jp/e/samples/forlearners.html | JLPT | en
+official | JLPT official practice workbooks | JLPT | https://www.jlpt.jp/e/samples/sampleindex.html | JLPT | en
+official | JLPT workbook with audio (2012) | JLPT | https://www.jlpt.jp/e/samples/sample12.html | JLPT | en
+practice | Minato: online Japanese courses | Japan Foundation | https://minato-jf.jp/ | JLPT, ap-japanese-language-and-culture | en
+text | News in easy Japanese | NHK | https://www3.nhk.or.jp/news/easy/ | JLPT, ap-japanese-language-and-culture | ja
+text | Tae Kim's guide to Japanese grammar | Tae Kim | https://guidetojapanese.org/learn/grammar | JLPT, ap-japanese-language-and-culture | en
+text | JLPT grammar, vocabulary and kanji lists | JLPT Sensei | https://jlptsensei.com/ | JLPT | en
+info | Study in Japan | Government of Japan | https://www.studyinjapan.go.jp/en/ | JLPT | en
+info | EJU: entrance exam for international students | JASSO | https://www.jasso.go.jp/en/ryugaku/eju/index.html | JLPT | en
+info | English programs at Japanese universities | Government of Japan | https://www.studyinjapan.go.jp/en/planning/learn-about-schools/english-programs/ | JLPT, SAT | en
+
+# ENT
+official | Бесплатное пробное ЕНТ | НЦТ | https://prob-ent.testcenter.kz/ | ENT | ru
+official | Пробное тестирование в личном кабинете | НЦТ | https://app.testcenter.kz/ | ENT | ru | part
+official | Подготовка к ЕНТ: спецификации и примеры заданий | НЦТ | https://testcenter.kz/?lang=ru&page_id=15094 | ENT | ru
+official | Формат ЕНТ | НЦТ | https://testcenter.kz/?lang=ru&page_id=15074 | ENT | ru
+official | ЕНТ для поступления на полный срок | НЦТ | https://testcenter.kz/?lang=ru&page_id=14510 | ENT | ru
+official | Перевод SAT, IELTS, TOEFL в баллы ЕНТ | НЦТ | https://testcenter.kz/?page_id=15575&lang=ru | ENT | ru
+official | Группы программ и пары предметов ЕНТ | НЦТ | https://testcenter.kz/?page_id=15562&lang=ru | ENT | ru
+official | Ұлттық тестілеу орталығы | ҰТО | https://testcenter.kz/ | ENT | kk
+info | ЕНТ: порядок проведения и пары профильных предметов | eGov | https://egov.kz/cms/ru/articles/about_ent | ENT | ru
+practice | Тесты ЕНТ: История Казахстана | iTest | https://itest.kz/ru/ent/istoriya-kazahstana | ent-history-kz | ru | part
+practice | Тесты ЕНТ: Математическая грамотность | iTest | https://itest.kz/ru/ent/matematicheskaya-gramotnost | ent-mathlit | ru | part
+practice | Тесты ЕНТ: Грамотность чтения | iTest | https://itest.kz/ru/ent/gramotnost-chteniya-3522 | ent-reading | ru | part
+practice | Тесты ЕНТ: Математика | iTest | https://itest.kz/ru/ent/matematika | ent-math | ru | part
+practice | Тесты ЕНТ: Физика | iTest | https://itest.kz/ru/ent/fizika | ent-physics | ru | part
+practice | Тесты ЕНТ: Химия | iTest | https://itest.kz/ru/ent/himiya | ent-chemistry | ru | part
+practice | Тесты ЕНТ: Биология | iTest | https://itest.kz/ru/ent/biologiya | ent-biology | ru | part
+practice | Тесты ЕНТ: География | iTest | https://itest.kz/ru/ent/geografiya | ent-geography | ru | part
+practice | Тесты ЕНТ: Всемирная история | iTest | https://itest.kz/ru/ent/vsemirnaya-istoriya | ent-world-history | ru | part
+practice | Тесты ЕНТ: Основы права | iTest | https://itest.kz/ru/ent/chelovek-obshestvo-pravo | ent-law | ru | part
+practice | Тесты ЕНТ: Казахская литература | iTest | https://itest.kz/ru/ent/qazaq-adebieti-7047 | ent-kazakh-literature | kk | part
+practice | Тесты ЕНТ: Русская литература | iTest | https://itest.kz/ru/ent/russkaya-literatura | ent-russian-literature | ru | part
+practice | Тесты ЕНТ: Русский язык | iTest | https://itest.kz/ru/ent/russkij-yazyk | ent-russian-literature | ru | part
+practice | Тесты ЕНТ: Казахский язык | iTest | https://itest.kz/ru/ent/kazahskij-yazyk | ent-kazakh-literature | ru | part
+practice | Тесты ЕНТ: Английский язык | iTest | https://itest.kz/ru/ent/anglijskij-yazyk | ent-english | ru | part
+practice | Тесты ЕНТ: Информатика | iTest | https://itest.kz/ru/ent/informatika-4988 | ent-informatics | ru | part
+practice | ҰБТ: Қазақстан тарихы | iTest | https://itest.kz/kz/ent/qazaqstan-tarihy | ent-history-kz | kk | part
+practice | ҰБТ: Математикалық сауаттылық | iTest | https://itest.kz/kz/ent/matematikalyq-sauattylyq | ent-mathlit | kk | part
+practice | ҰБТ: Математика | iTest | https://itest.kz/kz/ent/matematika-1964 | ent-math | kk | part
+practice | ҰБТ: Физика | iTest | https://itest.kz/kz/ent/fizika-2627 | ent-physics | kk | part
+practice | ҰБТ: Химия | iTest | https://itest.kz/kz/ent/himiya-2743 | ent-chemistry | kk | part
+practice | ҰБТ: Қазақ әдебиеті | iTest | https://itest.kz/kz/ent/qazaq-adebieti | ent-kazakh-literature | kk | part
+practice | Пробные вопросы ЕНТ по истории Казахстана | e-history.kz | https://e-history.kz/ru/ent | ent-history-kz | ru
+text | Портал «История Казахстана» | e-history.kz | https://e-history.kz/ru | ent-history-kz | ru
+text | Bilimland: цифровые уроки | Bilimland | https://bilimland.kz/ | ENT | kk | part
+practice | Daryn.online: ҰБТ дайындығы | Daryn.online | https://daryn.online/ | ENT | kk | part
+text | Электронные учебники Казахстана | OKULYK | https://okulyk.kz/ | ENT | ru
+text | Kitap.kz: книги и аудиокниги на казахском | Kitap.kz | https://kitap.kz/ | ent-kazakh-literature, ent-reading | kk
+text | Конституция Республики Казахстан | Әділет | https://adilet.zan.kz/rus/docs/K950001000_ | ent-law | ru
+tool | Сөздік қор | Sozdikqor | https://sozdikqor.kz/ | ent-kazakh-literature, ent-reading | kk
+tool | Емле: қазақ тілінің орфографиясы | Emle.kz | https://emle.kz/ | ent-kazakh-literature | kk
+practice | Каталог задач по математике с решениями | Сдам ГИА | https://math-ege.sdamgia.ru/prob-catalog | ent-math, ent-mathlit | ru
+practice | Каталог задач по физике с решениями | Сдам ГИА | https://phys-ege.sdamgia.ru/prob-catalog | ent-physics | ru
+practice | Каталог задач по химии с решениями | Сдам ГИА | https://chem-ege.sdamgia.ru/prob-catalog | ent-chemistry | ru
+practice | Задания по биологии с решениями | Сдам ГИА | https://bio-ege.sdamgia.ru/ | ent-biology | ru
+practice | Задания по информатике с решениями | Сдам ГИА | https://inf-ege.sdamgia.ru/ | ent-informatics | ru
+practice | Задания по географии с решениями | Сдам ГИА | https://geo-ege.sdamgia.ru/ | ent-geography | ru
+tool | Грамота.ру: словари и правила | Грамота.ру | https://gramota.ru/ | ent-russian-literature, ent-reading | ru
+video | Российская электронная школа: уроки по предметам | РЭШ | https://resh.edu.ru/ | ent-physics, ent-chemistry, ent-biology, ent-geography, ent-world-history, ent-russian-literature | ru
+
+# UK
+official | TMUA: preparation materials and past papers | UAT-UK | https://esat-tmua.ac.uk/tmua-preparation-materials/ | tmua | en
+official | ESAT: preparation materials | UAT-UK | https://esat-tmua.ac.uk/esat-preparation-materials/ | esat | en
+official | ESAT and TMUA: dates and registration | UAT-UK | https://esat-tmua.ac.uk/ | UK | en
+practice | Isaac Science: physics, maths, chemistry problems | University of Cambridge | https://isaacscience.org/ | UK, csca-physics, ap-physics-1, ap-physics-2 | en
+practice | Physics & Maths Tutor: notes and past papers | PMT | https://www.physicsandmathstutor.com/ | UK, csca-physics, csca-chemistry | en
+practice | STEP Support Programme | University of Cambridge | https://maths.org/step/ | tmua, esat | en
+practice | NRICH: problems that make you think | University of Cambridge | https://nrich.maths.org/ | tmua, esat | en
+practice | UK Mathematics Trust | UKMT | https://ukmt.org.uk/ | tmua | en
+info | UCAS: apply to UK universities | UCAS | https://www.ucas.com/ | UK, IELTS, AP | en
+
+# DE
+official | TestDaF digital: sample tasks with audio and answers | TestDaF-Institut | https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/beispielaufgaben-zum-digitalen-testdaf | DE | de
+official | TestDaF digital: demo version as PDF | TestDaF-Institut | https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF.pdf | DE | de
+official | TestDaF: dates and registration | TestDaF-Institut | https://www.testdaf.de/ | DE | de
+video | Learn German: courses from A1 to C1 | Deutsche Welle | https://learngerman.dw.com/en/overview | DE, ap-german-language-and-culture | en
+practice | Practise German for free | Goethe-Institut | https://www.goethe.de/en/spr/ueb.html | DE, ap-german-language-and-culture | en
+practice | vhs-Lernportal: German courses with tutors | DVV | https://www.vhs-lernportal.de/ | DE, ap-german-language-and-culture | de
+info | DAAD: scholarships and programmes in Germany | DAAD | https://www.daad.de/en/ | DE | en
+info | uni-assist: application to German universities | uni-assist | https://www.uni-assist.de/en/ | DE | en
+
+# FR
+official | DELF B2: exemples de sujets avec audio et corrigés | France Éducation international | https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2/exemples-sujets | FR | fr
+official | DELF B2 : entraînement par épreuve | France Éducation international | https://france-education-international.fr/diplome/delf-tout-public/niveau-b2/entrainement | FR | fr
+official | DELF B2 : manuel du candidat | France Éducation international | https://france-education-international.fr/document/manuel-candidat-delf-b2 | FR | fr
+official | DELF for the general public | France Éducation international | https://www.france-education-international.fr/en/diplome/delf-tout-public | FR | en
+practice | Le français facile: news and exercises by level | RFI | https://francaisfacile.rfi.fr/en/ | FR, ap-french-language-and-culture | en
+practice | Learn French with TV5MONDE | TV5MONDE | https://apprendre.tv5monde.com/en | FR, ap-french-language-and-culture | en
+practice | Le Point du FLE: exercices classés | Le Point du FLE | https://www.lepointdufle.net/ | FR, ap-french-language-and-culture | fr
+info | Campus France: studying in France | Campus France | https://www.campusfrance.org/en | FR | en
+
+# IT
+official | IMAT: official information | MUR | https://accessoprogrammato.mur.gov.it/ | IT | it
+info | Universitaly: programmes and pre-enrolment | MUR | https://www.universitaly.it/ | IT | it
+info | Study in Italy | Italian Foreign Ministry | https://studyinitaly.esteri.it/ | IT | en
+
+# AP, all courses
+official | AP Students: courses, scores, exam dates | College Board | https://apstudents.collegeboard.org/ | AP | en
+official | Which universities give credit for AP | College Board | https://apstudents.collegeboard.org/getting-credit-placement-search-policies | AP | en
+official | Past free-response questions for every AP | College Board | https://apcentral.collegeboard.org/courses/past-exam-questions | AP | en
+official | All AP courses | College Board | https://apcentral.collegeboard.org/courses | AP | en
+
+# Mathematics
+text | Algebra notes and practice problems | Paul's Online Notes | https://tutorial.math.lamar.edu/Classes/Alg/Alg.aspx | sat-math, ap-precalculus, csca-math, ent-math, act | en
+text | Calculus I notes | Paul's Online Notes | https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx | ap-calculus-ab, ap-calculus-bc, csca-math, ent-math | en
+practice | Calculus I problems with full solutions | Paul's Online Notes | https://tutorial.math.lamar.edu/Problems/CalcI/CalcI.aspx | ap-calculus-ab, ap-calculus-bc | en
+text | Calculus II notes | Paul's Online Notes | https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx | ap-calculus-bc | en
+practice | Calculus II problems with full solutions | Paul's Online Notes | https://tutorial.math.lamar.edu/Problems/CalcII/CalcII.aspx | ap-calculus-bc | en
+text | Cheat sheets: algebra, trigonometry, calculus | Paul's Online Notes | https://tutorial.math.lamar.edu/Extras/CheatSheets_Tables.aspx | sat-math, ap-precalculus, ap-calculus-ab, ap-calculus-bc, csca-math, ent-math | en
+text | Common math errors | Paul's Online Notes | https://tutorial.math.lamar.edu/Extras/CommonErrors/CommonMathErrors.aspx | sat-math, ap-calculus-ab, csca-math | en
+text | Maths Is Fun: simple explanations | Maths Is Fun | https://www.mathsisfun.com/ | sat-math, ent-math, ent-mathlit, csca-math, act | en
+tool | Desmos graphing calculator | Desmos | https://www.desmos.com/calculator | sat-math, ap-precalculus, ap-calculus-ab, ap-calculus-bc, ap-statistics, csca-math, act | en
+tool | GeoGebra: geometry, graphs, 3D | GeoGebra | https://www.geogebra.org/ | sat-math, ent-math, csca-math, ap-precalculus | en
+tool | Wolfram Alpha | Wolfram | https://www.wolframalpha.com/ | ap-calculus-ab, ap-calculus-bc, csca-math, ent-math | en | part
+tool | Symbolab: step-by-step solver | Symbolab | https://www.symbolab.com/ | sat-math, ap-calculus-ab, csca-math, ent-math | en | part
+video | 3Blue1Brown: the ideas behind calculus | 3Blue1Brown | https://www.3blue1brown.com/ | ap-calculus-ab, ap-calculus-bc, tmua | en
+video | Single Variable Calculus: lectures and problem sets | MIT OpenCourseWare | https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ | ap-calculus-ab, ap-calculus-bc, tmua | en
+practice | Algebra 1 | Khan Academy | https://www.khanacademy.org/math/algebra | sat-math, ent-math, csca-math, act | en
+practice | Algebra 2 | Khan Academy | https://www.khanacademy.org/math/algebra2 | sat-math, ent-math, csca-math, act | en
+practice | Geometry | Khan Academy | https://www.khanacademy.org/math/geometry | sat-math, ent-math, csca-math, act | en
+practice | Trigonometry | Khan Academy | https://www.khanacademy.org/math/trigonometry | sat-math, ent-math, csca-math, ap-precalculus | en
+practice | Академия Хана на русском | Khan Academy | https://ru.khanacademy.org/ | ent-math, ent-mathlit, ent-physics, csca-math, sat-math | ru
+practice | Хан академиясы қазақша | Khan Academy | https://kk.khanacademy.org/ | ent-math, ent-mathlit, ent-physics | kk
+practice | Khan Academy en español | Khan Academy | https://es.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | es
+practice | 可汗学院 | Khan Academy | https://zh.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | zh
+practice | 칸아카데미 | Khan Academy | https://ko.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | ko
+practice | أكاديمية خان | Khan Academy | https://ar.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | ar
+practice | खान अकैडमी | Khan Academy | https://hi.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | hi
+practice | Khan Academy en français | Khan Academy | https://fr.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | fr
+practice | Khan Academy em português | Khan Academy | https://pt.khanacademy.org/ | sat-math, csca-math, ap-calculus-ab | pt
+practice | Brilliant: maths by solving | Brilliant | https://brilliant.org/ | sat-math, tmua, csca-math | en | part
+text | Stat Trek: statistics and probability | Stat Trek | https://stattrek.com/ | ap-statistics | en
+
+# Science
+tool | PhET: simulations for physics, chemistry, biology | University of Colorado | https://phet.colorado.edu/ | ap-physics-1, ap-physics-2, ap-chemistry, ap-biology, csca-physics, csca-chemistry, ent-physics, ent-chemistry, esat | en
+video | Flipping Physics: AP Physics 1 | Flipping Physics | https://www.flippingphysics.com/ap-physics-1.html | ap-physics-1 | en
+video | Flipping Physics: all videos | Flipping Physics | https://www.flippingphysics.com/ | ap-physics-1, ap-physics-c-mechanics, csca-physics | en
+text | The Physics Classroom: tutorials and interactives | The Physics Classroom | https://www.physicsclassroom.com/ | ap-physics-1, ap-physics-2, csca-physics, ent-physics, esat | en
+practice | Calc Pad: physics problems with audio help | The Physics Classroom | https://www.physicsclassroom.com/calcpad | ap-physics-1, csca-physics | en
+video | Classical Mechanics | MIT OpenCourseWare | https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/ | ap-physics-c-mechanics | en
+video | Physics II: Electricity and Magnetism | MIT OpenCourseWare | https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/ | ap-physics-c-electricity-and-magnetism | en
+video | Principles of Chemical Science | MIT OpenCourseWare | https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/ | ap-chemistry, csca-chemistry | en
+practice | High school chemistry | Khan Academy | https://www.khanacademy.org/science/hs-chemistry | csca-chemistry, ent-chemistry, ap-chemistry, imat | en
+practice | High school biology | Khan Academy | https://www.khanacademy.org/science/hs-bio | ent-biology, ap-biology, imat | en
+text | Chemistry LibreTexts | LibreTexts | https://chem.libretexts.org/ | ap-chemistry, csca-chemistry, imat | en
+tool | Ptable: interactive periodic table | Ptable | https://ptable.com/ | ap-chemistry, csca-chemistry, ent-chemistry, imat | en
+text | Learn.Genetics | University of Utah | https://learn.genetics.utah.edu/ | ap-biology, ent-biology, imat | en
+practice | The Biology Corner: worksheets | The Biology Corner | https://www.biologycorner.com/ | ap-biology, ent-biology | en
+text | Our World in Data | Our World in Data | https://ourworldindata.org/ | ap-environmental-science, ap-human-geography, ap-macroeconomics, ent-geography, IELTS | en
+
+# Humanities, economics, computer science
+video | AP US History study guide with videos | Gilder Lehrman Institute | https://www.gilderlehrman.org/ap-us-history | ap-united-states-history | en
+text | OER Project: World History for AP | OER Project | https://www.oerproject.com/ | ap-world-history-modern, ent-world-history | en
+text | Internet History Sourcebooks: primary sources | Fordham University | https://sourcebooks.fordham.edu/ | ap-european-history, ap-world-history-modern, ent-world-history | en
+text | The U.S. Constitution, clause by clause | National Constitution Center | https://constitutioncenter.org/the-constitution | ap-united-states-government-and-politics, ap-united-states-history | en
+text | Oyez: Supreme Court cases | Oyez | https://www.oyez.org/ | ap-united-states-government-and-politics | en
+text | Congress.gov | Library of Congress | https://www.congress.gov/ | ap-united-states-government-and-politics | en
+tool | Population pyramids for every country | PopulationPyramid.net | https://www.populationpyramid.net/ | ap-human-geography, ent-geography | en
+tool | Gapminder: the world in charts | Gapminder | https://www.gapminder.org/ | ap-human-geography, ap-comparative-government-and-politics | en
+text | Simply Psychology | Simply Psychology | https://www.simplypsychology.org/ | ap-psychology | en
+text | Noba: psychology textbooks | Noba | https://nobaproject.com/ | ap-psychology | en
+video | MRU: microeconomics and macroeconomics | Marginal Revolution University | https://www.mruniversity.com/ | ap-macroeconomics, ap-microeconomics | en
+text | Economics and personal finance lessons | Federal Reserve Education | https://www.econlowdown.org/ | ap-macroeconomics, ap-microeconomics, ap-business-with-personal-finance | en
+practice | CodingBat: short Java exercises | CodingBat | https://codingbat.com/java | ap-computer-science-a | en
+text | Java tutorial | W3Schools | https://www.w3schools.com/java/ | ap-computer-science-a | en
+practice | Computer Science Principles course | Code.org | https://code.org/en-US/curriculum/computer-science-principles | ap-computer-science-principles | en
+practice | picoCTF: security puzzles | Carnegie Mellon University | https://picoctf.org/ | ap-cybersecurity | en
+text | Cyber.org: cybersecurity lessons | CYBER.ORG | https://www.cyber.org/ | ap-cybersecurity | en
+text | Smarthistory: art explained | Smarthistory | https://smarthistory.org/ | ap-art-history | en
+text | Timeline of Art History | The Met | https://www.metmuseum.org/toah/ | ap-art-history | en
+tool | Google Arts & Culture | Google | https://artsandculture.google.com/ | ap-art-history, ap-drawing, ap-2-d-art-and-design, ap-3-d-art-and-design | en
+tool | MoMA collection online | MoMA | https://www.moma.org/collection/ | ap-art-history, ap-2-d-art-and-design, ap-3-d-art-and-design | en
+practice | Drawabox: drawing exercises from zero | Drawabox | https://www.drawabox.com/ | ap-drawing | en
+practice | Music theory lessons | musictheory.net | https://www.musictheory.net/lessons | ap-music-theory | en
+practice | Ear training and theory exercises | teoria | https://www.teoria.com/ | ap-music-theory | en
+text | Purdue OWL: academic writing and citations | Purdue University | https://owl.purdue.edu/owl/purdue_owl.html | ap-english-language-and-composition, ap-seminar, ap-research, IELTS | en
+text | American Rhetoric: famous speeches | American Rhetoric | https://www.americanrhetoric.com/ | ap-english-language-and-composition | en
+text | Poems and essays on poetry | Poetry Foundation | https://www.poetryfoundation.org/ | ap-english-literature-and-composition | en
+text | Classic books for free | Project Gutenberg | https://www.gutenberg.org/ | ap-english-literature-and-composition, sat-rw | en
+text | Latin texts with notes and vocabulary | Dickinson College | https://dcc.dickinson.edu/ | ap-latin | en
+text | The Latin Library | The Latin Library | https://www.thelatinlibrary.com/ | ap-latin | la
+tool | Perseus: Latin texts and word study | Tufts University | https://www.perseus.tufts.edu/hopper/ | ap-latin | en
+practice | Ver-taal: ejercicios de español con vídeo y audio | Ver-taal | https://ver-taal.com/ | ap-spanish-language-and-culture | es
+text | Centro Virtual Cervantes | Instituto Cervantes | https://cvc.cervantes.es/ | ap-spanish-language-and-culture, ap-spanish-literature-and-culture | es
+text | Biblioteca Virtual Miguel de Cervantes | Universidad de Alicante | https://www.cervantesvirtual.com/ | ap-spanish-literature-and-culture | es
+text | RaiPlay Sound: podcast e audiolibri | Rai | https://www.raiplaysound.it/ | ap-italian-language-and-culture | it
+text | Italiano per stranieri: risorse gratuite | Loescher | https://www.loescher.it/italianoperstranieri | ap-italian-language-and-culture | it
+practice | BBC Languages: Spanish, French, German, Italian | BBC | https://www.bbc.co.uk/languages/ | ap-spanish-language-and-culture, ap-french-language-and-culture, ap-german-language-and-culture, ap-italian-language-and-culture | en
+
+# Study skills and memory
+tool | Anki: cards that come back when you forget | Anki | https://ankiweb.net/ | HSK, JLPT, TOPIK, IELTS, imat | en
+tool | Quizlet: ready-made card sets | Quizlet | https://quizlet.com/ | HSK, TOPIK, sat-rw, ap-psychology | en | part
+video | Crash Course Study Skills | Crash Course | https://thecrashcourse.com/topic/studyskills/ | AP, SAT, ACT | en

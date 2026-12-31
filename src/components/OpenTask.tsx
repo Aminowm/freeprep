@@ -18,7 +18,7 @@ export function OpenTask({ q, lang, onDone }: { q: Question & { k: 'open' }; lan
       <div className="between"><span className="small muted num">{t('q.words', { n: text.trim() ? text.trim().split(/\s+/).length : 0 })}</span>
         <button type="button" className="btn line" aria-expanded={model} onClick={() => setModel(true)} disabled={model}>{t('q.model')}</button></div>
       {model && <>
-        <div className="passage" lang={lang}><Rich text={q.e} /></div>
+        <div className="passage" lang={lang} dir="ltr"><Rich text={q.e} /></div>
         <fieldset className="opts"><legend className="legend" style={{ marginBottom: '0.6rem' }}>{t('q.selfCheck')}</legend>
           {q.a.map((p, i) => <button key={i} type="button" role="checkbox" aria-checked={ok.includes(i)} className="opt sq" lang={lang} onClick={() => setOk(ok.includes(i) ? ok.filter((x) => x !== i) : [...ok, i])}><span className="key" aria-hidden="true">{ok.includes(i) ? '✓' : ''}</span><span>{p}</span><span /></button>)}
         </fieldset>

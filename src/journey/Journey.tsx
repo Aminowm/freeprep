@@ -23,7 +23,7 @@ function hasWebGL() {
 }
 
 export function Journey() {
-  const { t, lang } = useT()
+  const { t, lang, list } = useT()
   const s = useStore()
   const root = useRef<HTMLDivElement>(null)
   const back = useRef<HTMLDivElement>(null)
@@ -92,7 +92,7 @@ export function Journey() {
   const { place, dest, year } = s.goal
   const suggested = destinations.find((d) => d.id === place)?.tracks ?? []
   const tracks = s.goal.tracks ?? []
-  const letter = useMemo(() => ({ dear: t('home.dearSir'), ask: t('home.letter'), dest: dest?.trim() ?? '', place: place ? t(`dest.${place}` as Key) : '', year: year ? String(year) : '' }), [t, dest, place, year])
+  const letter = useMemo(() => ({ dear: t('home.dearSir'), ask: t('home.letter'), dest: dest?.trim() ?? '', place: list(place && t(`dest.${place}` as Key), !!year && String(year)) }), [t, list, dest, place, year])
   const gates = useMemo(() => (tracks.length ? tracks : s.courses.map((c) => byId[c]?.track).filter((x, i, a) => x && a.indexOf(x) === i)).map((x) => trackName[x]), [tracks.join(), s.courses.join()]) // eslint-disable-line react-hooks/exhaustive-deps
   const stamps = useMemo(() => s.courses.map((id) => byId[id]).filter(Boolean).map((e) => ({ id: e.id, name: e.short, color: stampColor(e) })), [s.courses])
   const setTrack = (x: string) => s.setGoal({ tracks: tracks.includes(x) ? tracks.filter((y) => y !== x) : [...tracks, x] })

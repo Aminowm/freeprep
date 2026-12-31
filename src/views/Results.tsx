@@ -15,7 +15,7 @@ export const percent = (m: Mock) => {
 }
 
 export function Results() {
-  const { t, date } = useT()
+  const { t, date, list } = useT()
   const sp = useSearchParams()
   const s = useStore()
   const want = sp.get('add')
@@ -39,7 +39,7 @@ export function Results() {
           const e = byId[m.course]
           return <li key={m.id}><div className="item" style={{ gridTemplateColumns: '3.4rem minmax(0,1fr) auto auto' }}>
             <Stamp exam={e} width="3.4rem" />
-            <span>{m.official ? <span lang={e.lang} style={{ fontWeight: 600 }}>{e.title}</span> : <L href={`/results/${m.id}`} lang={e.lang} style={{ fontWeight: 600 }}>{e.title}</L>}<br /><span className="small muted">{m.official ?? t('results.ours')}, {date(m.at, { day: 'numeric', month: 'short', year: 'numeric' })}</span></span>
+            <span>{m.official ? <span lang={e.lang} style={{ fontWeight: 600 }}>{e.title}</span> : <L href={`/results/${m.id}`} lang={e.lang} style={{ fontWeight: 600 }}>{e.title}</L>}<br /><span className="small muted">{list(m.official ?? t('results.ours'), date(m.at, { day: 'numeric', month: 'short', year: 'numeric' }))}</span></span>
             <span className="num" style={{ font: '750 1.6rem/1 var(--display)' }}>{m.score}<span className="muted" style={{ fontSize: '0.7em' }}>/{m.max}</span></span>
             <button type="button" className="btn icon quiet" onClick={() => confirm(t('results.deleteAsk')) && s.removeMock(m.id)}><Icon name="close" /><span className="vh">{t('remove')}</span></button></div></li>
         })}</ul></section>
