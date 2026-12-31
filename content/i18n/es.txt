@@ -129,6 +129,7 @@ Dominado
 Conocido: 70% de aciertos. Seguro: 85% en al menos 5 respuestas. Dominado: también acertado en un simulacro.
 # topic
 Video
+Lista de reproducción
 Canal: {name}
 Más videos en YouTube
 Todavía no hemos elegido un video para este tema.

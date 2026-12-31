@@ -122,6 +122,7 @@
   "level.mastered": "Maîtrisé",
   "level.how": "Connu : 70 % de bonnes réponses. Sûr : 85 % sur au moins 5 réponses. Maîtrisé : juste aussi dans un examen blanc.",
   "topic.video": "Vidéo",
+  "topic.playlist": "Playlist",
   "topic.videoBy": "Chaîne : {name}",
   "topic.moreVideos": "Autres vidéos sur YouTube",
   "topic.noVideo": "Nous n’avons pas encore choisi de vidéo pour ce thème.",

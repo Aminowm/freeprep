@@ -122,6 +122,7 @@
   "level.mastered": "掌握",
   "level.how": "了解：正确率 70%。熟练：至少 5 次作答，正确率 85%。掌握：在模拟考试中也答对。",
   "topic.video": "视频",
+  "topic.playlist": "播放列表",
   "topic.videoBy": "频道：{name}",
   "topic.moreVideos": "在 YouTube 查看更多视频",
   "topic.noVideo": "我们还没有为这个主题挑选视频。",

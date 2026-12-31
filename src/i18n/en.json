@@ -122,6 +122,7 @@
   "level.mastered": "Mastered",
   "level.how": "Familiar: 70% right. Confident: 85% of at least 5 answers. Mastered: also right in a mock.",
   "topic.video": "Video",
+  "topic.playlist": "Playlist",
   "topic.videoBy": "Channel: {name}",
   "topic.moreVideos": "More videos on YouTube",
   "topic.noVideo": "We have not picked a video for this topic yet.",

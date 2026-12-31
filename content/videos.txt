@@ -1,0 +1,882 @@
+# Videos for topics. One line: key [language] id [| title] [| author]
+# key: "2.1" a topic, "2" a whole unit, "*" the whole course. An id that starts with PL is a playlist.
+# Titles and authors come from content/youtube.json (saved YouTube pages). A title is written here only
+# when YouTube gives a machine translation of it. After "=" goes the course id and its usual language.
+
+= sat-math en
+1.1 vrPbC9fao6Y
+1.2 yIA8hlzqBJ8
+1.3 HvbO5lYbXu0
+1.4 DG5-fGaL4PE
+1.4 780HFsvdh1c
+1.5 DiO2sPNgRJQ
+1.5 y7OORNchfJo
+2.1 bOe7t_ibbJM
+2.1 dh0N7bsaWn0
+2.1 Koauf-3CS8Y
+2.2 zvczFfWx40k
+2.2 c95hYobnS9M
+2.3 ZLp-3Z8jouo
+2.3 WlW6oZ6_GNY
+2.3 Kr7ns3CZ6o0
+3.1 HFticqOjvH4
+3.1 K9fLV9mwYmY
+3.2 EuzcYMTIDjg
+3.3 HtkQbzDXKDA
+3.3 ZPRskA0r2-w
+3.4 EBsGtgRs2YY
+3.4 P_gS6MmfXG8
+3.5 WxaeGvqhs1A
+3.6 EpIglJ84NKk
+3.6 97sijd-hSG4
+4.1 KQpliPT8ZTs
+4.2 Axr42x4b-58
+4.3 czpNWt72Lek
+4.3 _5UDoYEkHvg
+4.4 NJ5iL9sAVpU
+4.4 Ecs2nBEfejI
+* T-hgOvYTBPU
+
+= sat-rw en
+1.1 -zr4eCY3788
+1.1 dFQaoOGYhTk
+1.1 r3dD_SqJvpk
+1.2 SFXIJyarHZw
+1.2 23dEUMLvpag
+1.2 1Iz8AbdIPgc
+1.3 sLWoMHJyAwQ
+1.3 hBbZtGoBA44
+1.3 ZwTf83v-G5o
+2.1 dDEpiHCz5RM
+2.1 E8uWjDlKOgw
+2.2 F2wQ3O9BdVk
+2.2 POcYofMngBw
+2.2 xhYvUV2NQ3g
+2.3 PUsAXF_E6h8
+2.3 CaqO88lutZY
+2.3 cCk-vFVgPbc
+2.4 Z1C1-JhSVrE
+2.4 ANkK_ecpZZY
+2.4 BBvhElmM3Zg
+3.1 -0bZQuTwheU
+3.1 HY2163_feRk
+3.2 K37bw7WiF2I
+3.2 d82bpshR4rI
+3.2 qcI-mC4qgtI
+4.1 893t2iCvdJo
+4.1 kz_P_b3H0oA
+4.1 VaTPlXQ5xzs
+4.2 8kMZq4jJZMM
+4.2 lo7LFbac_9o
+4.2 sVtASxq4hng
+
+= ielts en
+1.1 WYl9PX7Ua_Q
+1.1 hgvdWYSWMRM
+1.2 wBayqyUoejg
+1.2 QR4vXN974bU
+1.3 A0u2IGNmAcQ
+1.3 fLgTfeP7fUA
+1.4 kF_Ox2d4mSI
+1.5 1Nvm3OZM2MA
+1.5 hBw2_ilz6eU
+1.5 CwTc5jdxstA
+2.1 i1vqbto3C_E
+2.1 3Gj2EGaLbrk
+2.1 UKdZALEoa4o
+2.2 as6l3Nw5eSs
+2.2 AkW0IeF46cA
+2.3 W1kuA2GuXks
+2.3 d6ou1eTJH3I
+2.3 _HomSxvEl24
+2.4 5kOuxAXDT-A
+2.4 aQAcJbZ7Iyg
+2.4 _6jgygopp40
+3.1 oTe_2hmSHvw
+3.1 E3U1Y1jgGls
+3.1 PLOSo0A8ngEXWhD3_yisOF0qBB4e6sWx01
+3.2 YngqHl_BLOU
+3.2 y9Gn6aVRqaI
+3.2 PLOSo0A8ngEXUNqNesQ6cFtmtsL95UZWYh
+4.1 E0jCDsWoM1A
+4.2 f5t8EQrg5dI
+4.3 KaK-VDFqgHc
+1 NUIU22KcJ4Q
+1 PLWWR_9t3vo3NS9_H5lJkQdzSlUj25jEAA
+2 82YKeI784YU
+4 PLOSo0A8ngEXUYH1yBcpEdpQafYzV-xS0x
+
+= topik-1 ko
+1.1 en IL84LSDV_2o
+1.1 HYQSZQB-VvE
+1.2 en QyNszuanK24
+1.2 D9KotYa4pI4
+1.2 Q32vlXr4NC8
+1.3 en KynVJKydsxc
+1.3 dMvnFysxLTY
+1.4 en SjYecksPWPE
+1.4 HglFmsVeCN4
+1.5 en wgN_cQZngmA
+1.5 -gKSbDKygx0
+1.6 en r00I3P6OaGg
+1.6 L24C26wJJaE
+1.7 en ycKgqi0JzM4
+1.7 en qrPZHDPpNx0
+1.7 Xbl0PUysD-k
+1.7 kCzuaG2Lvto
+2.1 en psC4EMcWTTk
+2.1 Wmw_mVuOZXU
+2.2 en Vdg-6sQBF2M
+2.2 en pWjbicrwfDo
+2.3 en 9Yon88fvkYE
+2.3 39VAtNaoFt8
+2.4 en I42ttn0WeQg
+2.4 gF4R4D2lSTI
+2.5 en xYVR8qnDrzQ
+2.5 en 1zvyazaLLJQ
+2.5 YD69x_m-3Hs
+2.5 MALXQ7VEmFQ
+2.6 en hvH8eyE5o5s
+2.6 oD5ov5ob9Ww
+2.7 en ePJ9jR0YXCw
+2.7 KJqvYSXie3Q
+2.7 0x3tq7aVhRQ
+* en dOiBdHjSxOE
+
+= csca-math en
+1.1 fgtWDCZDAek
+1.1 NA0dyUd6ETs
+1.1 J74yyDeirN8
+1.2 JgEyyyGnrgk
+1.2 PiB_UI8af-0
+2.1 YvT5LdaUrU0
+2.1 qQphIRsDDy4
+2.1 72SwMb5bB9U
+2.1 ru 5ByEHUIz0rA | Исследование функции. 10 класс
+2.2 ATehY3VtSz8
+2.2 D6bg1FEpbfA
+2.2 kM4oaVpQrr0
+2.2 ru jhdjNZ3tl9Q
+2.3 LgbyCnO-mpY
+2.3 aOtBDyvbiwQ
+2.3 8qpV7yhVT2s
+2.3 ru rLVNwpjrhXY | Простейшие тригонометрические уравнения. 10 класс
+2.4 d-CAQnL4YRM
+2.4 Dd_UL_dHPbg
+2.4 ru Izb3IVFsW8s | Арифметическая прогрессия
+2.5 LrIAQWEQgmU
+2.5 GdLJxkZkqO0
+2.5 YAh5oNhgOQA
+2.5 ru rasv7nyrKPc | Производная
+3.1 lW4XcGURZqA
+3.1 Ft2_QtXAnh8 | Linear Equations - Algebra | The Organic Chemistry Tutor
+3.1 u_39J-syjB0 | Graphing Circles and Writing Equations of Circles In Standard Form | The Organic Chemistry Tutor
+3.2 PLrgwD9TleU | Conic Sections: Circles, Ellipses, Parabolas, Hyperbola | The Organic Chemistry Tutor
+3.2 OPSCKXXvWiM | Writing Equations of Ellipses In Standard Form and Graphing Ellipses | The Organic Chemistry Tutor
+3.2 YXt-az5HFgc
+3.2 EzIYY-ML1BI
+3.3 VzX8KJKFhlM | Dot Product of Two Vectors | The Organic Chemistry Tutor
+3.3 ru HmtZxlcQRJ8 | Скалярное произведение векторов
+3.4 OQz1ydBcQSA | Complex Numbers: Basic Operations | The Organic Chemistry Tutor
+3.4 ru PSTZzpL11mM | Комплексные числа. 11 класс
+3.4 ru VdygZNGxwcU | Действия над комплексными числами в алгебраической форме. 11 класс
+3.5 8onylJ72ZPQ | Volume of a Pyramid | The Organic Chemistry Tutor
+3.5 LypmeZ0tnJA | Volume of a Cone | The Organic Chemistry Tutor
+3.5 EbiwNnyDUoM | Volume and Surface Area of a Sphere | The Organic Chemistry Tutor
+3.5 ru vu3uADNK2iA | Пирамида. 11 класс
+4.1 H5QbFdMsyfQ
+4.1 JzIKI_jd4vM
+4.1 ru 8RuhpsayQJg | Вероятность события. 9 класс
+4.2 SzZ6GpcfoQY | Calculating the Mean, Variance and Standard Deviation, Clearly Explained | StatQuest with Josh Starmer
+4.2 deIQeQzPK08
+4.3 gHBL5Zau3NE | Normal Distribution & Probability Problems | The Organic Chemistry Tutor
+4.3 CjF_yQ2N638
+
+= ent-math ru
+1.1 Z2Wr2VYu52U | Корень n-й степени и его свойства. 11 класс
+1.1 tRWovbJl-AE | Степень с рациональным показателем. 11 класс
+1.1 kk Fof74LLXwvo
+1.1 kk is0hJX6O1xU | Рационал көрсеткішті дәреже және оның қасиеттері. 11 сынып.
+1.2 BsVTA13cwkQ | Преобразование выражений
+1.2 9G-i_vNJ5H0 | Разложение на множители
+1.2 kk my8XUiunTyk | Дәрежесі және түбірі бар өрнектерді түрлендіру. 11 сынып.
+1.3 Fw5L1kiaZg4 | Логарифм числа. 11 класс
+1.3 jhdjNZ3tl9Q
+1.3 bedEE55Bd8A | Логарифмы
+1.3 kk 0Rod1g3GQEY
+2.1 vKliFIbK-VY | Теорема Виета
+2.1 jkRalyht1Ls | Биквадратное уравнение
+2.1 VyvafJN8_1E | Уравнения и неравенства с корнями
+2.2 ytn2FF6_wQo | Показательные уравнения. 11 класс
+2.2 n6mhxgkq2EY | Логарифмические уравнения. 11 класс
+2.2 Sip4WQ_YjP4 | Показательные неравенства. 11 класс
+2.2 A6kYf0XbCbk | Показательные уравнения
+2.2 kk AeglVwEPPZA | Көрсеткіштік және логарифмдік теңсіздіктер. 11 сынып.
+2.3 lbLyQkhtCcU | Способы решения систем нелинейных уравнений. 9 класс
+2.3 PLdTniHoWI25y_PB3PtZmaY_W8240n-Jbc | Системы уравнений из ОГЭ по математике
+2.3 kk ioo95QEJFqE
+2.4 rLVNwpjrhXY | Простейшие тригонометрические уравнения. 10 класс
+2.4 AHIyJDvRErE | Преобразование тригонометрических выражений
+2.4 Rwp1ri3lsq0 | Тригонометрические уравнения
+2.4 kk -zSvQCVNW0k
+3.1 n1JeKQMovkE | Область определения функции
+3.1 wyy3RoxWJ8I | Чётные и нечётные функции. 10 класс
+3.1 5ByEHUIz0rA | Исследование функции. 10 класс
+3.1 kk EXrZotMOfes
+3.2 rasv7nyrKPc | Производная
+3.2 laBYWcNKG_Q | Производная, примеры
+3.2 PLdTniHoWI25x1sJ2Wq7JzRHeYwxAAh5Hu | Производная на графиках
+3.3 _yqDP_EtM50 | Первообразная. 11 класс
+3.3 5xFJBunQYSI | Определённый интеграл. 11 класс
+3.3 HGvKe-Y5T_c | Криволинейная трапеция и её площадь. 11 класс
+3.3 kk MQ0u4VEYiM4
+3.3 kk 8XR_rf8SGQU
+3.4 zitfO5qW2J8 | Арифметическая прогрессия. 9 класс
+3.4 0pp964aL2zs | Геометрическая прогрессия. 9 класс
+3.4 kk hAFxkTJVhMc
+3.4 kk 1i6sWqAgiBE
+4.1 ETD193TPKkk | Теорема косинусов
+4.1 ccKzzCuo7_o | Теорема синусов
+4.1 _P05Ok30TWE | Теорема Пифагора
+4.2 PLdTniHoWI25yAz-_MnsbU8koiQEMf7iqs | Планиметрия, простые задачи
+4.2 PLdTniHoWI25yDxkQqWec4YvmqFRkjyAC9 | Геометрия, все задачи
+4.3 HmtZxlcQRJ8 | Скалярное произведение векторов
+4.3 CJOt3vy20vs | Векторы в пространстве
+4.3 PLdTniHoWI25wSLMU8bMV4rl_4r0I7Fj2L | Координатная плоскость
+4.4 zC5AaNBqHB4 | Призма и её элементы. 11 класс
+4.4 vu3uADNK2iA | Пирамида. 11 класс
+4.4 hV_aBES7jzM | Теорема о трёх перпендикулярах
+4.4 yCmO9o_784U | Сечения многогранников
+4.4 kk 28DAXNIcl8Y
+4.4 kk gPpvy7EYN3k
+5.1 yyccBFla9z8
+5.1 u40tWPVu6UA | Комбинаторика. Перестановки. 10 класс
+5.1 Pf8igP1xyTY | Комбинаторика. Сочетания. 10 класс
+5.1 kk yZzQAOQBfZA
+5.1 kk kVyyVaq0atY
+5.2 8RuhpsayQJg | Вероятность события. 9 класс
+5.2 3TY6jc71_eQ | Задачи на вероятность
+5.2 PLdTniHoWI25xOsT4lF6savhS7Zy1EPX4y | Теория вероятностей
+* PLCRqj4jDCIYkvncJABWMBYYp1E4YAzyui | Алгебра, варианты ЕНТ
+* kk PLCRqj4jDCIYnYkWNL94B8x3fdVZQUW1ji | Алгебра, ҰБТ нұсқалары
+* kk PLP7XhKgy25vqzpRnWixQXo55349zD-xjl | Математика ҰБТ, нұсқа талдау
+
+= ent-mathlit ru
+1.1 oSGScjlsOWQ
+1.2 TWwHFUg-920
+1.2 _UYurYtI_oo
+1.2 MgRbBkg19lY
+1.3 96V1r8QeJvo
+2.1 6Op9gqSJHUE
+2.2 4ms2Vy8pS3o
+2.3 Sg5mrqZcGQk
+2.3 mVYLwwa8yx0
+3.1 J7_0UK37uKk
+3.1 iG2XlahFG_g
+3.1 EYPQd5nhFM0
+3.1 kKKWc2diQHI
+3.2 x6xuAYEOwmw
+3.2 -9ON4DNflyg
+* PLGfOjbqAzLPHg3LUZk-ArSLhbHYXYad2H | Математическая грамотность, варианты ЕНТ | Математик ЕНТ
+* kk PLP7XhKgy25vpz6DbDPWRaHBwZQhApwBJg | Математикалық сауаттылық ҰБТ, нұсқа талдау
+
+= ap-calculus-ab en
+1.1 V98KUHeyQWQ
+1.1 TXTGDlDr2JM
+1.2 cqOHGzG01lo
+1.2 b1jrYrWHVfw
+1.3 PLSQl0a2vh4HBReS9_V4QYOnqP2aguahxS | Limits and continuity | Khan Academy
+1.4 ufcSuOwXirg
+1.4 cHp3foku50g
+1.4 F6ydE70SeeU
+1.5 KWVlHJaDxkg
+2.1 tfdPnsp9bck
+2.2 j7P7dNbNoME
+2.3 Qgdm04QqyDs
+2.3 qF96Ayj5mgE
+2.4 8bTwuyLmzQ8
+3.1 1w6t_LkyJFU
+3.2 qCkUfBiWeX8
+3.3 1dkGdEjXHZc
+3.3 OGRiQbphPfU
+3.4 gzC-2D_I5U4
+4.1 3NTNoy1bdHI | Calculus AB/BC – 4.2 Straight-Line Motion: Connecting Position, Velocity, and Acceleration | The Algebros
+4.2 fnDT0a1RxP0 | Calculus AB/BC – 4.4 Introduction to Related Rates | The Algebros
+4.2 tpQM5-r5pgg | Calculus AB/BC – 4.5 Solving Related Rates Problems | The Algebros
+4.3 6vCK3l_ob24 | Calculus AB/BC – 4.6 Approximating Values of a Function Using Local Linearity and Linearization | The Algebros
+4.4 kQOQH0ki6hY | Calculus AB/BC – 4.7 Using L'Hopital's Rule for Determining Limits of Indeterminate Forms | The Algebros
+4.4 Gh48aOvWcxw | L'Hopital's rule | The Organic Chemistry Tutor
+5.1 1Hz2h-AAeM8 | Calculus AB/BC – 5.1 Using the Mean Value Theorem
+5.2 AF94eEFHWLI
+5.3 CutK-XSnJew
+5.4 ZzW-kBLtHgA
+5.4 pHSNPkbpcfk
+6.1 Tc4Ix6NmKZE
+6.2 fdJ-NdflShM
+6.3 Bl5H1DKCM90
+6.4 VOD8ItScG2I
+7.1 ijA_c48-AxQ
+7.2 UYxf-G2dgPQ
+7.3 whbcQMVsJF0
+8.1 jG8rlgtO-HM | Calculus AB/BC – 8.1 Average Value of a Function on an Interval
+8.2 V2GyKVCysHk
+8.3 jCFtJZ-DcuE
+8.4 bbqmCGWtcDM
+8.4 dN7mS08yrc8
+8.4 ehb2Ykjr0hU
+
+= ap-calculus-bc en
+1 PLxRSX8UqzWceAGi1vKuXTXlc_GkIW7OIO | Calculus: Unit 1 | The Algebros
+2 PLxRSX8UqzWcfglyGBZU8QK3e_4XkGiqY- | Calculus: Unit 2 | The Algebros
+3 PLxRSX8UqzWcdKHyJZAyKEEud_-G-rDyjW | Calculus: Unit 3 | The Algebros
+4 PLxRSX8UqzWcdLw5vOJOeNwa2PxsWUkICd | Calculus: Unit 4 | The Algebros
+5 PLxRSX8UqzWccPUnMBBYdxe2v55eOgQxuj | Calculus: Unit 5 | The Algebros
+6 PLxRSX8UqzWcegddqpyKxPAzoHvk5pgldg | Calculus: Unit 6 | The Algebros
+7 PLxRSX8UqzWcfPBOfC_I1rWVN87eoPp6Ta | Calculus: Unit 7 | The Algebros
+8 PLxRSX8UqzWccSg2Y2U0E2-xvLPQaXfbK- | Calculus: Unit 8 | The Algebros
+9 PLxRSX8UqzWcdl-SdkB2e5naj78cQDJ2uZ | Calculus: Unit 9 | The Algebros
+9 Tw4q1rs2Dqg
+10 PLxRSX8UqzWcfHZ4kGyvTYrdEFw-RhcWJI | Calculus: Unit 10 | The Algebros
+10 PLSQl0a2vh4HDe1hn9KwPKKhzVOXeR_SeO | Series | Khan Academy
+
+= ap-precalculus en
+1 PLxRSX8UqzWcd3z7l8yBNgrOgUroFEjDkW | AP Precalculus: Unit 1A | The Algebros
+1 PLxRSX8UqzWcc5Syr9c3G7MEXOyehvlQ47 | AP Precalculus: Unit 1B | The Algebros
+2 PLxRSX8UqzWcdx6TJgvX0r6ON9r67Xa5mb | AP Precalculus: Unit 2A, Exponential and Logarithmic Functions | The Algebros
+3 PLxRSX8UqzWcdYHq6FB5HzPDaDWkzeRRA2 | AP Precalculus: Unit 3A | The Algebros
+3 PLxRSX8UqzWcdO4WS6xsl9s2UpNeIynSKz | AP Precalculus: Unit 3B | The Algebros
+4 PLxRSX8UqzWcerBkmJbAGFRMXyG4HYPqUY | AP Precalculus: Unit 4A | The Algebros
+4 PLxRSX8UqzWcdVcGetUHriMIKpb5vf_6TF | AP Precalculus: Unit 4B | The Algebros
+
+= ap-statistics en
+1 y3-_cbFkq0Q
+2 im1o4yDSyNI
+3 PY5KgTBAyiM
+4 yDiUew_wkD0
+5 zzyu5v-0yXk
+* PL6334s8hsQG0xrOsjAXk8v8l7xTf8ZFUb | AP Statistics Complete Course (2026 CED)
+
+= ap-computer-science-a en
+1 YFHUgekDsMA
+1 fRZASLejaNw
+2 0FkpTxC1VHo
+2 2jR64liASbo
+3 KVMKjW9Ei2Q
+4 jWh9KXZuwAI
+4 UqSKjot9RnE
+4 T-H_rGyFjh0
+
+= ap-computer-science-principles en
+1 NL1Ddko7mlA
+2 EnA4DGlJHfA
+3 L3Cy872cRmU
+4 3FwIe6O0vf0
+5 tmFyuN97OFI
+
+= ap-biology en
+1 rQFfo-GHSDI
+2 6iUtgOkYdCI
+3 w9QNYU22V2k
+4 EYVj-XZEoy4
+5 xRQihP1gh_Q
+6 oBKcEeqTSIE
+7 B8sxMQMBwfo
+8 EpwyToBi1aI
+
+= ap-chemistry en
+1 7HnHjnZbYNk
+2 GBFM7Ti-P34
+3 a03QTLXKwzY
+4 _pRQDF8XljI
+5 LpALtjcPjOw
+6 IqtAdKi-hfE
+7 KvtHXgkG-us
+8 vBAhEtKxZ34
+9 Ie-ilySLvHA
+
+= ap-environmental-science en
+1 PLlk-I8-VuM_tdOB1ttMZ2BnK4mp04ntAZ
+2 PLlk-I8-VuM_uT-Ev9qXlojRQ04NSfoY-m
+3 PLlk-I8-VuM_ufxiwJJrsOxIHj826OgPbn
+4 PLlk-I8-VuM_sri22va3OXgdzjTd755eMS
+5 PLlk-I8-VuM_snxCKto2KpL_76zqDEJ8TW
+6 PLlk-I8-VuM_sBr-J1qm56W131KyaW5GVg
+7 PLlk-I8-VuM_tgCQiA7W7f1nOYB5N-zjPi
+8 PLlk-I8-VuM_tTqo1ewqo0AJD5hqtgJEYd
+9 PLlk-I8-VuM_vdjYO5EamZCxsOxJA_b3Zo
+
+= ap-physics-1 en
+1 qP-9wwRrJbg
+2 syJ6Bmmquh8
+3 dyueNvRuxic
+4 ufXw3CgzJCk
+5 uZCqkfmFkCU
+6 ktMu1bXQbks
+7 wgEyKvMN2ME
+8 C9JgVBg7L7Q
+1 PLd2HWlWc-MsyF2HDiAFo9TrFqOC68u8eI
+2 PLd2HWlWc-Msw8GfdaErSbm7G2mnrrmOoS
+3 PLd2HWlWc-MsyiCw5iwXyeAxAffP-R8VVE
+4 PLd2HWlWc-MsyHV4RXy2Pk5zNeJA12SUJG
+5 PLd2HWlWc-MszFKKacHbUgvBz9Gym231AE
+7 PLd2HWlWc-MsyGi48o9FJT6NqT111d2Ebq
+
+= ap-physics-2 en
+1 PLd2HWlWc-MszbDrNL_JeceXmPJbanZWrS
+2 PLd2HWlWc-MszOmF4oICTvdnOiTAeyQwwE | Electrostatics
+3 PLd2HWlWc-MszmgWIKnYCtN_3Heo1qroBi | Current Electricity
+4 5XU8UyoKsAU
+4 1REvcAr-GgI
+4 5nA0QWA1eCE
+5 PLd2HWlWc-MswH3BrI9Msd_C8bgTON156D
+6 PLd2HWlWc-MswsNuNfOYk8H5GtI8LLg6a3 | Mechanical Waves
+
+= ap-physics-c-mechanics en
+1 uETTnQ7Vj5k
+1 4CGcBeJtSr8
+2 NAg91S5rXOo
+2 0iTDu45_9mc
+2 U-3qJN6ntoU
+3 DZxXiaeiSEE
+3 o9LfOsFRLsY
+3 mPsfALeGRoo
+4 BB3Nit-1ndE
+4 RbAe_xPZL4Y
+4 bPgESPKPnBE
+5 eoBYvPF5KL0
+5 giG3KZWFy5U
+5 6S_n-Nf6vxk
+6 LlD0zy9XGl4
+6 zzT3SsbV7Nk
+7 KCIQSJn63LQ
+7 6Z-cxqyV6c4
+7 gk4KrcKIQ50
+
+= ap-physics-c-electricity-and-magnetism en
+1 SeaW8nvIoMA | AP Physics C: Electric Charges and Fields
+1 sbtP0y7yhMY
+1 EojpjIED_qg
+2 PytK413SRjY
+2 kZy5e6pl-E0
+3 dKk8cWFZkAE
+3 Kys6DLTB2Ls
+3 Uyr1fQtQoW8
+4 KM6UYO5Nuoc
+4 I-TXJZzDuGg
+4 OwbQLrNBDpY
+5 5XU8UyoKsAU
+5 GmAUjrA-dxM
+5 pLyrVDJ3qas
+6 5nA0QWA1eCE
+6 p6hGytKOEsQ
+6 PwLcpYeMW5E
+
+= ap-psychology en
+1 4yvfd8aoUBc
+2 d6ED_JTH3PQ
+3 PL-R0qM-A09uycJ5oYn-8FN2w3tbGsVGj4
+4 PL-R0qM-A09uxZDo4dGPiBHuK3b0Cu6CZ-
+5 PL-R0qM-A09uyoQQwZSTAu84sRIkK_Wpti
+
+= ap-human-geography en
+1 PL-R0qM-A09uy6reUsYIrhse27D0HkxjAA
+2 PL-R0qM-A09uwKv7UuZ2RaYzx_FkrjAZJO
+3 PL-R0qM-A09uyLUI1Cb1bXG8qIpTqoMfvK
+4 PL-R0qM-A09uwe0tTBR20jq27Owj0NBQtM
+5 PL-R0qM-A09uwM5ecDmzFLhr0JtVzRsg9o
+6 PL-R0qM-A09uy0yxaXp_6xgyOaJPOCVs4Q
+7 PL-R0qM-A09uyLIyF0EUGb42f3XY_QlivE
+5 PLEHRHjICEfDUhq8fm4U0JBjbJiubAmIU8
+6 PLEHRHjICEfDUitxnVBAtmJXkkLgBTicCx
+7 PLEHRHjICEfDXBmOAidgR4L5jiCyr34XZD
+
+= ap-world-history-modern en
+1 PLEHRHjICEfDUKsY0KFUEvmFCs8aCj0RO5
+2 TPQQnXFsUmU | AP World UNIT 2 REVIEW | Heimler's History
+3 dOdU3J39mFk | AP World UNIT 3 REVIEW | Heimler's History
+4 PLEHRHjICEfDVG6osVMx-168RjRmHv7eby
+5 PLEHRHjICEfDVqlm9W8s3LiDUJDF_M7eBv | AP World History Unit 5
+6 PLEHRHjICEfDUcEYepeOH1x30epqrxfHoW | AP World History Unit 6 | Heimler's History
+7 PLEHRHjICEfDXpIjArszCIqDxXGHApX6WY
+8 Yu-tvtvXd8w
+8 p_zjyvCB3Ek
+9 PLEHRHjICEfDXnx-yOpgjNqEHQISXjk4at
+
+= ap-united-states-history en
+1 jqf_c9Pw8gs
+2 t0wIU4R0MhI
+3 YhqXNJngvTo
+4 -wnDpr9PMnc
+8 PLEHRHjICEfDWhNFWxbvPY_FihVyhZEtR7
+9 PLEHRHjICEfDWQesJdnjON-QxZWVCEKoiO
+1 PLd28_-fZzSnAaogeUJoN3xV9AZbD2sB3N
+2 PLd28_-fZzSnBPlWst1DgbGbyL01auZniw
+3 PLd28_-fZzSnDuwHu4P9FmEswGC4BHiIvt
+4 PLd28_-fZzSnArV80CIIL4Hp_n1WMMJIqd
+5 PLd28_-fZzSnDPG3jYMgxolE10kkmooWJM
+6 PLd28_-fZzSnDZt5dS9I0ZEqjO8IQZL-0Q
+7 PLd28_-fZzSnBDDpBvCHITNh0nb4gO-U2Q
+8 PLd28_-fZzSnBvu6HQJyMmN51JD6pKvImW
+9 PLd28_-fZzSnCDJREC8xLQtAYANEMIcefZ
+
+= ap-european-history en
+1 PLEHRHjICEfDWDNjJgvnNTHfUFv3Sgjgb6
+2 PLEHRHjICEfDWqxqKS0uueDgZh-_SL_Bqa
+3 PLEHRHjICEfDU_fHGEiqMN4jW3tJBxG6s8
+4 PLEHRHjICEfDU4aswMllbZXOjHXD-4QZ0j
+5 PLEHRHjICEfDXx_FPKCdJF0LObAaWkWaGQ
+6 PLEHRHjICEfDUWYubKHxBqxmt_zRvaWfHY
+7 PLEHRHjICEfDX6IlivvRvJFSvSI5Irq-Tu
+8 PLEHRHjICEfDXs6TmlZthhHW5hMuVjrPSE
+9 PLEHRHjICEfDVbWQquigPWRxske9xu359u
+
+= ap-united-states-government-and-politics en
+1 dCfpbSGsUKI
+1 PLHwEFig3yI1b_V7JjMh9zeVYS9PG3P-3Y
+2 zWss308JFD0
+2 PLHwEFig3yI1aKWJf5iaWwIMDaeQCmvj3q
+3 PLEHRHjICEfDUuUGjXakQSIC2kMzRQPvOJ
+3 PLHwEFig3yI1ZxKfreegUkJ1BCcOijNn47
+4 PLEHRHjICEfDVOKk-KBKtBYnXEQr5AWL2t
+4 PLHwEFig3yI1Y2_l588UuwPy779jmz0MHb
+5 PLEHRHjICEfDWpUBYzpujtgqPlMYo0-SGw
+5 PLHwEFig3yI1Y4updCa8rWK5540T8SlZFk
+
+= ap-comparative-government-and-politics en
+1 PLGI6vR1g5YTYW7n39_TCZj4ytFYpQcp8L
+2 PLGI6vR1g5YTa-fstmEq1ZjgOoTnHfFnjf
+3 PLGI6vR1g5YTa3jVqYvL2LpNtee5Cp1sU-
+4 PLGI6vR1g5YTZ9_7VFL9aXwZ2g15Xl29M6
+5 PLGI6vR1g5YTbOV8VBZLgG8bUsDuMm802U
+
+= ap-macroeconomics en
+1 PLD5BC727C84E254E5
+2 PL11ADD17785C9C9A4
+3 PLBC35DEA1D1A98034
+4 PLD7C33AB80B405B9A
+5 PL04578C46EDAB7734
+6 PL1oDmcs0xTD-nSGgGIsmFDN-2O8PLHCs1
+
+= ap-microeconomics en
+1 PLA46DB4506062B62B
+2 PL6B2DBE4C2FC8F845
+3 PLE70CA726102FB294
+4 PL6EB232876EAB5521
+5 PL50F9C4FD0BE8FE28
+6 PL71234D006E682C13
+
+= ap-african-american-studies en
+1 PLd28_-fZzSnCqYe1nYmUU35cjh2MUAffl
+2 PLd28_-fZzSnDNsGp8MRYCj_W7oqt60DwA
+3 PLd28_-fZzSnDAmNPlCNZa0MZX0wpTziLG
+4 PLd28_-fZzSnAsZFrRNFONunvgQHJqL7Nk
+
+= ap-english-language-and-composition en
+1 PLcR8RbrwfclE
+1 PLRC2dgq_mKP81-YSwCYYypDlslGZ5U_8O
+2 PLcR8RbrwfclE
+2 PLRC2dgq_mKP9R-vHpdEi2-23BwGZJODPY
+3 PLRC2dgq_mKP84-jHVhr9w6pB9lNVTVHnv
+3 PLcR8RbrwfclE
+4 PLTvXxamMBjxULaaZFThLqxVRasvuxxq4p
+4 PLcR8RbrwfclE
+5 PLTvXxamMBjxUMF10XLXF0Lv_I2NQeCStb
+5 PLTvXxamMBjxULaaZFThLqxVRasvuxxq4p
+5 PLTvXxamMBjxUJOGeKdQc9WBaE_XMWUYm6
+
+= ap-english-literature-and-composition en
+1 PLTvXxamMBjxXZKMaU-HCBzMH1pCK05pfs
+2 PLTvXxamMBjxVAgWekLsw4PtezC2EGTn3k
+3 PLTvXxamMBjxV4QdImJEvjju5G1LuuYQN_
+4 PLTvXxamMBjxWb5t-tzkeHID8LjSlmmf-s
+
+= ap-seminar en
+1 _1bwXiF3M3o
+2 F0hQ9USUteI
+3 Yaj6QOYpSJY
+4 9jhyxRr0_tQ
+4 PL3ptboW1BiCoMxAxmp46EqP1Iv8ZqcfFC | AP Seminar IWA
+5 KIjseeOJDtI
+* 5HPv_ISUTzo
+
+= ap-research en
+1 4Oh7z8Mt3rY
+
+= ap-art-history en
+1 PLPT9W2EGQYZmeg1bciH3QF2Fkwc7eYr74
+2 PLPT9W2EGQYZmd6w2YjLRnjxjyFL0xbzaI
+3 PLPT9W2EGQYZnjeM1Xw-x9Su4NDNyz5Lf8
+4 PLPT9W2EGQYZni3K1Es1fgglo0QkHmKjlA
+5 PLPT9W2EGQYZmjSiewxop_OzDCsHnvTfX9
+6 PLPT9W2EGQYZmjSiewxop_OzDCsHnvTfX9
+7 PLPT9W2EGQYZkeG29NTUppl-VJHaVmTjlZ
+8 PLPT9W2EGQYZkeG29NTUppl-VJHaVmTjlZ
+9 PLPT9W2EGQYZmhWUF5UnBc5503PUyg_hoS
+10 PLPT9W2EGQYZmhWUF5UnBc5503PUyg_hoS
+
+= ap-music-theory en
+1 JFFdwOFydnM
+2 JFFdwOFydnM
+3 bc7Q5AxRr4g
+4 SbNuibZOr2g
+5 _VB3CmRl_gw
+6 _VB3CmRl_gw
+7 SbNuibZOr2g
+8 bMcwMJDn7Q4
+* qOnfbf-vlw0
+* PLdW0onEGGcNkOWd_lpiSH2gTHcXJuiNw4 | AP Music Theory | Jesse Strickland
+
+= ap-drawing en
+1 bSw9kBwDRKo | Sustained Investigation: AP Art Portfolio for College Board
+2 bSw9kBwDRKo | Sustained Investigation: AP Art Portfolio for College Board
+* PLvt8_pMl6ywmZFA6ezFD2EhtzgfRQ52jf
+* PLvt8_pMl6ywlpcGyCk2cu7c2l6ygEEdvC
+
+= ap-2-d-art-and-design en
+1 bSw9kBwDRKo | Sustained Investigation: AP Art Portfolio for College Board
+2 bSw9kBwDRKo | Sustained Investigation: AP Art Portfolio for College Board
+* PLvt8_pMl6ywk4nJ1hrUNwNNNzrb3HRCnq
+* PLvt8_pMl6ywlpcGyCk2cu7c2l6ygEEdvC
+
+= ap-3-d-art-and-design en
+1 bSw9kBwDRKo | Sustained Investigation: AP Art Portfolio for College Board
+2 bSw9kBwDRKo | Sustained Investigation: AP Art Portfolio for College Board
+* PLvt8_pMl6ywmwPZ_sENxDdbLV8FxYXDiD
+* PLvt8_pMl6ywlpcGyCk2cu7c2l6ygEEdvC
+
+= ap-chinese-language-and-culture zh
+* en PLcO52HaRWCD78FKUj1wWiuWnkv7gXcKrb
+* PL4xQxHTHTxAcvAzWbUB7ryjoevlkS1K7h | AP Chinese: The Cultural Presentation | Learn Chinese
+
+= ap-french-language-and-culture fr
+* en PLnQciFRFt_ABA3dGLV1bw7CbKK1_QgeI_ | AP French Language & Culture Prep | AP French with Anissa
+2 PLcoQWyFpRIxhfLbOqHtZ32I8xlhS7GGos | Cours de français, niveaux intermédiaire et avancé
+
+= ap-german-language-and-culture de
+1 PLs7zUO7VPyJ6jZP-s6dlkINuEjFPvKMG0
+2 PL3o7sSg88Dn3dRLZPgsGlRdoDmsOX79kj
+2 PL3o7sSg88Dn2fvARJyJDEup3_i8Ll2VG5
+
+= ap-japanese-language-and-culture ja
+* en PLfYUtWAi6SIVFgS_tY-efn9U2SXIRU9RP | AP Japanese lessons | Advanced Placement
+2 PLd5-Wp_4tLqamNZpEJyjCtv-1508eT1Kr
+2 PLd5-Wp_4tLqbA1SVVnxtexH1G63_K9_Ad
+
+= ap-spanish-language-and-culture es
+2 PL_bC0YvGkS4TcuzIqsKB-jXjDJkHFzxvK
+2 PL_bC0YvGkS4RHhgh9lldscHjjSWp6XO4N
+* PLkjyx6Il3YUYP5uVHaKaDnP0-L6rrMzpq | Listening and comprehension practice
+
+= ap-spanish-literature-and-culture es
+1 sDZJrfTO0KY
+1 PL2t9RVYwLMmSILEX4jEdtdxw5RaCbXKnv | Unidad III, siglo XVII | Cultura Literaria con Alberto Sánchez Argüello
+2 9E-bsgC3h5E
+2 3COFaTVFlWc
+3 nZk6PNzqNzI
+3 hHfKSvls-TM
+4 tCdWDQ-K9QU | La construcción del género
+* PL2t9RVYwLMmSJ714M1fZHxvIvWOhHBNlK | Temas AP Spanish Literature
+
+= ap-latin en
+1 PLI76N29qybf-o5U6tvD-8VPILacttSaM3
+2 PLI76N29qybf9o0fogtygM44-KKuKtkUyX
+2 PLI76N29qybf_s02IA3CBy1J7x5HVD7Tvf
+2.3 PLI76N29qybf9XbWt0mpaFw66YIPkeotda
+3 PLI76N29qybf-o5U6tvD-8VPILacttSaM3
+
+= ap-business-with-personal-finance en
+1 PL1oDmcs0xTD-1ouNHzGg-psuGrkU3yiQs
+2 PLCLrMbrIs74k
+3 PLB0zoDnEEHeM
+5 PLDAJ-XTn8nzU | AP Business with Personal Finance Unit 3: Personal Saving and Borrowing
+
+= ap-cybersecurity en
+* PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv
+
+= act en
+2 PLZBnAG03572rKeD9E7TOxS_gTlrvjTzVy
+* PLJhCCDlx0_SeP3qyAXKwHKKyKcg8Er7FE
+
+= toefl en
+1 PLo8HPysuqfKilKXQStJSIZ4ax5QX-ezqs
+2 PLo8HPysuqfKjqL3pxqgE0pHrsQXzBi3Z8
+3 PLo8HPysuqfKjCYqy6izdxHz35KV6AVXN6
+4 PLo8HPysuqfKje11ui5G8ViKW0PqTCL3uD
+
+= duolingo en
+1.1 8gAURL8AAx4
+1.2 zI3s2Con5h4
+1.3 mKpo59kSSP4
+2.1 Fb3dOiIthTY
+2.2 vIVPG5uglw4
+3.1 6yrt_DDk0Wo
+3.2 jQPSgYSoiBk
+3.3 l8AFaar_Fq8
+4.1 287GIpdJ-Io
+4.2 X9WssgQakNI
+4.3 spFuAhLsUKc
+* PLHOTUNQ8wTpM
+
+= topik-2 ko
+2 PLUMfFasI9EaBR2yTjb4zpGq2-82AKUmFN
+2 PLJCVv_228jos68mzkU4mWVmi5veiuVU7v
+2 PLiv3Id37b9fCKrMQ8tT0Qm29Pffy017ie
+
+= csca-physics en
+1 PLd2HWlWc-MsysWuL9ksneEM8cl5bk3bHH | Mechanics, short lessons
+2.1 PLd2HWlWc-MszOmF4oICTvdnOiTAeyQwwE | Electrostatics
+2.2 PLd2HWlWc-MszmgWIKnYCtN_3Heo1qroBi | Current electricity
+2.3 5XU8UyoKsAU
+2.4 5nA0QWA1eCE
+3 PLd2HWlWc-MszbDrNL_JeceXmPJbanZWrS
+4 PLd2HWlWc-MswH3BrI9Msd_C8bgTON156D
+1 ru PL1Us50cZo25k57MiCXlO7UnU565hj5qO5
+2.1 ru PL1Us50cZo25mCJA3Q8BeUQl5PIcEZvKjz
+2.2 ru PL1Us50cZo25nqmkYd5SzfXNSXk_B42iFn
+2.3 ru PL1Us50cZo25nF3ipE1jGCR1xSM6tzSB0Z
+2.4 ru PL1Us50cZo25lqxZEAd7XM4Ho_c6fHkYbf
+3 ru PL1Us50cZo25lGR4vCVsobxf59SEpyDKyA
+4.1 ru PL1Us50cZo25mZRcpdkJgyzwCY7eM88dCH
+4.2 ru PL1Us50cZo25m5qM5rHdth6IQW0U1wyVIt
+5.2 ru PL1Us50cZo25lp_THVzLpY4-m5NrlODwhh
+5.3 ru PL1Us50cZo25l6llPYTkw1kEuCfAlcB_iU
+
+= csca-chemistry en
+1 7HnHjnZbYNk
+1 _pRQDF8XljI
+2.1 7HnHjnZbYNk
+2.3 GBFM7Ti-P34
+2.4 KvtHXgkG-us
+2.5 Ie-ilySLvHA
+* PLAOwC_ABdHzt0iGBBArSgnvycwexWR4tv | CSCA Chemistry Mock Examination | K-12 Excellence Hub
+* ru PLo8q60XhDXRQHTxZjQ3OzaeacAsl8Xx-_ | Химия, 11 класс
+
+= hsk-4 zh
+1 en NbDsPIfb--c
+1 en cfHc-Sjkcaw
+1 en Uyeib5u66Wo
+1 PLBILrnmnFOm4J29dD1Ky-0MB4bsbupq48
+2 en ubFrPVOgpuc
+2 en IA6BRumupvY
+2 en Y7fEzfOvpVY
+3 en k4XNyPVMWmY
+3 en daJBarvhusY
+
+= jlpt-n2 ja
+1.3 PLQ0etXJhYzGWhULsv4A1EOjDw1UqI5G44
+1.3 PLINFE8v4DOhtU2L8_mKQzjMuZBHWPFp9S | N2文法 grammar
+1 PLQ0etXJhYzGV63UGIwAZETOqVBdcmJQ1p
+2 PLQ0etXJhYzGVj7iN3D4a4WblLvBeuxi3W
+3 PLQ0etXJhYzGVV0uiB49QyDr_ENBijmQhg
+3 PLu1IYdRWJe134S_lKhAQOpSW-e8XoxfTf | JLPT N2 Listening Practice & Answers
+
+= ent-history-kz ru
+* PLAepylbifqNqzmnlJVIZhaSNe5J3U7RS6
+* kk PLP7XhKgy25vqSNEf4kSR3QR2pV77GyKCZ
+4 kk PLP7XhKgy25vqc2pvMy1owZW3_fayejBj9
+5 kk PLP7XhKgy25vqc2pvMy1owZW3_fayejBj9
+1 kk PLP7XhKgy25vrQ1d-ApMKnQIt4ceYmGoxV
+
+= ent-reading ru
+* PLAepylbifqNqxUCaiA6KGAD1uu8MJR5uY
+
+= ent-physics ru
+1 PL1Us50cZo25k57MiCXlO7UnU565hj5qO5
+2 PL1Us50cZo25lGR4vCVsobxf59SEpyDKyA
+3 PL1Us50cZo25mCJA3Q8BeUQl5PIcEZvKjz
+3 PL1Us50cZo25nqmkYd5SzfXNSXk_B42iFn
+3 PL1Us50cZo25nF3ipE1jGCR1xSM6tzSB0Z
+4 PL1Us50cZo25nsfA_QOEoxhPUhTzHb0tIf
+4 PL1Us50cZo25k_Aam43faoptwZMCl4dov_
+4 PL1Us50cZo25mZRcpdkJgyzwCY7eM88dCH
+5 PL1Us50cZo25lp_THVzLpY4-m5NrlODwhh
+5 PL1Us50cZo25l6llPYTkw1kEuCfAlcB_iU
+* PLAepylbifqNqI554X1xs37wNHSO77TNrN
+* kk PLP7XhKgy25vqvu5uHEr4SKT3DvlR7ts2u
+
+= ent-informatics ru
+* PLo8q60XhDXRSvPnzJFKi-tpWxi0bYI-o3
+* kk PLP7XhKgy25vrC04xwgXWbnhKPoBPWxont
+
+= ent-chemistry ru
+1 PLo8q60XhDXRT1KakNy2OhKzkkU_GO9tA2
+2 PLo8q60XhDXRT1KakNy2OhKzkkU_GO9tA2
+* PLo8q60XhDXRQHTxZjQ3OzaeacAsl8Xx-_
+* PLAepylbifqNrBhRyKcv6jWHUdPY-jLncg
+* kk PLP7XhKgy25vrlIW7xuW-JdNaJX8Dc63DO
+
+= ent-biology ru
+2 PLo8q60XhDXRSLCLAM7BQG-h8OrffXYCQ-
+* PLAepylbifqNpml9VS1qJkcM4OwLAnggsX
+* kk PLP7XhKgy25vqcGQ5ggd9sBVKjIQNbqde5
+
+= ent-geography ru
+1 PLo8q60XhDXRTkZxldfUs7L8eSEbcGo-a9
+* PLAepylbifqNrfwlfp5Nmh48T0ahPKyuBy
+* kk PLP7XhKgy25vr9R5RTDHlUBM9eKZ3nlcGN
+
+= ent-world-history ru
+* PLAepylbifqNqYIEME1x8b0v8IFgUvcIpi
+* kk PLP7XhKgy25vrkDVpBHMTTaSleZ9aBqBsC
+
+= ent-english en
+* ru PLAepylbifqNrhRIJzwt-gfmRIyJZ_UukX
+
+= ent-law ru
+1 PLo8q60XhDXRTqc1nV2cdfMxRqcfW5AMWl
+2 PLo8q60XhDXRTkCKikSqcHpI_TQSeMNiUJ
+* kk PLP7XhKgy25vrwx-nE-Yq1Dukz_ITypHYp
+
+= ent-kazakh-literature kk
+1 PLP7XhKgy25vpZaH8aJ_zhg7ag3gG509Jl
+* PLAepylbifqNoRI68U6jkjDO1Erwknu8OI
+
+= ent-russian-literature ru
+1 PLo8q60XhDXRTQ2IRXIIDoIMDZ5yR9tARW
+1 PLo8q60XhDXRTzVaUYPlVyFYF-Bx5-Ybyt
+2 PLo8q60XhDXRTiM1eRS3-zyxsRFd_T6Vq_
+* PLAepylbifqNqv-Dbiy_TkXytjUcGDwqUL
+
+= tmua en
+1 JWUs7Fx16FI
+1 ceZqMvhdPhA
+2 PLGOlmSYeKeJUmadbM7A7LapomlRW8jfcR | TMUA 2022 Paper 2, solved | STEPBeast
+2 PLGOlmSYeKeJXMe4hfVWLEEmTj0C5z2gqI | TMUA 2018 Paper 2, solved | STEPBeast
+* zQd8UzckaTM | How I'd Prepare for the ESAT or TMUA in 2026
+
+= esat en
+1.1 SsCUw57vw_s
+1.1 G7UDjefnZ9w
+1.2 XjTDAu0wPiM
+1.2 ZDpW8N2XaDQ
+1.2 2wOe1hQEl3g
+1.3 Z6VwbUz_WZ0
+1.3 G5fyYGlEnQw
+* zQd8UzckaTM | How I'd Prepare for the ESAT or TMUA in 2026
+
+= testdaf de
+1 tYUExLS2Ie4 | Digitaler TestDaF, Lesen Aufgabentyp 1: Aufbau und Tipps
+2 StiQQMNk-PU | Den digitalen TestDaF erfolgreich bestehen: Hören | Ernst Klett Sprachen
+3.1 EgELcw_QqcA | Grafikbeschreibung Teil 1
+3.1 XIP55XZJBlM | Grafikbeschreibung Teil 2
+3.1 leRCbiFU7UE
+3.2 Q0j56AqoX_s
+4 y_sGVNMZMQY | Sprechen Teil 1 im digitalen TestDaF: Aufbau und Tipps
+4 dGL1zSvrl2E | Digitaler TestDaF: Tipps für Sprechen Teil 2
+4 PLZI0KAXvVWmZ6dSDPcsMb3BX0zQQIUlO4 | Der digitale TestDaF, Sprechen, Modelltest 1 | Viel Spaß
+
+= delf-b2 fr
+1 PLlsXccERDQx3R96PubC-Hl6buglAwZKZJ
+1 PLPssbWsiLyveskI0D-puvJ7N95F95jqsP
+2 PLlsXccERDQx1ec9Uul_pAtLYPhxHFyaA8
+3 PLlsXccERDQx2KXCVH2jGoiOQ7Ta6CaL6k
+4 PLlsXccERDQx1fpuTdSOpjzY2mPUoQVO0E
+
+= imat en
+1.2 URJRFurM0AE | IMAT General Knowledge 2026 | IMAT nerd
+2.1 Wbe-TrY3NV8 | How to Study IMAT Logical Reasoning in 2026 | IMAT nerd
+3.1 ipHG07xPlvc
+3.2 6tqj0BGbaTE
+3.3 D7jiQeu2yic
+3.3 tvc9aEVW0oQ
+* PLG3EYAJfuxaZaT7M-DxGWjtnpDTFOxSjj | IMAT Practice Questions | Sami Qamar

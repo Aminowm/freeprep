@@ -122,6 +122,7 @@
   "level.mastered": "완전히 익힘",
   "level.how": "익숙함: 정답률 70%. 자신 있음: 답 5개 이상에서 85%. 완전히 익힘: 모의고사에서도 정답.",
   "topic.video": "영상",
+  "topic.playlist": "재생목록",
   "topic.videoBy": "채널: {name}",
   "topic.moreVideos": "YouTube에서 영상 더 보기",
   "topic.noVideo": "이 주제의 영상은 아직 고르지 못했습니다.",

@@ -122,6 +122,7 @@
   "level.mastered": "Dominado",
   "level.how": "Conhecido: 70% certas. Seguro: 85% em pelo menos 5 respostas. Dominado: certo também em um simulado.",
   "topic.video": "Vídeo",
+  "topic.playlist": "Playlist",
   "topic.videoBy": "Canal: {name}",
   "topic.moreVideos": "Mais vídeos no YouTube",
   "topic.noVideo": "Ainda não escolhemos um vídeo para este tema.",

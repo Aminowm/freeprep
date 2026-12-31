@@ -24,7 +24,7 @@ export function inline(src: string): ReactNode[] {
     at = m.index + m[0].length
     const k = out.length
     if (m[0] === '\\$') out.push('$')
-    else if (m[1] !== undefined) out.push(<span key={k} dir="ltr" dangerouslySetInnerHTML={{ __html: tex(m[1], false) }} />)
+    else if (m[1] !== undefined) out.push(<span key={k} dir="ltr" className={m[1].length < 16 ? 'keep' : undefined} dangerouslySetInnerHTML={{ __html: tex(m[1], false) }} />)
     else if (m[2] !== undefined) out.push(<strong key={k}>{inline(m[2])}</strong>)
     else if (m[3] !== undefined) out.push(<em key={k}>{inline(m[3])}</em>)
     else out.push(<u key={k}>{inline(m[4])}</u>)
@@ -53,7 +53,8 @@ export const Rich = memo(function Rich({ text, className = '', labels }: { text:
   return (
     <div className={`rich ${className}`} dir="auto">
       {blocks.map((b, i) => {
-        if (b.startsWith('$$')) return <div key={i} className="katex-block" dir="ltr" dangerouslySetInnerHTML={{ __html: tex(b.slice(2, -2), true) }} />
+        // Formulas set side by side go under each other on a narrow screen.
+        if (b.startsWith('$$')) return <div key={i} className="katex-row" dir="ltr">{b.slice(2, -2).split(/\\q?quad/).map((f, n) => <div key={n} className="katex-block" dangerouslySetInnerHTML={{ __html: tex(f, true) }} />)}</div>
         const rows = b.split('\n')
         if (rows[0].startsWith('|') && rows.length > 1) {
           const [head, , ...body] = rows

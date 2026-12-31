@@ -129,6 +129,7 @@ Dominado
 Conhecido: 70% certas. Seguro: 85% em pelo menos 5 respostas. Dominado: certo também em um simulado.
 # topic
 Vídeo
+Playlist
 Canal: {name}
 Mais vídeos no YouTube
 Ainda não escolhemos um vídeo para este tema.

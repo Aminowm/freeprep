@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { L, useT } from '@/components/I18n'
 import { Icon } from '@/components/Icons'
 import { LevelMark } from '@/components/Level'
@@ -8,7 +8,7 @@ import { Rich } from '@/components/Rich'
 import { LoadState } from '@/components/Shell'
 import { Links } from '@/components/Links'
 import { byId, topicsOf } from '@/lib/catalog'
-import { linksFor, videoFor, videoSearch } from '@/lib/library'
+import { linksFor, videosFor, videoSearch, type VideoMap } from '@/lib/library'
 import { levelOf } from '@/lib/progress'
 import { useStore } from '@/lib/store'
 import { pickSet, useCourse, useJson, visible } from '@/lib/useCourse'
@@ -55,24 +55,39 @@ export function Topic({ id, topic }: { id: string; topic: string }) {
 
 /** The player loads only after a click, so a topic page stays light and YouTube sets no cookies before that. */
 function Video({ id, topic }: { id: string; topic: string }) {
-  const { t } = useT()
-  const v = videoFor(id, topic)
+  const { t, lang, list, langName } = useT()
+  const e = byId[id]
+  const data = useJson<VideoMap>(`/data/videos/${id}.json`)
+  const videos = useMemo(() => (data.data ? videosFor(data.data, e, topic, lang) : []), [data.data, e, topic, lang])
+  const [at, setAt] = useState(0)
   const [on, setOn] = useState(false)
-  const [img, setImg] = useState(true)
-  useEffect(() => setOn(false), [id, topic])
-  const more = <a href={videoSearch(byId[id], topic)} target="_blank" rel="noopener noreferrer">{t('topic.moreVideos')}</a>
+  const v = videos[at]
+  const more = <a href={videoSearch(e, topic)} target="_blank" rel="noopener noreferrer">{t('topic.moreVideos')}</a>
+  if (!data.data && !data.error) return <div className="video"><div className="screen" /></div>
   return (
-    <section aria-label={t('topic.video')} className="stack" style={{ gap: '0.6rem', maxWidth: '46rem', marginInline: 'auto' }}>
+    <section aria-label={t('topic.video')} className="video">
       {v ? <>
-        <div style={{ position: 'relative', aspectRatio: '16 / 9', borderRadius: 10, overflow: 'hidden', background: '#10243a' }}>
-          {on ? <iframe title={v.title} src={`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0 }} />
-            : <button type="button" onClick={() => setOn(true)} style={{ position: 'absolute', inset: 0, width: '100%', border: 0, padding: 0, background: 'none', color: '#fff' }}>
-              {img && <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" onError={() => setImg(false)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />}
-              <span style={{ position: 'absolute', inset: 'auto 0 0', display: 'flex', gap: '0.8rem', alignItems: 'center', padding: '0.9rem 1rem', background: 'rgb(16 36 58 / 0.82)', textAlign: 'start', fontWeight: 650 }}><Icon name="play" /><span lang={v.lang}>{v.title}</span></span>
+        <div className="screen">
+          {on ? <iframe title={v.title} src={`https://www.youtube-nocookie.com/embed/${v.list ? `videoseries?list=${v.list}&` : `${v.id}?`}autoplay=1&rel=0`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
+            : <button type="button" onClick={() => setOn(true)}>
+              <Cover key={v.id} id={v.id} />
+              <span className="play"><Icon name="play" /></span>
+              <span className="cap"><bdi lang={v.lang}>{v.title}</bdi></span>
             </button>}
         </div>
-        <p className="small muted between"><span>{t('topic.videoBy', { name: v.by })}</span>{more}</p>
+        {videos.length > 1 && <ul className="playlist">{videos.map((x, i) => (
+          <li key={x.list ?? x.id}><button type="button" aria-pressed={i === at} onClick={() => { setAt(i); setOn(true) }}>
+            <Icon name="play" />
+            <span><span><bdi lang={x.lang}>{x.title}</bdi></span><span className="small muted">{list(x.list && t('topic.playlist'), x.by, x.lang !== lang && langName(x.lang))}</span></span>
+          </button></li>
+        ))}</ul>}
+        <p className="small muted between"><span>{videos.length === 1 && v.by ? t('topic.videoBy', { name: v.by }) : ''}</span>{more}</p>
       </> : <p className="muted">{t('topic.noVideo')} {more}</p>}
     </section>
   )
+}
+
+function Cover({ id }: { id: string }) {
+  const [ok, setOk] = useState(Boolean(id))
+  return ok ? <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" onError={() => setOk(false)} /> : null
 }

@@ -122,6 +122,7 @@
   "level.mastered": "متقن",
   "level.how": "مألوف: 70% صحيحة. واثق: 85% من 5 إجابات على الأقل. متقن: صحيح أيضًا في اختبار تجريبي.",
   "topic.video": "فيديو",
+  "topic.playlist": "قائمة تشغيل",
   "topic.videoBy": "القناة: {name}",
   "topic.moreVideos": "مزيد من الفيديوهات على YouTube",
   "topic.noVideo": "لم نختر فيديو لهذا الموضوع بعد.",

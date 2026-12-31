@@ -122,6 +122,7 @@
   "level.mastered": "Освоено",
   "level.how": "Знакомо: верно 70%. Уверенно: верно 85% хотя бы из 5 ответов. Освоено: верно и в пробнике.",
   "topic.video": "Видео",
+  "topic.playlist": "Плейлист",
   "topic.videoBy": "Канал: {name}",
   "topic.moreVideos": "Другие видео на YouTube",
   "topic.noVideo": "Видео для этой темы мы ещё не подобрали.",

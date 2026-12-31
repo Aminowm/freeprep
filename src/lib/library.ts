@@ -1,5 +1,4 @@
 import library from '@/data/library.json'
-import videos from '@/data/videos.json'
 import { byId, topicName, trackName } from './catalog'
 import type { Exam } from './types'
 
@@ -14,7 +13,8 @@ export type Resource = {
   /** Set when only a part of the site is free. */
   part?: 1
 }
-export type VideoRef = { id: string; title: string; by: string; lang: string }
+/** `list` is set for a playlist; `id` is then its first video, or empty when it is not known. */
+export type VideoRef = { id: string; list?: string; title: string; by: string; lang: string }
 
 export const resources = library as Resource[]
 export const tracksOf = (r: Resource) => [...new Set(r.for.map((f) => byId[f]?.track ?? f))]
@@ -29,9 +29,17 @@ export const linksFor = (e: Exam, lang = 'en') => {
   return [...own.sort(sort), ...track.sort(sort)]
 }
 
-const map = videos as unknown as Record<string, Record<string, VideoRef>>
-/** Video for the topic, or the one for the whole unit. */
-export const videoFor = (id: string, topic: string): VideoRef | undefined => map[id]?.[topic] ?? map[id]?.[topic.split('.')[0]]
+/** Videos by topic ("2.1"), by unit ("2") and for the whole course ("*"). */
+export type VideoMap = Record<string, VideoRef[]>
+/** Videos for one topic: the closest ones first, and among them those in the reader's language. */
+export const videosFor = (map: VideoMap, e: Exam, topic: string, lang: string): VideoRef[] => {
+  const near = [topic, topic.split('.')[0], '*'].map((k) => map[k] ?? [])
+  // Kazakh readers usually know Russian. Other languages are left out unless there is nothing else.
+  const rank = (v: VideoRef) => (v.lang === lang ? 0 : lang === 'kk' && v.lang === 'ru' ? 1 : v.lang === 'en' || v.lang === e.lang ? 2 : 3)
+  const all = near.flatMap((g) => [...g].sort((a, b) => rank(a) - rank(b)))
+  const fit = all.filter((v) => rank(v) < 3)
+  return (fit.length ? fit : all).slice(0, 5)
+}
 const word: Record<string, string> = { ru: 'объяснение', ko: 'TOPIK', en: 'explained' }
 export const videoSearch = (e: Exam, topic: string) =>
   `https://www.youtube.com/results?search_query=${encodeURIComponent(`${e.track === 'AP' ? e.title : trackName[e.track]} ${topicName(e, topic)} ${word[e.lang] ?? ''}`.trim())}`
