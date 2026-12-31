@@ -245,7 +245,7 @@ a.item:hover { background: var(--sunk); }
 .trip-sky { position: fixed; inset: 0; z-index: 0; }
 .trip-top { position: fixed; z-index: 5; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem clamp(1rem, 3vw, 2.25rem); pointer-events: none; }
 .trip-top > * { pointer-events: auto; }
-.trip-top .brand { color: #10243a; padding: 0; --sky: #1f66b8; --mail-blue: #2b63ad; --orange: #ff6b3d; }
+.trip-top .brand { color: #10243a; padding: 0.3rem 0.7rem 0.3rem 0.5rem; margin-inline-start: -0.5rem; border-radius: 8px; background: rgb(255 255 255 / 0.62); --sky: #1f66b8; --mail-blue: #2b63ad; --orange: #ff6b3d; }
 .trip-top .select { background-color: rgb(255 255 255 / 0.86); color: #10243a; border-color: transparent; }
 [data-stop-now='0'] .trip-study { display: none; }
 .trip-study { background: #10243a; color: #fff; }
