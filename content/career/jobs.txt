@@ -1,0 +1,51 @@
+# interests (first letter counts most) ; preferred poles ; useful courses ; names en|ru|kk|zh|es|ar|hi|fr|pt|ko
+RIC;ST;ap-physics-1,sat-math,csca-physics,ent-physics;Mechanical engineer|Инженер-механик|Инженер-механик|机械工程师|Ingeniería mecánica|مهندس ميكانيكي|मैकेनिकल इंजीनियर|Ingénierie mécanique|Engenharia mecânica|기계 엔지니어
+RIC;ST;ap-physics-1,sat-math,csca-physics,ent-math;Civil engineer|Инженер-строитель|Құрылыс инженері|土木工程师|Ingeniería civil|مهندس مدني|सिविल इंजीनियर|Génie civil|Engenharia civil|토목 엔지니어
+RIE;NT;ap-computer-science-a,ap-physics-1,csca-physics;Robotics engineer|Инженер-робототехник|Робототехника инженері|机器人工程师|Ingeniería robótica|مهندس روبوتات|रोबोटिक्स इंजीनियर|Ingénierie robotique|Engenharia robótica|로봇 엔지니어
+RIE;ST;ap-physics-1,sat-math;Pilot|Пилот|Ұшқыш|飞行员|Piloto de avión|طيار|पायलट|Pilotage d'avion|Piloto de avião|조종사
+RIS;SF;ap-biology,csca-chemistry,ent-biology;Veterinarian|Ветеринар|Ветеринар|兽医|Veterinaria|طبيب بيطري|पशु चिकित्सक|Médecine vétérinaire|Medicina veterinária|수의사
+RIC;SP;ap-environmental-science,ap-biology;Agronomist|Агроном|Агроном|农艺师|Agronomía|مهندس زراعي|कृषि वैज्ञानिक|Agronomie|Agronomia|농업 전문가
+RIC;IS;ap-chemistry,ap-environmental-science,csca-chemistry;Geologist|Геолог|Геолог|地质学家|Geología|جيولوجي|भूविज्ञानी|Géologie|Geologia|지질학자
+IRC;NT;ap-computer-science-a,ap-calculus-bc,sat-math;Software developer|Разработчик программ|Бағдарлама әзірлеуші|软件开发工程师|Desarrollo de software|مطور برمجيات|सॉफ़्टवेयर डेवलपर|Développement logiciel|Desenvolvimento de software|소프트웨어 개발자
+ICR;NT;ap-statistics,ap-calculus-ab,ap-computer-science-a;Data scientist|Специалист по данным|Деректер ғалымы|数据科学家|Ciencia de datos|عالم بيانات|डेटा वैज्ञानिक|Science des données|Ciência de dados|데이터 과학자
+IRC;NT;ap-statistics,ap-computer-science-a,ap-calculus-bc;AI engineer|Инженер искусственного интеллекта|Жасанды интеллект инженері|人工智能工程师|Ingeniería de inteligencia artificial|مهندس ذكاء اصطناعي|एआई इंजीनियर|Ingénierie en intelligence artificielle|Engenharia de inteligência artificial|인공지능 엔지니어
+IRC;IT;ap-computer-science-a,ap-computer-science-principles;Cybersecurity specialist|Специалист по кибербезопасности|Киберқауіпсіздік маманы|网络安全专家|Ciberseguridad|مختص في الأمن السيبراني|साइबर सुरक्षा विशेषज्ञ|Cybersécurité|Cibersegurança|사이버 보안 전문가
+ISR;SF;ap-biology,ap-chemistry,csca-chemistry,ent-biology;Doctor|Врач|Дәрігер|医生|Medicina|طبيب|डॉक्टर|Médecine|Medicina|의사
+IRS;ST;ap-biology,ap-chemistry,csca-chemistry,ent-chemistry;Dentist|Стоматолог|Стоматолог|牙医|Odontología|طبيب أسنان|दंत चिकित्सक|Dentisterie|Medicina dentária|치과의사
+ICS;SJ;ap-chemistry,ap-biology,csca-chemistry;Pharmacist|Фармацевт|Фармацевт|药剂师|Farmacia|صيدلي|फ़ार्मासिस्ट|Pharmacie|Farmácia|약사
+IRC;IN;ap-biology,ap-chemistry,csca-chemistry;Biotechnologist|Биотехнолог|Биотехнолог|生物技术专家|Biotecnología|مختص في التقنية الحيوية|जैव प्रौद्योगिकीविद्|Biotechnologie|Biotecnologia|생명공학자
+IRC;IN;ap-physics-c-mechanics,ap-calculus-bc,csca-physics;Physicist|Физик|Физик|物理学家|Física|فيزيائي|भौतिक विज्ञानी|Physique|Física|물리학자
+ICA;IN;ap-calculus-bc,sat-math,csca-math,ent-math;Mathematician|Математик|Математик|数学家|Matemáticas|عالم رياضيات|गणितज्ञ|Mathématiques|Matemática|수학자
+IRC;NT;ap-chemistry,csca-chemistry,ent-chemistry;Chemist|Химик|Химик|化学家|Química|كيميائي|रसायनज्ञ|Chimie|Química|화학자
+IRA;IN;ap-physics-1,ap-calculus-bc;Astronomer|Астроном|Астроном|天文学家|Astronomía|عالم فلك|खगोलशास्त्री|Astronomie|Astronomia|천문학자
+ISA;NF;ap-psychology,ap-statistics;Psychologist|Психолог|Психолог|心理学家|Psicología|أخصائي نفسي|मनोवैज्ञानिक|Psychologie|Psicologia|심리학자
+IES;NT;ap-macroeconomics,ap-microeconomics,ap-statistics;Economist|Экономист|Экономист|经济学家|Economía|اقتصادي|अर्थशास्त्री|Économie|Economia|경제학자
+IAS;IN;ap-world-history-modern,ap-european-history;Historian or archaeologist|Историк или археолог|Тарихшы немесе археолог|历史学家或考古学家|Historia o arqueología|مؤرخ أو عالم آثار|इतिहासकार या पुरातत्वविद्|Histoire ou archéologie|História ou arqueologia|역사학자 또는 고고학자
+ARI;NP;ap-physics-1,ap-2-d-art-and-design;Architect|Архитектор|Сәулетші|建筑师|Arquitectura|مهندس معماري|वास्तुकार|Architecture|Arquitetura|건축가
+AEI;NP;ap-2-d-art-and-design,ap-drawing;Graphic designer|Графический дизайнер|Графикалық дизайнер|平面设计师|Diseño gráfico|مصمم جرافيك|ग्राफ़िक डिज़ाइनर|Design graphique|Design gráfico|그래픽 디자이너
+AIE;NF;ap-computer-science-principles,ap-psychology;Product and interface designer|Дизайнер интерфейсов|Интерфейс дизайнері|产品与界面设计师|Diseño de productos e interfaces|مصمم منتجات وواجهات|प्रोडक्ट और इंटरफ़ेस डिज़ाइनर|Design de produits et d'interfaces|Design de produtos e interfaces|제품·인터페이스 디자이너
+AIR;NP;ap-computer-science-a,ap-2-d-art-and-design;Game developer|Разработчик игр|Ойын әзірлеуші|游戏开发者|Desarrollo de videojuegos|مطور ألعاب|गेम डेवलपर|Création de jeux vidéo|Desenvolvimento de jogos|게임 개발자
+AES;NP;ap-english-literature-and-composition,ap-english-language-and-composition;Film director|Режиссёр|Режиссер|电影导演|Dirección de cine|مخرج أفلام|फ़िल्म निर्देशक|Réalisation de films|Realização de cinema|영화감독
+ASE;NF;ap-music-theory;Musician|Музыкант|Музыкант|音乐人|Música|موسيقي|संगीतकार|Musique|Música|음악가
+AIS;IN;ap-english-literature-and-composition,ap-english-language-and-composition;Writer or editor|Писатель или редактор|Жазушы немесе редактор|作家或编辑|Escritura o edición|كاتب أو محرر|लेखक या संपादक|Écriture ou édition|Escrita ou edição|작가 또는 편집자
+AES;EP;ap-english-language-and-composition,ap-united-states-government-and-politics;Journalist|Журналист|Журналист|记者|Periodismo|صحفي|पत्रकार|Journalisme|Jornalismo|기자
+ASI;NF;ielts,topik-1,hsk-4;Translator or interpreter|Переводчик|Аудармашы|翻译|Traducción o interpretación|مترجم|अनुवादक या दुभाषिया|Traduction ou interprétation|Tradução ou interpretação|번역가 또는 통역사
+SAE;NF;ap-english-language-and-composition,ielts;Teacher|Учитель|Мұғалім|教师|Enseñanza|معلم|शिक्षक|Enseignement|Ensino|교사
+SIR;SF;ap-biology,ap-psychology;Nurse|Медсестра или медбрат|Мейіргер|护士|Enfermería|ممرض|नर्स|Soins infirmiers|Enfermagem|간호사
+SRI;SF;ap-biology,ap-physics-1;Physical therapist|Физиотерапевт|Физиотерапевт|物理治疗师|Fisioterapia|أخصائي علاج طبيعي|फ़िज़ियोथेरेपिस्ट|Kinésithérapie|Fisioterapia|물리치료사
+SEC;SF;ap-psychology,ap-united-states-government-and-politics;Social worker|Социальный работник|Әлеуметтік қызметкер|社会工作者|Trabajo social|أخصائي اجتماعي|सामाजिक कार्यकर्ता|Travail social|Serviço social|사회복지사
+SIA;IF;ap-psychology;Speech therapist|Логопед|Логопед|言语治疗师|Logopedia|أخصائي نطق|वाक् चिकित्सक|Orthophonie|Terapia da fala|언어치료사
+SRE;ES;ap-biology;Sports coach|Спортивный тренер|Спорт жаттықтырушысы|体育教练|Entrenamiento deportivo|مدرب رياضي|खेल प्रशिक्षक|Coaching sportif|Treino desportivo|스포츠 코치
+SEI;NF;ap-comparative-government-and-politics,ielts,ap-human-geography;International aid worker|Сотрудник гуманитарной организации|Гуманитарлық ұйым қызметкері|国际援助工作者|Cooperación internacional|عامل إغاثة دولي|अंतरराष्ट्रीय सहायता कर्मी|Aide humanitaire internationale|Cooperação internacional|국제 구호 활동가
+ECS;TJ;ap-microeconomics,ap-macroeconomics;Project manager|Менеджер проектов|Жоба менеджері|项目经理|Gestión de proyectos|مدير مشاريع|प्रोजेक्ट मैनेजर|Gestion de projets|Gestão de projetos|프로젝트 매니저
+EIC;NT;ap-microeconomics,ap-computer-science-principles;Entrepreneur|Предприниматель|Кәсіпкер|创业者|Emprendimiento|رائد أعمال|उद्यमी|Entrepreneuriat|Empreendedorismo|창업가
+EAS;EN;ap-psychology,ap-microeconomics;Marketing specialist|Маркетолог|Маркетолог|市场营销专员|Marketing|مختص تسويق|मार्केटिंग विशेषज्ञ|Marketing|Marketing|마케팅 전문가
+ESI;NT;ap-united-states-government-and-politics,ap-english-language-and-composition;Lawyer|Юрист|Заңгер|律师|Derecho|محامٍ|वकील|Droit|Direito|변호사
+ESI;EN;ap-comparative-government-and-politics,ap-world-history-modern,ielts;Diplomat|Дипломат|Дипломат|外交官|Diplomacia|دبلوماسي|राजनयिक|Diplomatie|Diplomacia|외교관
+EIC;TJ;ap-macroeconomics,ap-calculus-ab,ap-statistics;Investment analyst|Инвестиционный аналитик|Инвестициялық талдаушы|投资分析师|Análisis de inversiones|محلل استثمارات|निवेश विश्लेषक|Analyse d'investissements|Análise de investimentos|투자 분석가
+ESC;EF;ielts,ap-human-geography;Hotel and tourism manager|Менеджер гостиниц и туризма|Қонақүй және туризм менеджері|酒店与旅游经理|Gestión de hoteles y turismo|مدير فنادق وسياحة|होटल और पर्यटन प्रबंधक|Gestion hôtelière et tourisme|Gestão de hotelaria e turismo|호텔·관광 매니저
+CEI;SJ;ap-microeconomics,ent-mathlit;Accountant or auditor|Бухгалтер или аудитор|Бухгалтер немесе аудитор|会计师或审计师|Contabilidad o auditoría|محاسب أو مدقق|लेखाकार या लेखा परीक्षक|Comptabilité ou audit|Contabilidade ou auditoria|회계사 또는 감사인
+CIE;TJ;ap-statistics,ap-calculus-ab,sat-math;Actuary|Актуарий|Актуарий|精算师|Ciencias actuariales|خبير اكتواري|बीमांकक|Actuariat|Ciências atuariais|보험계리사
+CRE;SJ;ap-statistics,ap-microeconomics;Logistics specialist|Логист|Логист|物流专员|Logística|مختص لوجستيات|लॉजिस्टिक्स विशेषज्ञ|Logistique|Logística|물류 전문가
+CIR;IS;ap-computer-science-a,ap-computer-science-principles;Database administrator|Администратор баз данных|Дерекқор әкімшісі|数据库管理员|Administración de bases de datos|مدير قواعد بيانات|डेटाबेस प्रशासक|Administration de bases de données|Administração de bases de dados|데이터베이스 관리자
+CIS;IS;ap-english-language-and-composition,ap-world-history-modern;Librarian or archivist|Библиотекарь или архивист|Кітапханашы немесе мұрағатшы|图书馆员或档案员|Biblioteconomía o archivística|أمين مكتبة أو أرشيف|पुस्तकालयाध्यक्ष या अभिलेखपाल|Bibliothèques ou archives|Biblioteconomia ou arquivística|사서 또는 기록관리사

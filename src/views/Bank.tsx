@@ -1,0 +1,77 @@
+'use client'
+import { useSearchParams } from 'next/navigation'
+import { useMemo, useState } from 'react'
+import { L, useT } from '@/components/I18n'
+import { Head, LoadState } from '@/components/Shell'
+import { Practice } from '@/components/Practice'
+import { Links } from './Course'
+import { byId, catalog, deepIds, topicsOf, trackName } from '@/lib/catalog'
+import { resources } from '@/lib/library'
+import { useStore } from '@/lib/store'
+import type { Question } from '@/lib/types'
+import { pickSet, useCourse, visible } from '@/lib/useCourse'
+
+const total = catalog.reduce((a, e) => a + Object.values(e.bank ?? {}).reduce((x, y) => x + y, 0) + (e.mock ?? []).reduce((x, m) => x + m.n, 0), 0)
+
+export function Bank() {
+  const { t, n } = useT()
+  const sp = useSearchParams()
+  const s = useStore()
+  const [picked, setCourse] = useState(sp.get('course') ?? '')
+  const course = picked || s.courses.find((c) => byId[c]?.deep) || deepIds[0]
+  const e = byId[course] ?? byId[deepIds[0]]
+  const [topic, setTopic] = useState(sp.get('topic') ?? '')
+  const [level, setLevel] = useState(0)
+  const [status, setStatus] = useState<'all' | 'new' | 'wrong'>('all')
+  const [size, setSize] = useState(10)
+  const [set, setSet] = useState<Question[] | null>(null)
+  const { data, error, retry } = useCourse(e.deep ? e.id : null)
+  const taken = s.mocks.some((m) => m.course === e.id && m.topics)
+  const pool = useMemo(() => (data ? visible(data.items, taken).filter((q) => (!topic || q.t === topic) && (!level || q.d === level) && (status === 'all' || (status === 'new' ? s.seen[q.id] === undefined : s.seen[q.id] === 0))) : []), [data, taken, topic, level, status, s.seen])
+  const start = () => { setSet(pickSet(pool, size, useStore.getState().seen)); window.scrollTo({ top: 0 }) }
+
+  if (set && data) return (
+    <>
+      <div className="between" style={{ marginBottom: '1.25rem' }}><p lang={e.lang} style={{ fontWeight: 650 }}>{e.title}</p><button type="button" className="btn line" onClick={() => setSet(null)}>{t('back')}</button></div>
+      <Practice course={e.id} lang={e.lang} data={data} set={set} onAgain={() => (pool.length ? start() : setSet(null))} />
+    </>
+  )
+  const banks = resources.filter((r) => r.type === 'official' || r.type === 'practice').filter((r) => r.for.includes(e.id) || r.for.includes(e.track))
+  return (
+    <>
+      <Head title={t('bank.title')} lead={t('bank.lead', { n: n(total) })} />
+      <form className="stack" style={{ gap: '1.5rem' }} onSubmit={(x) => { x.preventDefault(); start() }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 17rem), 1fr))', gap: '1rem' }}>
+          <label className="field"><span>{t('bank.course')}</span>
+            <select className="select" value={e.id} onChange={(x) => { setCourse(x.target.value); setTopic('') }}>
+              <optgroup label={t('courses.full')}>{deepIds.map((id) => <option key={id} value={id}>{byId[id].title}</option>)}</optgroup>
+              <optgroup label={t('bank.officialBanks')}>{catalog.filter((x) => !x.deep).map((x) => <option key={x.id} value={x.id}>{x.title}</option>)}</optgroup>
+            </select></label>
+          {e.deep && <label className="field"><span>{t('bank.topic')}</span>
+            <select className="select" value={topic} onChange={(x) => setTopic(x.target.value)}>
+              <option value="">{t('bank.allTopics')}</option>
+              {e.units.map((u, i) => <optgroup key={i} label={u.name}>{topicsOf(e).filter((x) => x.unit === i).map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}</optgroup>)}
+            </select></label>}
+        </div>
+        {e.deep && <>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem 2.5rem' }}>
+            <Pick legend={t('q.difficulty')} value={level} set={setLevel} options={[[0, t('all')], [1, t('q.d1')], [2, t('q.d2')], [3, t('q.d3')]]} />
+            <Pick legend={t('bank.status')} value={status} set={setStatus} options={[['all', t('all')], ['new', t('bank.new')], ['wrong', t('bank.wrong')]]} />
+            <Pick legend={t('bank.count')} value={size} set={setSize} options={[[5, '5'], [10, '10'], [20, '20'], [40, '40']]} />
+          </div>
+          {data ? <div className="row" style={{ gap: '1rem' }}><button className="btn go big" disabled={!pool.length}>{t('bank.begin')}</button><p role="status">{pool.length ? t('bank.found', { n: n(pool.length) }) : t('bank.none')}</p></div> : <LoadState error={error} retry={retry} />}
+          {!taken && <p className="small muted">{t('bank.mockNote')}</p>}
+        </>}
+        {!e.deep && <p className="muted">{t('topic.noPractice')}</p>}
+      </form>
+      <section className="sect" aria-labelledby="off"><div className="between"><h2 id="off">{t('bank.officialBanks')}: {trackName[e.track]}</h2><L href="/library">{t('nav.library')}</L></div><Links items={banks} /></section>
+    </>
+  )
+}
+
+function Pick<T extends string | number>({ legend, value, set, options }: { legend: string; value: T; set: (v: T) => void; options: [T, string][] }) {
+  return (
+    <fieldset><legend className="legend" style={{ marginBottom: '0.5rem' }}>{legend}</legend>
+      <div className="chips" role="radiogroup" aria-label={legend}>{options.map(([v, name]) => <button key={v} type="button" role="radio" aria-checked={v === value} className="chip" onClick={() => set(v)}>{name}</button>)}</div></fieldset>
+  )
+}

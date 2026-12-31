@@ -1,0 +1,526 @@
+# = id | track | short label | full title | glyph | content language | score min-max-step
+# Unit: topic; topic. Topic ids are built from position: unit 2, topic 3 is "2.3".
+# ~ facts about the exam format: minutes | questions | note
+= sat-math | SAT | SAT Math | SAT Math | parabola | en | 200-800-10
+~ 70 | 44
+Algebra: Linear equations in one variable; Linear functions; Linear equations in two variables; Systems of two linear equations; Linear inequalities
+Advanced Math: Equivalent expressions; Quadratic and nonlinear equations; Nonlinear functions
+Problem-Solving and Data Analysis: Ratios, rates and units; Percentages; One-variable data; Two-variable data; Probability; Samples and margin of error
+Geometry and Trigonometry: Area and volume; Lines, angles and triangles; Right triangles and trigonometry; Circles
+
+= sat-rw | SAT | SAT Reading | SAT Reading and Writing | quote | en | 200-800-10
+~ 64 | 54
+Craft and Structure: Words in context; Text structure and purpose; Cross-text connections
+Information and Ideas: Central ideas and details; Command of evidence, textual; Command of evidence, quantitative; Inferences
+Standard English Conventions: Boundaries between sentences; Form, structure and sense
+Expression of Ideas: Transitions; Rhetorical synthesis
+
+= ielts | IELTS | IELTS | IELTS Academic | globe | en | 0-9-0.5
+~ 165 | 80
+Reading: True, false, not given; Matching headings; Matching information; Multiple choice; Summary and sentence completion
+Listening: Form and note completion; Multiple choice; Matching and maps; Lecture notes
+Writing: Task 1, describing data; Task 2, the essay
+Speaking: Part 1, short answers; Part 2, the long turn; Part 3, discussion
+
+= topik-1 | TOPIK | TOPIK I | TOPIK I (levels 1 and 2) | hangul | ko | 0-200-1
+~ 100 | 70
+읽기 Reading: Topic of a short text; Fill in the blank; Signs and notices; Matching content; Main idea; Putting sentences in order; Longer texts
+듣기 Listening: Choosing the reply; What comes next; Where they are; What they talk about; Matching content; Main idea; Longer dialogues
+
+= csca-math | CSCA | CSCA Math | CSCA Mathematics | parabola | en | 0-100-1
+~ 60 | 48
+Sets and Inequalities: Sets; Inequalities
+Functions: Domain, range and properties; Exponential and logarithmic functions; Trigonometric functions; Sequences; Derivatives
+Geometry and Algebra: Lines and circles; Conic sections; Vectors; Complex numbers; Solid geometry
+Probability and Statistics: Classical probability; Mean and variance; Normal distribution
+
+= ent-math | ENT | ЕНТ Математика | ЕНТ Математика (профильный предмет) | parabola | ru | 0-50-1
+~ | 40
+Числа и выражения: Степени и корни; Преобразование выражений; Логарифмы
+Уравнения и неравенства: Рациональные и квадратные; Показательные и логарифмические; Системы уравнений; Тригонометрия
+Функции и анализ: Свойства функций; Производная; Первообразная и интеграл; Прогрессии
+Геометрия: Треугольники; Четырёхугольники и окружность; Векторы и координаты; Стереометрия
+Комбинаторика и вероятность: Комбинаторика; Вероятность и статистика
+
+= ent-mathlit | ENT | ЕНТ Матграмотность | ЕНТ Математическая грамотность | bars | ru | 0-10-1
+~ | 10
+Числа в жизни: Проценты и отношения; Текстовые задачи; Единицы измерения
+Данные: Таблицы и диаграммы; Среднее, мода, медиана; Вероятность
+Логика и фигуры: Закономерности и логика; Площади и фигуры
+
+= ap-calculus-ab | AP | AP Calculus AB | AP Calculus AB | integral | en | 1-5-1
+~ 190 | 48
+Limits and Continuity: Limits from graphs and tables; Finding limits algebraically; Trigonometric limits and the squeeze theorem; Continuity and the IVT; Infinite limits and asymptotes
+Differentiation, Basic Rules: Definition of the derivative; Power rule; Product and quotient rules; Derivatives of trig, exponential and log functions
+Composite, Implicit and Inverse Functions: Chain rule; Implicit differentiation; Derivatives of inverse functions; Higher-order derivatives
+Contextual Applications of Differentiation: Motion along a line; Related rates; Linear approximation; L'Hospital's rule
+Analytical Applications of Differentiation: Mean value theorem and extreme values; Increasing, decreasing and local extrema; Concavity and inflection points; Optimization
+Integration and Accumulation of Change: Riemann sums; Fundamental theorem of calculus; Antiderivatives; Substitution
+Differential Equations: Slope fields; Separation of variables; Exponential growth and decay
+Applications of Integration: Average value; Motion with integrals; Area between curves; Volumes
+
+= ap-calculus-bc | AP | AP Calculus BC | AP Calculus BC | integral | en | 1-5-1
+~ 190 | 48
+Limits and Continuity: Limits; Continuity; Asymptotes
+Differentiation, Basic Rules: Definition of the derivative; Power, product and quotient rules; Trig, exponential and log derivatives
+Composite, Implicit and Inverse Functions: Chain rule; Implicit differentiation; Inverse functions
+Contextual Applications of Differentiation: Motion; Related rates; L'Hospital's rule
+Analytical Applications of Differentiation: Mean value theorem; Extrema and concavity; Optimization
+Integration and Accumulation of Change: Riemann sums; Fundamental theorem; Integration by parts; Partial fractions; Improper integrals
+Differential Equations: Slope fields; Euler's method; Separable equations; Logistic models
+Applications of Integration: Area; Volumes; Arc length
+Parametric, Polar and Vector Functions: Parametric derivatives; Vector-valued functions; Polar area
+Infinite Sequences and Series: Convergence tests; Taylor polynomials; Error bounds; Power series
+
+= ap-precalculus | AP | AP Precalculus | AP Precalculus | parabola | en | 1-5-1
+Polynomial and Rational Functions: Rates of change; Polynomial zeros; End behavior; Rational functions
+Exponential and Logarithmic Functions: Sequences; Exponential models; Logarithms; Inverse functions; Semi-log plots
+Trigonometric and Polar Functions: Sine and cosine; Sinusoidal models; Tangent and reciprocal functions; Trig equations; Polar coordinates
+Functions with Parameters, Vectors and Matrices: Parametric functions; Vectors; Matrices; Linear transformations
+
+= ap-statistics | AP | AP Statistics | AP Statistics | bell | en | 1-5-1
+One-Variable Data and Collecting Data: Describing distributions; Normal model; Sampling; Experiments
+Probability, Random Variables and Distributions: Probability rules; Random variables; Binomial distribution; Sampling distributions
+Inference for Proportions: Confidence intervals; Hypothesis tests; Two proportions; Chi-square tests
+Inference for Means: t-intervals; t-tests; Two means; Paired data
+Regression Analysis: Scatterplots and correlation; Least-squares line; Residuals; Inference for slope
+
+= ap-computer-science-a | AP | AP CS A | AP Computer Science A | code | en | 1-5-1
+Using Objects and Methods: Variables and types; Expressions; String methods; Math class; Calling methods
+Selection and Iteration: Boolean logic; if statements; while loops; for loops; Nested loops
+Class Creation: Constructors; Methods; Scope and access; static members
+Data Collections: Arrays; ArrayList; 2D arrays; Searching and sorting; Recursion; File input
+
+= ap-computer-science-principles | AP | AP CS Principles | AP Computer Science Principles | code | en | 1-5-1
+Creative Development: Collaboration; Program design; Debugging
+Data: Binary numbers; Compression; Extracting information
+Algorithms and Programming: Variables and lists; Conditionals; Loops; Procedures; Algorithm efficiency
+Computer Systems and Networks: The internet; Fault tolerance; Parallel computing
+Impact of Computing: Digital divide; Bias; Crowdsourcing; Safe computing
+
+= ap-biology | AP | AP Biology | AP Biology | leaf | en | 1-5-1
+Chemistry of Life: Water; Macromolecules; Structure and function
+Cells: Cell structure; Membranes; Transport; Osmosis; Compartmentalization
+Cellular Energetics: Enzymes; Photosynthesis; Cellular respiration
+Cell Communication and Cell Cycle: Signal transduction; Feedback; Mitosis; Cell cycle regulation
+Heredity: Meiosis; Mendelian genetics; Non-Mendelian genetics; Chromosomal inheritance
+Gene Expression and Regulation: DNA replication; Transcription; Translation; Gene regulation; Mutations; Biotechnology
+Natural Selection: Hardy-Weinberg; Evidence of evolution; Phylogeny; Speciation
+Ecology: Energy flow; Population ecology; Community ecology; Biodiversity
+
+= ap-chemistry | AP | AP Chemistry | AP Chemistry | hexagon | en | 1-5-1
+Atomic Structure and Properties: Moles and molar mass; Mass spectra; Electron configuration; Periodic trends
+Compound Structure and Properties: Ionic and covalent bonds; Lewis diagrams; Resonance; VSEPR
+Properties of Substances and Mixtures: Intermolecular forces; Ideal gas law; Solutions; Spectroscopy
+Chemical Reactions: Net ionic equations; Stoichiometry; Titration; Redox
+Kinetics: Rate laws; Reaction mechanisms; Activation energy; Catalysis
+Thermochemistry: Calorimetry; Enthalpy; Hess's law; Bond enthalpies
+Equilibrium: Equilibrium constant; Le Chatelier's principle; Solubility product
+Acids and Bases: pH; Weak acids; Buffers; Titration curves
+Thermodynamics and Electrochemistry: Entropy; Gibbs free energy; Galvanic cells; Electrolysis
+
+= ap-environmental-science | AP | AP Environmental | AP Environmental Science | leaf | en | 1-5-1
+The Living World, Ecosystems: Biomes; Nutrient cycles; Food webs; Productivity
+The Living World, Biodiversity: Ecosystem services; Island biogeography; Succession
+Populations: Survivorship; Carrying capacity; Demographic transition
+Earth Systems and Resources: Plate tectonics; Soil; Atmosphere; Watersheds; El Niño
+Land and Water Use: Agriculture; Irrigation; Pest control; Mining; Urbanization
+Energy Resources and Consumption: Fossil fuels; Nuclear; Solar; Wind; Energy conservation
+Atmospheric Pollution: Smog; Thermal inversion; Indoor air; Acid rain
+Aquatic and Terrestrial Pollution: Dead zones; Bioaccumulation; Solid waste; Sewage treatment
+Global Change: Ozone; Climate change; Ocean acidification; Invasive species
+
+= ap-physics-1 | AP | AP Physics 1 | AP Physics 1: Algebra-Based | atom | en | 1-5-1
+Kinematics: Vectors; Displacement and velocity; Motion graphs; Projectiles
+Force and Translational Dynamics: Newton's laws; Free-body diagrams; Friction; Springs; Circular motion; Gravitation
+Work, Energy and Power: Work; Kinetic and potential energy; Conservation of energy; Power
+Linear Momentum: Impulse; Conservation of momentum; Collisions
+Torque and Rotational Dynamics: Rotational kinematics; Torque; Rotational inertia; Rotational equilibrium
+Energy and Momentum of Rotating Systems: Rotational energy; Angular momentum; Rolling; Orbits
+Oscillations: Simple harmonic motion; Pendulums; Energy of oscillators
+Fluids: Density and pressure; Buoyancy; Continuity; Bernoulli's equation
+
+= ap-physics-2 | AP | AP Physics 2 | AP Physics 2: Algebra-Based | atom | en | 1-5-1
+Thermodynamics: Kinetic theory; Ideal gas law; Heat transfer; First law; Entropy
+Electric Force, Field and Potential: Coulomb's law; Electric fields; Potential; Capacitors
+Electric Circuits: Current and resistance; Kirchhoff's rules; RC circuits
+Magnetism and Electromagnetism: Magnetic fields; Magnetic force; Induction
+Geometric Optics: Reflection; Refraction; Lenses and mirrors
+Waves, Sound and Physical Optics: Wave properties; Doppler effect; Interference; Diffraction
+Modern Physics: Photoelectric effect; Bohr model; Nuclear decay; Relativity basics
+
+= ap-physics-c-mechanics | AP | AP Physics C Mech | AP Physics C: Mechanics | atom | en | 1-5-1
+Kinematics: Motion with calculus; Vectors; Projectiles
+Force and Translational Dynamics: Newton's laws; Drag; Circular motion; Gravitation
+Work, Energy and Power: Work integral; Potential energy; Power
+Linear Momentum: Center of mass; Impulse; Collisions
+Torque and Rotational Dynamics: Torque; Moment of inertia; Parallel axis theorem
+Energy and Momentum of Rotating Systems: Rolling; Angular momentum; Orbits
+Oscillations: Simple harmonic motion; Physical pendulums
+
+= ap-physics-c-electricity-and-magnetism | AP | AP Physics C E&M | AP Physics C: Electricity and Magnetism | atom | en | 1-5-1
+Electric Charges, Fields and Gauss's Law: Coulomb's law; Field of continuous charge; Flux; Gauss's law
+Electric Potential: Potential energy; Potential from fields; Equipotentials
+Conductors and Capacitors: Conductors; Capacitance; Dielectrics
+Electric Circuits: Resistance; Kirchhoff's rules; RC circuits
+Magnetic Fields and Electromagnetism: Magnetic force; Biot-Savart law; Ampere's law
+Electromagnetic Induction: Faraday's law; Inductance; LR and LC circuits
+
+= ap-psychology | AP | AP Psychology | AP Psychology | mind | en | 1-5-1
+Biological Bases of Behavior: Heredity and environment; Nervous system; The brain; Sleep; Sensation
+Cognition: Perception; Thinking; Memory; Intelligence
+Development and Learning: Lifespan development; Classical conditioning; Operant conditioning; Social learning
+Social Psychology and Personality: Attribution; Attitudes; Group behavior; Personality theories; Motivation; Emotion
+Mental and Physical Health: Health psychology; Positive psychology; Psychological disorders; Treatment
+
+= ap-human-geography | AP | AP Human Geography | AP Human Geography | globe | en | 1-5-1
+Thinking Geographically: Maps; Spatial concepts; Scale; Regions
+Population and Migration: Population pyramids; Malthus; Migration theories
+Cultural Patterns: Diffusion; Language; Religion
+Political Patterns: States and nations; Boundaries; Devolution
+Agriculture and Rural Land Use: Agricultural revolutions; Von Thünen model; Global supply chains
+Cities and Urban Land Use: Urban models; Gravity model; Sustainability
+Industrial and Economic Development: Industrialization; Rostow's stages; World systems theory
+
+= ap-world-history-modern | AP | AP World History | AP World History: Modern | column | en | 1-5-1
+The Global Tapestry: Song China; Dar al-Islam; State building
+Networks of Exchange: Silk Roads; Mongol Empire; Indian Ocean trade
+Land-Based Empires: Expansion; Administration; Belief systems
+Transoceanic Interconnections: Exploration; Columbian Exchange; Maritime empires
+Revolutions: Enlightenment; Atlantic revolutions; Industrial Revolution
+Consequences of Industrialization: Imperialism; Resistance; Migration
+Global Conflict: World War I; Interwar economy; World War II
+Cold War and Decolonization: Cold War; Decolonization; End of the Cold War
+Globalization: Technology; Economic change; Global institutions
+
+= ap-united-states-history | AP | AP US History | AP United States History | column | en | 1-5-1
+1491 to 1607: Native societies; European contact
+1607 to 1754: Colonial regions; Slavery; Atlantic trade
+1754 to 1800: American Revolution; Constitution; New republic
+1800 to 1848: Market revolution; Jacksonian democracy; Reform
+1844 to 1877: Manifest Destiny; Civil War; Reconstruction
+1865 to 1898: Gilded Age; Westward expansion; Labor
+1890 to 1945: Progressivism; New Deal; World wars
+1945 to 1980: Cold War; Civil rights; Great Society
+1980 to present: Conservatism; End of the Cold War; Globalization
+
+= ap-european-history | AP | AP European History | AP European History | column | en | 1-5-1
+Renaissance and Exploration: Italian Renaissance; Printing; Exploration
+Age of Reformation: Luther; Wars of religion; Catholic Reformation
+Absolutism and Constitutionalism: English Civil War; Louis XIV; Dutch Republic
+Scientific, Philosophical and Political Developments: Scientific Revolution; Enlightenment
+Conflict, Crisis and Reaction: French Revolution; Napoleon; Congress of Vienna
+Industrialization and Its Effects: Industrial spread; Reform; 1848 revolutions
+19th-Century Perspectives: Nationalism; Imperialism; Modern ideas
+20th-Century Global Conflicts: World War I; Russian Revolution; Fascism; World War II
+Cold War and Contemporary Europe: Cold War; Decolonization; European Union
+
+= ap-united-states-government-and-politics | AP | AP US Government | AP U.S. Government and Politics | column | en | 1-5-1
+Foundations of American Democracy: Democracy types; Federalism; Constitution
+Interactions Among Branches: Congress; President; Courts; Bureaucracy
+Civil Liberties and Civil Rights: First Amendment; Due process; Equal protection
+Political Ideologies and Beliefs: Political socialization; Polling; Ideology
+Political Participation: Voting; Parties; Interest groups; Campaign finance; Media
+
+= ap-comparative-government-and-politics | AP | AP Comparative Gov | AP Comparative Government and Politics | globe | en | 1-5-1
+Political Systems, Regimes and Governments: Regime types; Power and legitimacy; Federal and unitary systems
+Political Institutions: Executives; Legislatures; Judiciaries
+Political Culture and Participation: Civil society; Political beliefs; Cleavages
+Party and Electoral Systems: Electoral rules; Party systems; Social movements
+Political and Economic Changes: Globalization; Liberalization; Demographic change
+
+= ap-macroeconomics | AP | AP Macroeconomics | AP Macroeconomics | curve | en | 1-5-1
+Basic Economic Concepts: Scarcity; Comparative advantage; Supply and demand
+Economic Indicators and the Business Cycle: GDP; Unemployment; Inflation; Business cycles
+National Income and Price Determination: Aggregate demand; Aggregate supply; Multipliers; Fiscal policy
+Financial Sector: Money supply; Money market; Monetary policy; Loanable funds
+Long-Run Consequences of Stabilization Policies: Phillips curve; Crowding out; Growth
+Open Economy, International Trade and Finance: Balance of payments; Exchange rates; Foreign exchange market
+
+= ap-microeconomics | AP | AP Microeconomics | AP Microeconomics | curve | en | 1-5-1
+Basic Economic Concepts: Scarcity; Opportunity cost; Marginal analysis
+Supply and Demand: Elasticity; Surplus; Price controls; Trade
+Production, Cost and Perfect Competition: Production function; Cost curves; Profit maximization
+Imperfect Competition: Monopoly; Price discrimination; Monopolistic competition; Oligopoly and game theory
+Factor Markets: Labor demand; Monopsony
+Market Failure and the Role of Government: Externalities; Public goods; Inequality
+
+= ap-african-american-studies | AP | AP African American | AP African American Studies | column | en | 1-5-1
+Origins of the African Diaspora: Early African societies; West African empires; Kinship and belief
+Freedom, Enslavement and Resistance: Slave trade; Resistance; Abolition
+The Practice of Freedom: Reconstruction; Jim Crow; Harlem Renaissance
+Movements and Debates: Civil rights; Black Power; Contemporary culture
+
+= ap-english-language-and-composition | AP | AP English Language | AP English Language and Composition | quote | en | 1-5-1
+Rhetorical Situation: Audience and purpose; Context; Exigence
+Claims and Evidence: Thesis; Evidence; Line of reasoning
+Reasoning and Organization: Methods of development; Coherence
+Style: Diction; Syntax; Tone
+The Three Essays: Synthesis; Rhetorical analysis; Argument
+
+= ap-english-literature-and-composition | AP | AP English Literature | AP English Literature and Composition | quote | en | 1-5-1
+Short Fiction: Character; Setting; Plot structure; Narrator
+Poetry: Structure; Figurative language; Tone
+Longer Fiction and Drama: Character development; Conflict; Symbols
+Literary Argument: Thesis; Evidence and commentary; Three essay types
+
+= ap-seminar | AP | AP Seminar | AP Seminar | quote | en | 1-5-1
+Question and Explore: Research questions; Finding sources
+Understand and Analyze: Arguments; Credibility
+Evaluate Multiple Perspectives: Comparing viewpoints; Limitations
+Synthesize Ideas: Building an argument; Citation
+Team, Transform and Transmit: Presentation; Team project; Reflection
+
+= ap-research | AP | AP Research | AP Research | quote | en | 1-5-1
+Research Question: Narrowing a topic; Gap in the literature
+Method: Choosing a method; Ethics; Collecting data
+Academic Paper: Structure; Results; Discussion; Citation
+Presentation and Oral Defense: Slides; Answering questions
+
+= ap-art-history | AP | AP Art History | AP Art History | column | en | 1-5-1
+Global Prehistory: Materials; Ritual objects
+Ancient Mediterranean: Egypt; Greece; Rome
+Early Europe and Colonial Americas: Medieval; Renaissance; Baroque
+Later Europe and Americas: Neoclassicism; Impressionism; Modernism
+Indigenous Americas: Architecture; Textiles
+Africa: Masks and performance; Royal art
+West and Central Asia: Islamic art; Buddhist art
+South, East and Southeast Asia: Temples; Painting; Ceramics
+The Pacific: Navigation; Ceremonial art
+Global Contemporary: Installation; Identity; Media
+
+= ap-music-theory | AP | AP Music Theory | AP Music Theory | note | en | 1-5-1
+Music Fundamentals I: Pitch; Major scales; Rhythm; Meter
+Music Fundamentals II: Minor scales; Intervals; Timbre; Melody
+Music Fundamentals III: Triads; Seventh chords
+Harmony and Voice Leading I: Four-part writing; Cadences
+Harmony and Voice Leading II: Predominants; Progressions
+Harmony and Voice Leading III: Embellishments; Motives
+Harmony and Voice Leading IV: Secondary function
+Modes and Form: Modes; Phrases; Form
+
+= ap-drawing | AP | AP Drawing | AP Drawing | brush | en | 1-5-1
+Inquiry: Finding a guiding question; Practice, experimentation, revision
+Sustained Investigation: Building the series; Written evidence
+Selected Works: Choosing works; Drawing skills; Synthesis
+
+= ap-2-d-art-and-design | AP | AP 2-D Art | AP 2-D Art and Design | brush | en | 1-5-1
+Inquiry: Finding a guiding question; Practice, experimentation, revision
+Sustained Investigation: Building the series; Written evidence
+Selected Works: Choosing works; 2-D design skills; Synthesis
+
+= ap-3-d-art-and-design | AP | AP 3-D Art | AP 3-D Art and Design | brush | en | 1-5-1
+Inquiry: Finding a guiding question; Practice, experimentation, revision
+Sustained Investigation: Building the series; Written evidence
+Selected Works: Choosing works; 3-D design skills; Synthesis
+
+= ap-chinese-language-and-culture | AP | AP Chinese | AP Chinese Language and Culture | hanzi | zh | 1-5-1
+Themes: Families and communities; Personal and public identities; Beauty and aesthetics; Science and technology; Contemporary life; Global challenges
+Skills: Listening; Reading; Writing; Speaking
+
+= ap-french-language-and-culture | AP | AP French | AP French Language and Culture | globe | fr | 1-5-1
+Themes: Families and communities; Personal and public identities; Beauty and aesthetics; Science and technology; Contemporary life; Global challenges
+Skills: Listening; Reading; Writing; Speaking
+
+= ap-german-language-and-culture | AP | AP German | AP German Language and Culture | globe | de | 1-5-1
+Themes: Families and communities; Personal and public identities; Beauty and aesthetics; Science and technology; Contemporary life; Global challenges
+Skills: Listening; Reading; Writing; Speaking
+
+= ap-italian-language-and-culture | AP | AP Italian | AP Italian Language and Culture | globe | it | 1-5-1
+Themes: Families and communities; Personal and public identities; Beauty and aesthetics; Science and technology; Contemporary life; Global challenges
+Skills: Listening; Reading; Writing; Speaking
+
+= ap-japanese-language-and-culture | AP | AP Japanese | AP Japanese Language and Culture | kana | ja | 1-5-1
+Themes: Families and communities; Personal and public identities; Beauty and aesthetics; Science and technology; Contemporary life; Global challenges
+Skills: Listening; Reading; Writing; Speaking
+
+= ap-spanish-language-and-culture | AP | AP Spanish Lang | AP Spanish Language and Culture | globe | es | 1-5-1
+Themes: Families and communities; Personal and public identities; Beauty and aesthetics; Science and technology; Contemporary life; Global challenges
+Skills: Listening; Reading; Writing; Speaking
+
+= ap-spanish-literature-and-culture | AP | AP Spanish Lit | AP Spanish Literature and Culture | quote | es | 1-5-1
+Medieval to Golden Age: Medieval prose; Renaissance poetry; Don Quijote; Theater
+Romanticism to Modernism: Romanticism; Realism; Modernismo; Generation of 98
+20th Century and After: Theater and poetry; Boom latinoamericano; Contemporary writers
+Essay Skills: Text explanation; Comparison; Analysis
+
+= ap-latin | AP | AP Latin | AP Latin | column | la | 1-5-1
+Prose: Pliny's letters; Prose grammar; Historical context
+Poetry: Vergil's Aeneid; Scansion; Figures of speech
+Skills: Translation; Reading at sight; Analysis; Course project
+
+= ap-business-with-personal-finance | AP | AP Business | AP Business with Personal Finance | curve | en | 1-5-1
+Businesses, Competition and New Ideas: Entrepreneurship; Competitive advantage; Business models
+Marketing: Market research; Target markets; Pricing; Promotion
+Finance and Accounting: Personal saving and borrowing; Income statement; Balance sheet; Cash flow
+Management and Strategy: Leadership; Operations; Strategic analysis
+Personal Goals, Budgeting and Investing: Budgeting; Investing; Risk
+
+= ap-cybersecurity | AP | AP Cybersecurity | AP Cybersecurity | code | en | 1-5-1
+Introduction to Security: Social engineering; AI in cybersecurity; Types of adversaries
+Securing Spaces: Physical vulnerabilities; Protecting spaces; Detecting physical attacks
+Securing Networks: Network attacks; Wireless security; Segmentation; Firewalls; Detecting network attacks
+Securing Devices: Device vulnerabilities; Authentication; Protecting devices; Detecting device attacks
+Securing Applications and Data: Application attacks; Access controls; Cryptography; Asymmetric cryptography; Detecting data attacks
+
+= act | ACT | ACT | ACT | bars | en | 1-36-1
+~ 125 | 131
+English: Production of writing; Knowledge of language; Conventions of standard English
+Mathematics: Number and quantity; Algebra; Functions; Geometry; Statistics and probability
+Reading: Key ideas and details; Craft and structure; Integration of knowledge
+Science (optional): Interpretation of data; Scientific investigation; Evaluating models
+
+= toefl | TOEFL | TOEFL | TOEFL iBT | globe | en | 1-6-0.5
+~ 90 | 120
+Reading: Complete the words; Read in daily life; Read an academic passage
+Listening: Choose a response; Conversations; Announcements; Academic talks
+Writing: Build a sentence; Write an email; Academic discussion
+Speaking: Listen and repeat; Take an interview
+
+= duolingo | DET | Duolingo | Duolingo English Test | globe | en | 10-160-5
+Reading and Vocabulary: Read and select; Fill in the blanks; Interactive reading
+Listening: Listen and type; Interactive listening
+Writing: Write about the photo; Interactive writing; Writing sample
+Speaking: Read then speak; Speaking sample; Interactive speaking
+
+= topik-2 | TOPIK | TOPIK II | TOPIK II (levels 3 to 6) | hangul | ko | 0-300-1
+~ 180 | 104
+듣기 Listening: Dialogues; Interviews; Lectures and debates
+쓰기 Writing: Fill in the blanks (51, 52); Describing a chart (53); Essay (54)
+읽기 Reading: Grammar and vocabulary; Sentence order; Main idea; Academic and news texts
+
+= csca-physics | CSCA | CSCA Physics | CSCA Physics | atom | en | 0-100-1
+~ 60 | 48
+Mechanics: Motion; Newton's laws; Work and energy; Momentum; Circular motion and gravitation; Vibrations and waves
+Electromagnetism: Electrostatics; DC circuits; Magnetic fields; Electromagnetic induction
+Thermodynamics: Kinetic theory; Ideal gas equation; First law
+Optics: Reflection and refraction; Wave optics
+Modern Physics: Photoelectric effect; Atomic structure; Nuclear physics
+
+= csca-chemistry | CSCA | CSCA Chemistry | CSCA Chemistry | hexagon | en | 0-100-1
+~ 60 | 48
+Basic Concepts: Amount of substance; Types of reactions; Solutions
+Structure and Principles: Atomic structure; Periodic law; Bonding; Rates and equilibrium; Electrochemistry
+Inorganic Chemistry: Metals; Nonmetals
+Organic Chemistry and Experiments: Hydrocarbons; Functional groups; Laboratory basics
+
+= csca-chinese-humanities | CSCA | CSCA 文科中文 | CSCA Professional Chinese, Humanities | hanzi | zh | 0-100-1
+~ 90 | 80
+题型 Question types: 识解汉字; 选词填空; 辨析词语; 选词成段; 补全语句; 阅读理解
+
+= csca-chinese-stem | CSCA | CSCA 理科中文 | CSCA Professional Chinese, STEM | hanzi | zh | 0-100-1
+~ 90 | 80
+题型 Question types: 识解汉字; 选词填空; 辨析词语; 选词成段; 补全语句; 阅读理解
+
+= hsk-4 | HSK | HSK 4 | HSK 4 | hanzi | zh | 0-300-1
+听力 Listening: Short dialogues; Long dialogues; Statements
+阅读 Reading: Fill in the blanks; Sentence order; Comprehension
+书写 Writing: Arrange the words; Describe a picture
+
+= jlpt-n2 | JLPT | JLPT N2 | JLPT N2 | kana | ja | 0-180-1
+文字・語彙・文法: Kanji reading; Vocabulary; Grammar
+読解 Reading: Short passages; Long passages; Information retrieval
+聴解 Listening: Task-based; Key points; Quick response
+
+= ent-history-kz | ENT | ЕНТ История Казахстана | ЕНТ История Казахстана | column | ru | 0-20-1
+~ | 20
+Древний Казахстан: Каменный век; Саки; Гунны, уйсуни, канглы
+Средневековье: Тюркские каганаты; Карахан и кыпчаки; Золотая Орда; Казахское ханство
+Новое время: Вхождение в Российскую империю; Восстания; Реформы XIX века; Алаш
+Советский период: Голод и репрессии; Великая Отечественная война; Целина; Декабрь 1986
+Независимый Казахстан: Независимость; Конституция; Современность
+
+= ent-reading | ENT | ЕНТ Грамотность чтения | ЕНТ Грамотность чтения | quote | ru | 0-10-1
+~ | 10
+Работа с текстом: Поиск информации; Главная мысль; Выводы из текста; Средства языка; Сопоставление текстов
+
+= ent-physics | ENT | ЕНТ Физика | ЕНТ Физика | atom | ru | 0-50-1
+~ | 40
+Механика: Кинематика; Динамика; Законы сохранения; Статика и гидростатика
+Молекулярная физика: МКТ; Газовые законы; Термодинамика
+Электродинамика: Электростатика; Постоянный ток; Магнитное поле; Индукция
+Колебания, волны, оптика: Колебания; Волны; Геометрическая оптика; Волновая оптика
+Квантовая физика и астрономия: Фотоэффект; Атом и ядро; Астрономия
+
+= ent-informatics | ENT | ЕНТ Информатика | ЕНТ Информатика | code | ru | 0-50-1
+~ | 40
+Компьютер и сети: Устройство компьютера; Сети; Безопасность
+Информация: Кодирование; Системы счисления; Логика
+Программирование: Python основы; Циклы и условия; Списки и строки; Функции; Алгоритмы
+Данные: Базы данных и SQL; Электронные таблицы; Веб-страницы
+
+= ent-chemistry | ENT | ЕНТ Химия | ЕНТ Химия | hexagon | ru | 0-50-1
+~ | 40
+Общая химия: Строение атома; Периодический закон; Химическая связь; Скорость и равновесие; Растворы
+Неорганическая химия: Металлы; Неметаллы; Окислительно-восстановительные реакции; Электролиз
+Органическая химия: Углеводороды; Спирты и альдегиды; Кислоты и эфиры; Амины и белки
+Расчётные задачи: Моль; Массовая доля; Выход продукта
+
+= ent-biology | ENT | ЕНТ Биология | ЕНТ Биология | leaf | ru | 0-50-1
+~ | 40
+Клетка: Строение; Обмен веществ; Деление
+Организм: Растения; Животные; Человек
+Генетика и эволюция: Законы Менделя; Молекулярная генетика; Эволюция; Селекция
+Экология: Экосистемы; Биосфера; Природа Казахстана
+
+= ent-geography | ENT | ЕНТ География | ЕНТ География | globe | ru | 0-50-1
+~ | 40
+Физическая география: Карты; Литосфера; Атмосфера; Гидросфера; Биосфера
+Социально-экономическая география: Население; Хозяйство мира; Политическая карта; Геополитика
+Казахстан: Природа; Население; Экономика и регионы
+
+= ent-world-history | ENT | ЕНТ Всемирная история | ЕНТ Всемирная история | column | ru | 0-50-1
+~ | 40
+Древний мир и Средние века: Первые цивилизации; Античность; Средневековая Европа; Исламский мир
+Новое время: Возрождение; Революции; Колониализм; Промышленный переворот
+XX век и современность: Первая мировая; Вторая мировая; Холодная война; Глобализация
+
+= ent-english | ENT | ЕНТ Английский язык | ЕНТ Английский язык | globe | en | 0-50-1
+~ | 40
+Grammar: Tenses; Conditionals; Passive voice; Modals; Articles and prepositions
+Vocabulary: Word formation; Collocations; Phrasal verbs
+Reading: Main idea; Details; Context
+
+= ent-law | ENT | ЕНТ Основы права | ЕНТ Основы права | scales | ru | 0-50-1
+~ | 40
+Государство и право: Теория государства; Конституционное право; Права человека
+Отрасли права: Гражданское; Трудовое; Семейное; Административное; Уголовное
+Международное право: ООН; Права ребёнка
+
+= ent-kazakh-literature | ENT | ҰБТ Қазақ тілі мен әдебиеті | ҰБТ Қазақ тілі және Қазақ әдебиеті | quote | kk | 0-50-1
+~ | 40
+Қазақ тілі: Фонетика; Морфология; Синтаксис; Пунктуация
+Қазақ әдебиеті: Ауыз әдебиеті; Жыраулар поэзиясы; Абай; ХХ ғасыр прозасы; Қазіргі әдебиет
+
+= ent-russian-literature | ENT | ЕНТ Русский и литература | ЕНТ Русский язык и Русская литература | quote | ru | 0-50-1
+~ | 40
+Русский язык: Фонетика и орфография; Морфология; Синтаксис; Пунктуация
+Русская литература: Древнерусская литература; Пушкин и Лермонтов; Проза XIX века; Серебряный век; XX век
+
+= tmua | UK | TMUA | TMUA, Test of Mathematics for University Admission | parabola | en | 1-9-0.1
+~ 150 | 40
+Applications of Mathematical Knowledge: Algebra and functions; Sequences; Trigonometry; Calculus; Graphs
+Mathematical Reasoning: Logic of arguments; Necessary and sufficient; Errors in proofs; Proof
+
+= esat | UK | ESAT | ESAT, Engineering and Science Admissions Test | atom | en | 1-9-0.1
+~ 120 | 81
+Mathematics 1: Algebra; Geometry; Statistics and probability
+Choose two more: Mathematics 2; Physics; Chemistry; Biology
+
+= testdaf | DE | TestDaF | TestDaF | globe | de | 3-5-1
+Lesen: Kurztexte; Zeitungstext; Wissenschaftlicher Text
+Hören: Dialog; Interview; Vortrag
+Schreiben: Grafik beschreiben; Argumentation
+Sprechen: Alltag; Grafik; Stellungnahme
+
+= delf-b2 | FR | DELF B2 | DELF B2 | globe | fr | 0-100-1
+Compréhension de l'oral: Documents courts; Reportages; Exposés
+Compréhension des écrits: Texte informatif; Texte argumentatif
+Production écrite: Lettre formelle; Essai argumentatif
+Production orale: Exposé; Débat
+
+= imat | IT | IMAT | IMAT, Medicine in Italy | leaf | en | 0-90-0.1
+~ 100 | 60
+Reading and Knowledge: Reading skills; General knowledge
+Reasoning: Logic; Problem solving
+Science: Biology; Chemistry; Physics and mathematics
