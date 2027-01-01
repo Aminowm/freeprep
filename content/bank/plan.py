@@ -26,6 +26,26 @@ CALC = {
  "6.1": W("c_riem c_riem_over c_riem_lim c_int_geo"), "6.2": W("c_ftc1 c_ftc2 c_intprop c_accum"), "6.3": W("c_anti1 c_anti2 c_defi c_defi2"), "6.4": W("c_sub1 c_sub2 c_sub3 c_sub_trig"),
  "7.1": W("c_slope_match c_slope_pt c_slope_horiz c_slope_sol"), "7.2": W("c_sep1 c_sep2 c_sep3"), "7.3": W("c_exp1 c_half c_exp_model"),
  "8.1": W("c_avgval c_avgval2 c_avg_inv"), "8.2": W("c_motint1 c_dist c_dist_graph c_flow"), "8.3": W("c_area1 c_area_set c_area_y"), "8.4": W("c_vol1 c_washer c_cross")}
+CALB = {
+ "1.1": W("c_lim_graph c_lim_table c_lim_hole c_lim_laws c_lim_fac c_lim_fac2 c_lim_conj c_lim_frac c_lim_abs c_lim_trig c_lim_cos c_squeeze c_lim_trig2"), "1.2": CALC["1.4"], "1.3": CALC["1.5"],
+ "2.1": CALC["2.1"], "2.2": CALC["2.2"] + CALC["2.3"] + CALC["4.3"], "2.3": CALC["2.4"], "3.1": CALC["3.1"] + CALC["3.4"], "3.2": CALC["3.2"], "3.3": CALC["3.3"],
+ "4.1": CALC["4.1"] + CALC["8.2"], "4.2": CALC["4.2"], "4.3": CALC["4.4"], "5.1": CALC["5.1"], "5.2": CALC["5.2"] + CALC["5.3"], "5.3": CALC["5.4"],
+ "6.1": CALC["6.1"], "6.2": CALC["6.2"] + CALC["6.3"] + CALC["6.4"], "6.3": W("b_parts_u b_parts1 b_parts2 b_parts_tab b_parts_twice b_parts_ln"), "6.4": W("b_pf_dec b_pf_int b_pf_expand b_pf_def b_pf_long"), "6.5": W("b_imp_p b_imp_exp b_imp_xexp b_imp_atan b_imp_disc b_imp_which b_imp_pf"),
+ "7.1": CALC["7.1"], "7.2": W("b_eul1 b_eul2 b_eul_tab b_eul_over b_eul_back"), "7.3": CALC["7.2"] + CALC["7.3"], "7.4": W("b_log_cap b_log_fast b_log_rate b_log_sol b_log_read b_log_conc"),
+ "8.1": CALC["8.3"] + CALC["8.1"], "8.2": CALC["8.4"], "8.3": W("b_arc_set b_arc_val b_arc_nice b_arc_which b_arc_par"),
+ "9.1": W("b_par_slope b_par_trig b_par_second b_par_line b_par_vert b_par_elim"), "9.2": W("b_vec_vel b_vec_speed b_vec_pos b_vec_dist b_vec_time"), "9.3": W("b_pol_conv b_pol_set b_pol_full b_pol_petal b_pol_btw b_pol_slope"),
+ "10.1": W("s_geo s_geo_x s_nth s_p s_which s_ratio s_alt s_comp s_tel s_part s_pval"), "10.2": W("t_coef t_tab t_back t_appr t_poly t_comp t_ode"), "10.3": W("e_alt e_altn e_lag e_lagm e_fn e_sign e_int"), "10.4": W("w_rad w_int w_known w_sub w_term w_geo w_must w_sum")}
+PREC = {
+ "1.1": W("pc_arc_fn pc_arc_tab pc_conc_tab pc_deg_tab pc_rate_word pc_rate_mean pc_arc_join"), "1.2": W("pc_mult pc_conj pc_pineq pc_fromz pc_binom pc_even polyzero remainder"),
+ "1.3": W("pc_end pc_end_fac pc_end_which pc_end_rat pc_slant pc_end_exp"), "1.4": W("pc_hole pc_va pc_rzero pc_rlim pc_rbuild ratsimp rateq ratineq"),
+ "2.1": W("arith_n geo_n pc_seq_lin pc_seq_geo pc_seq_type recur arith_d geo_mean"), "2.2": W("growth halflife exptab pc_exp_two pc_exp_unit pc_exp_same pc_exp_pct"), "2.3": W("logval logsum logeq logeq2 logbase logineq pc_log_expand pc_log_dom pc_exp_log pc_log_cond"),
+ "2.4": W("inverse compose pc_inv_tab pc_inv_exp pc_inv_pt pc_inv_dom pc_comp_find"), "2.5": W("pc_semi_model pc_semi_which pc_semi_slope pc_semi_scale pc_semi_two lin_or_exp residual"),
+ "3.1": W("pc_unit_pt pc_quadr pc_same pc_sin_beh rad_deg trigval pythid"), "3.2": W("pc_sin_amp pc_sin_eq pc_sin_ctx pc_sin_phase pc_sin_graph"), "3.3": W("pc_tan_val pc_tan_per pc_tan_asym pc_sec_rng pc_ident"),
+ "3.4": W("pc_arcs pc_trig_list pc_trig_count pc_trig_quad pc_trig_ineq pc_sum doubleang"), "3.5": W("pc_pol_rect pc_pol_same pc_pol_rose pc_pol_eq pc_pol_dist pc_pol_avg"),
+ "4.1": W("pc_par_pt pc_par_ext pc_par_dir pc_par_seg pc_par_circ"), "4.2": W("pc_vec_unit pc_vec_pts pc_vec_comp pc_vec_orth vec_lin vec_dot vec_len vec_angle"), "4.3": W("pc_mat_det pc_mat_mul pc_mat_vec pc_mat_inv pc_mat_sing pc_mat_dim pc_mat_area"),
+ "4.4": W("pc_lt_find pc_lt_map pc_lt_area pc_lt_rot pc_lt_comp pc_lt_back pc_markov")}
+FRQP = [{"pc_f_fun": "2.4"}, {"pc_f_exp": "2.2", "pc_f_quad": "1.1"}, {"pc_f_per": "3.2"}, {"pc_f_sym": "3.4"}]
+FRQB = [{"b_frq_vec": "9.2", "b_frq_polar": "9.3"}, {"c_frq_rate": "6.2", "c_frq_table": "6.1"}, {"c_frq_area": "8.2", "c_frq_graph": "5.2"}, {"b_frq_log": "7.4", "c_frq_de": "7.3"}, {"c_frq_motion": "4.1"}, {"b_frq_ser": "10.4"}]
 FRQ = W("c_frq_rate c_frq_table c_frq_area c_frq_de c_frq_motion c_frq_graph")
 
 # Physics: the same templates serve three exams.
@@ -80,7 +100,9 @@ COURSES = {
  "ap-physics-1": dict(langs=[0], plan=PHY1, apart=True, parts=[("Section I, multiple choice", 80, 40, share(PHY1, 12, 20, 20, 12, 12, 6, 6, 12)), ("Section II, free response", 100, 4, None)], frq=PHYF),
  "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
- "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 60, 30, w(CALC)), ("Section I, Part B (calculator allowed)", 45, 15, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
+ "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 62, 29, w(CALC)), ("Section I, Part B (calculator allowed)", 38, 13, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
+ "ap-precalculus": dict(langs=[0], plan=PREC, apart=True, parts=[("Section I, Part A (no calculator)", 65, 29, share(PREC, 35, 32, 33, 0)), ("Section I, Part B (calculator allowed)", 40, 13, share(PREC, 35, 32, 33, 0)), ("Section II, free response", 70, 4, None)], frq=FRQP),
+ "ap-calculus-bc": dict(langs=[0], plan=CALB, apart=True, parts=[("Section I, Part A (no calculator)", 62, 29, share(CALB, 5.5, 5.5, 5.5, 7.5, 9.5, 18.5, 7.5, 7.5, 11.5, 17.5)), ("Section I, Part B (calculator allowed)", 38, 13, share(CALB, 5.5, 5.5, 5.5, 7.5, 9.5, 18.5, 7.5, 7.5, 11.5, 17.5)), ("Section II, free response", 90, 6, None)], frq=FRQB),
 }
 # Share of easy, medium and hard questions in an easy, medium and hard mock.
 MIX = {1: (.6, .3, .1), 2: (.3, .45, .25), 3: (.1, .35, .55)}
@@ -93,5 +115,5 @@ COURSES["ent-history-kz"] = dict(langs=[1, 2], plan=facts.PLAN, apart=True, part
 COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, parts=[("듣기 Listening", 40, 30, topik.mock_listening), ("읽기 Reading", 60, 40, topik.mock_reading)])
 # Courses that still have only the hand-written bank.
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
-MODULES = W("algebra quad dataq geometry functions calc mathlit phys phys2 phys3 phys_rot phys_ent rw_words rw_gram rw_cards rw_evid")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc mathlit phys phys2 phys3 phys_rot phys_ent rw_words rw_gram rw_cards rw_evid")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
