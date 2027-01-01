@@ -106,6 +106,15 @@ PHYM = {
  "7.1": W("mx_sh_ode mx_sh_v mx_sh_part mx_sh_U o_eq o_graph o_spring o_energy o_where"), "7.2": W("mx_pp_gen mx_pp_rod mx_pp_sym mx_pp_tors mx_pp_ratio"),
 }
 FRQM = [{"mx_f_rod": "5.2", "mx_f_drag": "2.2"}, {"mx_f_U": "3.2", "r_f_rep1": "1.1"}, {"mx_f_lab": "7.2", "r_f_lab2": "7.1", "r_f_lab3": "2.1"}, {"mx_f_qual": "6.2", "r_f_qual2": "4.3"}]
+PHY2 = {
+ "1.1": W("t_kin t_kelvin pb_kavg pb_kU pb_kratio pb_krms pb_kidea"), "1.2": W("t_boyle t_isobar t_clap t_mend t_mol pb_gN pb_gratio pb_gbub pb_ggraph pb_gidea"), "1.3": W("t_heat t_mix t_melt pb_hcond pb_hgraph pb_hmetal pb_hidea"), "1.4": W("t_first t_isobar_work t_pv_graph t_proc pb_fcyc pb_fiso pb_fdu pb_fcool pb_fidea"), "1.5": W("pb_ecalc pb_etwo pb_emax pb_ewhich pb_eprob pb_eidea"),
+ "2.1": W("q_coulomb q_coul_ratio q_contact q_count q_signs pb_cthree pb_cperp pb_cidea"), "2.2": W("q_field q_point q_dust q_mid pb_fzero pb_facc pb_fsum pb_eldeck"), "2.3": W("q_volt pb_vpoint pb_vtwo pb_vunif pb_vspeed pb_venergy pb_vcorn pb_videa"), "2.4": W("q_cap q_cap_ratio pb_cener pb_cplate pb_cbat pb_cdeck"),
+ "3.1": W("i_ohm i_charge i_wire i_power i_graph i_heat pb_rratio pb_rkwh pb_ridea"), "3.2": W("i_conn i_mixed i_split i_emf pb_kjunc pb_kloop pb_kdrop pb_ktwo pb_kirdeck"), "3.3": W("pb_tau pb_rcend pb_rcbr pb_rcfrac pb_rcgraph pb_cconn pb_rcidea"),
+ "4.1": W("pz_mwire pz_mratio pz_mtwo pz_mzero pz_mdir pz_msum pz_mdeck"), "4.2": W("b_amp b_lor b_radius b_float b_dir pz_frad pz_fsel pz_fang pz_fpair pz_fdir pz_fdeck"), "4.3": W("u_flux u_far u_rod u_graph u_lenz u_trans pz_irail pz_iloop pz_idir pz_iflux pz_ideck"),
+ "5.1": W("g_mirror pz_otwo pz_orot pz_oimg pz_odeck"), "5.2": W("g_snell g_depth pz_rspd pz_rcrit pz_rslab pz_rbend pz_rdeck"), "5.3": W("g_lens g_image pz_lmirr pz_lmag pz_ldiv pz_lscr pz_ldeck"),
+ "6.1": W("v_wave v_crest v_concept w_lam w_scale pw_wgraph pw_weq pw_wten pw_wint pw_wdeck"), "6.2": W("pw_dsrc pw_dspd pw_dwave pw_dlight pw_dcmp pw_ddeck"), "6.3": W("w_young w_path v_string pw_nbeat pw_npipe pw_nfilm pw_nsup pw_nyr pw_nsp pw_ndeck"), "6.4": W("w_grating w_order pw_fslit pw_fwid pw_frat pw_fline pw_fdeck"),
+ "7.1": W("h_photon h_ein h_red h_stop h_graph h_what h_ratio h_power pw_hnum pw_hnph pw_hdeck"), "7.2": W("n_bohr n_level n_ion pw_blev pw_bdb pw_bhyd pw_bdeck"), "7.3": W("n_decay n_react n_half n_graph n_comp n_rays n_mass pw_xbind pw_xact pw_xdeck"), "7.4": W("pw_ggam pw_gtime pw_glen pw_gener pw_gadd pw_gdeck")}
+FRQ2 = [{"pq_gas": "1.4", "pq_rc": "3.3", "pq_beam": "4.2"}, {"pq_pv": "1.4", "pq_lev": "7.2", "pq_wave": "6.3"}, {"pq_snell": "5.2", "pq_emf": "3.2", "pq_rcl": "3.3"}, {"pq_rail": "4.3", "pq_cap": "2.4", "pq_slit": "6.3"}]
 def share(plan, *units):
     """The share of each unit in the exam, divided between its topics."""
     us = [t.split(".")[0] for t in plan]; return {t: units[int(t.split(".")[0]) - 1] / us.count(t.split(".")[0]) for t in plan}
@@ -117,6 +126,7 @@ COURSES = {
  "ent-mathlit": dict(langs=[1, 2], plan=ENTL, old="ent_mathlit", parts=[("Математическая грамотность", 20, 10, w(ENTL))]),
  "ap-physics-1": dict(langs=[0], plan=PHY1, apart=True, parts=[("Section I, multiple choice", 80, 40, share(PHY1, 12, 20, 20, 12, 12, 6, 6, 12)), ("Section II, free response", 100, 4, None)], frq=PHYF),
  "ap-physics-c-mechanics": dict(langs=[0], plan=PHYM, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHYM, 12.5, 22.5, 20, 15, 12.5, 12.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQM),
+ "ap-physics-2": dict(langs=[0], plan=PHY2, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHY2, 16.5, 16.5, 16.5, 11, 13.5, 13.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQ2),
  "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
  "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 62, 29, w(CALC)), ("Section I, Part B (calculator allowed)", 38, 13, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
@@ -135,5 +145,5 @@ COURSES["ent-history-kz"] = dict(langs=[1, 2], plan=facts.PLAN, apart=True, part
 COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, parts=[("듣기 Listening", 40, 30, topik.mock_listening), ("읽기 Reading", 60, 40, topik.mock_reading)])
 # Courses that still have only the hand-written bank.
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ent rw_words rw_gram rw_cards rw_evid")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent rw_words rw_gram rw_cards rw_evid")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
