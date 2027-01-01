@@ -66,7 +66,7 @@ def finish(it, lang, prefix, num):
     if "_v" in q:
         if h < num and len(str(q["_v"])) <= 6 and "Which" not in q["s"]: q = numeric_answer(q)
         else: q = {k: z for k, z in q.items() if k != "_v"}
-    q = {k: z for k, z in q.items() if k != "_o"}
+    q = {k: z for k, z in q.items() if k not in ("_o", "_k")}
     return {"id": f"{prefix}{it['f']}.{it['i']}", "f": it["f"], "t": it["t"], "d": it["d"], **q}
 
 def lift_passages(items, extra=None):
@@ -122,7 +122,7 @@ def mocks(cid):
                 for g in c["frq"]:
                     names = list(g); items.append(next(filter(None, (pick([x], g[x]) for x in names[(n - 1) % len(names):] + names)), None))
             elif weights is None: items = [pick([x], "8.3") for x in R.sample(c["frq"], k)]
-            elif callable(weights): items = weights(R, lv, pick, slots)
+            elif callable(weights): items = weights(R, lv, pick, slots, n)
             elif c.get("ent"):
                 plain = lambda x: not x.startswith("z_"); items = slots(25, weights, plain)
                 name = sorted(c["ctx"], key=lambda x: core.seed(cid, x))[(n - 1) % len(c["ctx"])]; f, d = mathlit.CTX[name]; i = 0

@@ -1,4 +1,5 @@
 """Which templates feed which topic, and how the mock exams of each course are put together."""
+from . import reading
 W = str.split
 SATM = {
  "1.1": W("lin_both lin_frac lin_paren lin_expr lin_inf lin_none lin_twofrac literal lin_word lin_consec"), "1.2": W("fn_eval fn_find fn_two fn_table fn_mean fn_model fn_comb fn_param"), "1.3": W("slope line_ps perp parallel intercept line_tri line_onk line_std"), "1.4": W("sys_add sys_sub sys_word sys_sum sys_none sys_inf sys_mix"), "1.5": W("ineq ineq_flip ineq_max ineq_min ineq_two ineq_pt ineq_syspt ineq_int"),
@@ -85,7 +86,10 @@ COURSES = {
 MIX = {1: (.6, .3, .1), 2: (.3, .45, .25), 3: (.1, .35, .55)}
 LEVELS = [1, 1, 1, 2, 2, 2, 2, 3, 3, 3]
 COURSES["ent-math"]["ctx"] = {"x_hall": "3.4", "x_ball": "3.1", "x_shop": "1.2", "x_yurt": "4.4", "x_box": "5.2", "x_taxi": "3.1"}
+READ = {t: [n for k in v.split() for n in reading.KINDS.get(k, [k])] for t, v in {
+ "1.1": "r_find r_true r_false", "1.2": "r_idea r_title r_detail r_aim p_claim", "1.3": "r_infer r_cannot r_proverb", "1.4": "r_word r_style r_idiom r_mean r_device r_which", "1.5": "p_about p_only p_agree p_differ p_answer p_against"}.items()}
+COURSES["ent-reading"] = dict(langs=[1, 2], plan=READ, apart=True, parts=[("Грамотность чтения", 20, 10, reading.mock_part)])
 # Courses that still have only the hand-written bank.
 for cid, old in {"ielts": "ielts", "topik-1": "topik1"}.items(): COURSES[cid] = dict(langs=[0], old=old)
 MODULES = W("algebra quad dataq geometry functions calc mathlit phys phys2 phys3 phys_rot phys_ent rw_words rw_gram rw_cards rw_evid")
-TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық"}
+TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы"}
