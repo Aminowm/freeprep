@@ -43,8 +43,12 @@ export function points(q: Question, a: Answer | undefined): number {
 }
 export const isRight = (q: Question, a: Answer | undefined) => q.k !== 'open' && points(q, a) === maxPoints(q)
 
-/** Approximate conversion used for Academic Reading; the official table differs a little between papers. */
-export function ieltsBand(raw: number) {
-  const table: [number, number][] = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5]]
-  return table.find(([min]) => raw >= min)?.[1] ?? (raw > 0 ? 1 : 0)
+/** Approximate conversion of 40 raw points; the official tables differ a little between papers. */
+const READING: [number, number][] = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5]]
+const LISTENING: [number, number][] = [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [11, 4], [8, 3.5], [6, 3], [4, 2.5]]
+const band = (table: [number, number][], raw: number) => table.find(([min]) => raw >= min)?.[1] ?? (raw > 0 ? 1 : 0)
+/** Bands for the two parts of IELTS that can be marked by a computer. Topics 1.x are reading, 2.x listening. */
+export function ieltsBands(topics: Record<string, [number, number]>) {
+  const sum = (u: string) => Object.entries(topics).filter(([k]) => k.startsWith(u)).reduce(([a, b], [, [x, y]]) => [a + x, b + y], [0, 0])
+  return ([['2.', LISTENING], ['1.', READING]] as const).map(([u, table]) => ({ unit: Number(u[0]) - 1, of: sum(u)[1], band: band(table, sum(u)[0]) })).filter((x) => x.of === 40)
 }

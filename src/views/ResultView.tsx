@@ -10,7 +10,7 @@ import { PassageView, QuestionView, Verdict } from '@/components/Question'
 import { describe, describeMock } from '@/lib/advice'
 import { byId, byIdKk, dirsOf, faceOf, inside, topicName } from '@/lib/catalog'
 import { useExams } from '@/lib/exams'
-import { ieltsBand, isEmpty, isRight } from '@/lib/grade'
+import { ieltsBands, isEmpty, isRight } from '@/lib/grade'
 import { mockByKey, mockFiles } from '@/lib/mocks'
 import { percent, useStore } from '@/lib/store'
 import type { Answer, Passage, Question } from '@/lib/types'
@@ -41,7 +41,8 @@ export function ResultView({ id }: { id: string }) {
   const solid = topics.filter((x) => x.p >= 0.8).sort((x, y) => y.p - x.p || y.b - x.b).slice(0, 3)
   const mins = Math.max(1, Math.round((m.secs ?? 0) / 60))
   const blank = rows.filter((r) => r.q.k !== 'open' && isEmpty(r.a)).length
-  const note = m.course === 'ielts' && !m.subs ? t('results.bandNote', { n: ieltsBand(m.score) }) : ex[m.course].track === 'SAT' || ex[m.course].track === 'AP' ? t('results.rawNote') : null
+  const bands = m.course === 'ielts' ? ieltsBands(m.topics ?? {}).map((x) => `${ex.ielts.units[x.unit].name} ${x.band}`) : []
+  const note = bands.length ? t('results.bandNote', { n: join(...bands) }) : ex[m.course].track === 'SAT' || ex[m.course].track === 'AP' ? t('results.rawNote') : null
   const list = rows.filter((r) => show === 'all' || (!r.ok && r.q.k !== 'open') || r.q.k === 'open')
   const name = (x: { course: string; k: string }) => <><span lang={ex[x.course].lang}>{topicName(ex[x.course], x.k)}</span>{m.subs && <span className="small muted" lang={ex[x.course].lang}>, {inside(ex[x.course])}</span>}</>
   return (
