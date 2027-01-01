@@ -1,0 +1,226 @@
+# Paragraph cards. @ topic | level ; 1-5: the sentences in order ; o: a sentence off the topic ; a: a sentence that belongs here | why ; i: three weak openings ; z: three weak endings
+@ how bread rises | 1
+Bread dough is full of tiny living cells called yeast.
+The yeast eats the sugar in the flour and gives off a gas.
+The gas cannot escape, because the dough around it is elastic.
+It therefore collects in small bubbles and slowly lifts the dough.
+In the oven the bubbles become firm, and they remain as the holes in the finished bread.
+o: Some people like to eat bread with cheese.
+a: The warmer the kitchen is, the faster the yeast works. | it explains what the speed of the process depends on
+z: Flour is sold in paper bags. | A kitchen is a room for cooking. | Cheese is also made with living cells.
+@ a market on boats | 1
+On the lake in front of the town, the market begins before sunrise.
+The sellers arrive in narrow boats that are loaded with melons, fish, and flowers.
+They tie their boats together until a floating street appears.
+Buyers walk from boat to boat and bargain in low voices.
+By nine o'clock the last rope is untied, and only a few petals are left on the water.
+o: The town also has two cinemas.
+a: A lantern on each bow shows in the dark who is selling what. | it adds a detail about the sellers and their boats
+z: Melons grow best in dry soil. | Many towns lie near lakes. | Some people do not like to get up early.
+@ how the owl flies silently | 2
+Most birds can be heard when they fly, because air tears at the edges of their wings.
+An owl's feathers solve this problem in three ways.
+Stiff combs on the front edge break the air into small streams.
+A soft fringe at the back lets these streams join again without noise.
+Finally, a velvet surface swallows whatever sound is left.
+o: Owls appear in many children's stories.
+a: As a result, a mouse does not hear the bird until it is too late. | it shows what the silence is good for
+z: Some birds are kept as pets. | Velvet is an expensive cloth. | Mice live in fields and in houses.
+@ a lighthouse keeper's diary | 2
+Maren Dahl kept the lighthouse on Skarv Rock for twenty-two years and wrote in her diary every evening.
+Most of the entries are only one line long and describe the wind.
+On the night of a great storm, however, she filled eleven pages.
+She wrote down the name of every ship that she could see and the minute at which its light went out.
+Those pages later helped the navy to find two of the wrecks.
+o: Lighthouses are often painted with red and white stripes.
+a: She wrote so fast that the ink ran across the paper. | it adds a detail about the night of the storm
+z: The navy has many sailors. | A diary can be bought in most bookshops. | Some rocks are hard to reach.
+@ the first zippers | 2
+The first zippers were sold for boots, and they were not a success.
+They rusted after a rainy week and had to be removed before the boots were cleaned.
+An engineer then changed the shape of the teeth and doubled their number.
+The new version held firmly and could be washed.
+Within twenty years it had replaced the buttons on most trousers.
+o: Leather boots can last for many years.
+a: Even then, shops had to show customers how to use it. | it adds a detail about how the new zipper became known
+z: Engineers work in many industries. | Rain is common in autumn. | Buttons can be round or square.
+@ learning to juggle | 1
+To learn to juggle, begin with a single ball.
+Throw it from hand to hand in an arc that reaches the height of your eyes.
+When you can do this without looking at your hands, add the second ball.
+Throw it at the moment when the first one is at its highest point.
+Only when this rhythm feels natural should you pick up the third.
+o: Jugglers often perform in a circus.
+a: If the ball flies forward, stand in front of a wall. | it gives useful advice for a beginner
+z: Balls are used in many sports. | A circus usually has a round stage. | Eyes can be brown, blue, or green.
+@ a city under the trees | 3
+The mayor of Lunde asked a simple question: which streets are the hottest in July?
+Volunteers on bicycles measured the temperature on four hundred corners at the same hour.
+The map that they made did not look like the one that the mayor had expected.
+The hottest corners were not in the center but in the new quarters, where no trees had been planted.
+The next spring the city planted nine hundred maples, and the first measurements show a difference of three degrees.
+o: Bicycles were invented in the nineteenth century.
+a: Every volunteer carried the same small thermometer. | it explains why the measurements can be compared
+z: July has thirty-one days. | Mayors are elected for several years. | Maple leaves turn red in autumn.
+@ the sound of a violin | 3
+Two violins of the same size and shape can sound completely different.
+The reason lies in the wood, and above all in how dry it is.
+Young wood contains resin, which swallows the high notes.
+Over the decades the resin hardens, and the wood becomes lighter and stiffer.
+This is why many players prefer an instrument that is older than they are.
+o: A violin has four strings, and so does a cello.
+a: Some makers speed up the process by warming the wood for weeks. | it continues the explanation of how the wood changes
+z: Cellos are larger than violins. | Concerts usually begin in the evening. | There are many kinds of trees.
+@ penguins that share warmth | 2
+In the Antarctic winter, male emperor penguins stand on the ice for two months without eating.
+To survive, they press together in a crowd of several thousand birds.
+In the middle of the crowd it is as warm as in a heated room, while the birds at the edge are in the icy wind.
+No bird stays at the edge for long.
+The whole crowd moves slowly, a few centimeters at a time, so that everyone gets a turn in the middle.
+o: Penguins cannot be found at the North Pole.
+a: Each of them balances an egg on its feet. | it adds a detail about the birds and explains why they cannot leave
+z: The Antarctic is a continent. | Ice is frozen water. | Some rooms are heated with gas.
+@ a mistake on a map | 3
+For more than a century an island called Sandy Bank appeared on maps of the southern ocean.
+It was marked as long and narrow, about the size of a large city.
+In 2009 a research ship sailed to the place to study the sea floor.
+The crew found nothing but deep water.
+The island had probably been a raft of floating volcanic stone, which a whaling ship had reported as land.
+o: The ship had a crew of thirty-one.
+a: No traveler had ever claimed to have stood on it. | it gives a sign that the island might not exist
+z: Cities often grow along rivers. | Whales are mammals and not fish. | The ocean contains salt.
+@ why we yawn together | 2
+If one person in a room yawns, others soon follow.
+People yawn more easily after a friend than after a stranger.
+Small children, on the other hand, do not catch yawns until they are about four.
+At about the same age they begin to understand what other people feel.
+For this reason some scientists believe that a shared yawn is a sign of sympathy and not of boredom.
+o: Coffee contains a substance that keeps people awake.
+a: Even reading about a yawn can be enough to start one. | it gives one more example of how easily a yawn spreads
+z: A room can have several windows. | Four is an even number. | Boredom is a common feeling at school.
+@ the bicycle bus | 1
+On Friday mornings the children of Mill Street go to school in a bicycle bus.
+Two parents ride in front, two ride behind, and the children stay in between.
+At every corner more bicycles join the group.
+Drivers wait, because nobody wants to honk at forty children with bells.
+When the group reaches the school, the street behind it is quiet, and nobody has needed a car.
+o: The school was built of red brick.
+a: A small flag marks each stop along the way. | it adds a detail about how the group works
+z: Bells are made of metal. | Friday is the last school day of the week. | Some cars are electric.
+@ paper from wasps | 3
+For centuries paper was made from old clothes, and there were never enough of them.
+In the 1700s a French scientist watched wasps build a nest in his garden.
+They chewed small pieces of wood and turned them into something very much like paper.
+If an insect could do this, he wrote, people could surely learn it, too.
+It took more than a hundred years, but today almost all paper begins as wood.
+o: Wasps can sting several times.
+a: The thin gray walls of the nest could even be written on. | it supports the idea that the insects produce a kind of paper
+z: Gardens need water in summer. | Clothes can be made of cotton. | The wasp is yellow and black.
+@ a goalkeeper's choice | 3
+A penalty kick reaches the goal in less than half a second.
+The goalkeeper must therefore decide where to jump before the ball is struck.
+Most goalkeepers jump to the left or to the right.
+Yet an analysis of almost three hundred kicks showed that standing still in the middle would stop more of them.
+They jump anyway, perhaps because a goal looks worse when the goalkeeper has not moved.
+o: A football field is about a hundred meters long.
+a: A reaction to the flight of the ball would come too late. | it explains why the decision must be made so early
+z: Football is played with eleven players on each side. | Gloves protect the hands. | Left is the opposite of right.
+@ the smallest museum | 2
+The smallest museum in our city stands at a tram stop and was once a telephone box.
+Only one visitor can enter at a time.
+Every month a different resident fills its three shelves.
+In May it was a collection of lost gloves, and in June it was letters from a soldier to his dog.
+The museum has no guard, and nothing has ever been stolen.
+o: The tram costs less than the metro.
+a: A notebook on the lowest shelf is full of thank-you notes from visitors. | it adds a detail about the museum and its visitors
+z: Dogs have a very good sense of smell. | Gloves are worn in winter. | Telephones have become smaller.
+@ how glass is recycled | 1
+A glass bottle can be melted and shaped again without losing quality.
+First the bottles are sorted by color, because a few green ones would spoil a batch of clear glass.
+Then they are washed and crushed into small pieces.
+The pieces melt at a lower temperature than sand does, so the factory saves energy.
+About a month after you throw it away, your bottle can be back on the shelf of a shop.
+o: Milk was once delivered to people's homes.
+a: Magnets pull out the metal caps. | it describes one more step of the process
+z: Sand is found on beaches. | Shops usually open in the morning. | Green is a calm color.
+@ a teacher of knots | 2
+Fisherman Aldo Bruni can tie two hundred knots, and he can explain what each of them is for.
+His favorite is one of the simplest, a loop that never slips.
+Climbers, sailors, and firefighters all trust their lives to it.
+Bruni teaches it with a story about a rabbit that comes out of a hole, runs around a tree, and goes back into the hole.
+Children who have heard the story once can still tie the knot years later.
+o: Rabbits eat grass and vegetables.
+a: It can also be untied easily, even after a heavy load. | it explains why the knot is so popular
+z: Fishing boats are often painted blue. | Trees can be very tall. | A story has a beginning and an end.
+@ the desert that blooms | 2
+In most years the Talca desert is a plain of gray stones.
+Under the stones, however, lie millions of seeds.
+They can wait for ten years or longer, because a hard coat keeps them dry.
+Only a long rain washes the coat away.
+Then, within two weeks, the whole plain turns purple.
+o: Camels can walk for days without drinking.
+a: A short shower is not enough to wake them. | it prepares the reader for the role of a long rain
+z: Purple is a mixture of red and blue. | Stones can be heavy. | Two weeks are fourteen days.
+@ a bank for time | 3
+In the town of Sorrel people can save hours in place of money.
+Whoever drives a neighbor to the doctor for an hour receives one hour in the bank.
+The hour can later be exchanged for a haircut, a lesson, or help with a garden.
+An hour of a lawyer's work is worth exactly as much as an hour of a student's.
+That rule was criticized at first, but the members say that it is the reason why they stay.
+o: The town has a railway station from 1902.
+a: The bank keeps its accounts in a simple notebook. | it explains how the hours are recorded
+z: Lawyers study for many years. | Haircuts can be expensive. | There are sixty minutes in an hour.
+@ an old recipe for ink | 3
+Medieval writers made their ink from small brown balls that grow on oak trees.
+The balls appear where a wasp has laid an egg in the bark.
+They were crushed, boiled in rainwater, and mixed with iron salt.
+The liquid looked pale when it was fresh, but it turned black on the page within a day.
+It bit so deeply into the parchment that it could not be washed off, and this is why we can still read it.
+o: Oak is also used for furniture.
+a: A little gum from a cherry tree kept the mixture thick. | it describes one more part of the recipe
+z: Wasps are active in summer. | Today most people write with a keyboard. | Trees give shade.
+@ dogs that find truffles | 1
+Truffles grow under the ground, and no one can see them from above.
+For a long time farmers used pigs to find them, because pigs love the smell.
+Unfortunately, pigs also love the taste.
+Today most farmers work with dogs, which are happy with a biscuit as a reward.
+A good dog can find a truffle that lies as deep as your arm is long.
+o: There are more than three hundred breeds of dogs.
+a: By the time the farmer arrived, the truffle was often gone. | it explains why the taste was a problem
+z: Biscuits are made of flour. | Farms can be large or small. | Arms and legs have muscles.
+@ the night train comes back | 2
+Ten years ago the last night train in our region was taken out of service.
+Cheap flights, it was said, had made it useless.
+Now it runs again, and its beds are sold out for weeks.
+Passengers say that they save a day of travel and the price of a hotel.
+The company has ordered twelve new sleeping cars.
+o: The first railways used steam.
+a: They fall asleep in one city and wake up in another. | it explains how passengers save a day
+z: Hotels usually have a reception. | Twelve is called a dozen. | Airports are often outside the city.
+@ a voice for a robot | 3
+When engineers gave a hospital robot a human voice, the patients became angry with it.
+They spoke to it as to a person and expected it to understand everything.
+The engineers then replaced the voice with a few friendly beeps.
+The robot could do no more than before, but the complaints stopped.
+People forgive a machine more easily when it does not pretend to be one of them.
+o: The hospital has two entrances.
+a: When it did not answer, they felt ignored. | it explains why the patients became angry
+z: Engineers often work in teams. | Robots can be made of plastic. | A beep is a short sound.
+@ the tree that owns itself | 2
+In one small town there is an oak that, according to its neighbors, belongs to itself.
+A professor who had played under it as a boy is said to have given it the land around its roots.
+No lawyer would call the document valid, since a tree cannot own anything.
+Nevertheless, the town has always respected it.
+When a storm knocked the oak down, the neighbors planted one of its acorns in the same place, and the young tree inherited the land.
+o: The professor taught Latin and history.
+a: A stone beside the trunk repeats the words of the document. | it adds a detail about how the town honors the gift
+z: Storms are common in autumn. | Acorns are eaten by squirrels. | Land is measured in hectares.
+@ training for space under water | 2
+Astronauts prepare for work in space at the bottom of a very deep pool.
+Under water, a heavy suit can be balanced so that it neither sinks nor rises.
+The astronaut then floats almost as in space.
+In the pool stands a full-size copy of the station, and every movement is repeated until it becomes automatic.
+For each hour of work outside the station, the crew trains for about seven hours in the water.
+o: Swimming is a healthy sport.
+a: Divers stay close by in case something goes wrong. | it adds a detail about how the training is organized
+z: Pools are often open in summer. | Copies are cheaper than originals. | A day has twenty-four hours.

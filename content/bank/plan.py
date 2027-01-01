@@ -156,5 +156,5 @@ COURSES["ent-history-kz"] = dict(langs=[1, 2], plan=facts.PLAN, apart=True, part
 COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, parts=[("듣기 Listening", 40, 30, topik.mock_listening), ("읽기 Reading", 60, 40, topik.mock_reading)])
 # Courses that still have only the hand-written bank.
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent tmua tmua_r tmua_p rw_words rw_gram rw_cards rw_evid")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent tmua tmua_r tmua_p rw_words rw_gram rw_cards rw_evid act_eng")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
