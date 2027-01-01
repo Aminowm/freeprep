@@ -56,6 +56,14 @@ PHYE = {
 # The four kinds of free-response tasks of AP Physics 1, in the order of the exam.
 PHYF = [{"r_f_math1": "4.3", "r_f_math2": "3.3", "r_f_math3": "5.2"}, {"r_f_rep1": "1.3", "r_f_rep2": "7.3", "r_f_rep3": "4.2"}, {"r_f_lab1": "7.2", "r_f_lab2": "2.4", "r_f_lab3": "2.3"}, {"r_f_qual1": "6.3", "r_f_qual2": "4.1", "r_f_qual3": "8.2", "r_f_qual4": "6.4"}]
 
+# SAT Reading and Writing.
+SATV = {
+ "1.1": W("rw_word1 rw_word2 rw_word3 rw_mean1 rw_mean2 rw_mean3"), "1.2": W("rc_struct1 rc_struct2 rc_struct3 rc_aim1 rc_aim2 rc_aim3 rc_role1 rc_role2 rc_role3"), "1.3": W("rx_resp1 rx_resp2 rx_resp3 rx_both1 rx_both2 rx_both3 rx_does1 rx_does2 rx_does3 rx_more rx_cond rx_third"),
+ "2.1": W("rc_main1 rc_main2 rc_main3 rc_detail1 rc_detail2 rc_detail3"), "2.2": W("rv_claim1 rv_claim2 rv_claim3 rv_quote1 rv_quote2 rv_quote3 rv_unquote1 rv_unquote2 rv_unquote3 rv_lot"), "2.3": W("rt_most rt_diff rt_except rt_trend rt_control"), "2.4": W("rv_infer1 rv_infer2 rv_infer3 rv_hours rv_date rv_third"),
+ "3.1": W("rg_join1 rg_join2 rg_join3 rg_supp0 rg_supp1 rg_supp2 rg_intro rg_none rg_colon rg_series rg_adv rg_ask"), "3.2": W("rf_agree1 rf_agree2 rf_agree3 rf_form1 rf_form2 rf_form3 rf_own rf_mod2 rf_mod3 rf_thing"),
+ "4.1": W("rw_link1 rw_link2 rw_link3"), "4.2": W("rn_note1 rn_note2 rn_note3 rn_pair")}
+RWW = {"1.1": 9.5, "1.2": 3, "1.3": 1.5, "2.1": 3.5, "2.2": 3.5, "2.3": 3, "2.4": 3, "3.1": 7, "3.2": 7, "4.1": 5.5, "4.2": 5.5}
+
 # languages: 0 English, 1 Russian, 2 Kazakh. `old` is the hand-written bank that is kept next to the generated one.
 # A part of a mock: title, minutes, how many questions, {topic: weight}, extras.
 def w(plan, **k): return {t: k.get("u" + t.split(".")[0], 1) for t in plan}
@@ -63,6 +71,7 @@ def share(plan, *units):
     """The share of each unit in the exam, divided between its topics."""
     us = [t.split(".")[0] for t in plan]; return {t: units[int(t.split(".")[0]) - 1] / us.count(t.split(".")[0]) for t in plan}
 COURSES = {
+ "sat-rw": dict(langs=[0], plan=SATV, old="sat_rw", parts=[("Reading and Writing, Module 1", 32, 27, RWW), ("Reading and Writing, Module 2", 32, 27, RWW)], bytopic=True),
  "sat-math": dict(langs=[0], plan=SATM, num=.25, old="sat_math", parts=[("Math, Module 1", 35, 22, w(SATM, u1=1.25, u2=2.1, u3=.45, u4=.7)), ("Math, Module 2", 35, 22, w(SATM, u1=1.25, u2=2.1, u3=.45, u4=.7))], up=True),
  "csca-math": dict(langs=[0], plan=CSCA, old="csca_math", parts=[("Mathematics (no calculator)", 60, 48, w(CSCA))]),
  "ent-math": dict(langs=[1, 2], plan=ENTM, old="ent_math", parts=[("Математика", 100, 40, w(ENTM))], ent=True),
@@ -77,6 +86,6 @@ MIX = {1: (.6, .3, .1), 2: (.3, .45, .25), 3: (.1, .35, .55)}
 LEVELS = [1, 1, 1, 2, 2, 2, 2, 3, 3, 3]
 COURSES["ent-math"]["ctx"] = {"x_hall": "3.4", "x_ball": "3.1", "x_shop": "1.2", "x_yurt": "4.4", "x_box": "5.2", "x_taxi": "3.1"}
 # Courses that still have only the hand-written bank.
-for cid, old in {"sat-rw": "sat_rw", "ielts": "ielts", "topik-1": "topik1"}.items(): COURSES[cid] = dict(langs=[0], old=old)
-MODULES = W("algebra quad dataq geometry functions calc mathlit phys phys2 phys3 phys_rot phys_ent")
+for cid, old in {"ielts": "ielts", "topik-1": "topik1"}.items(): COURSES[cid] = dict(langs=[0], old=old)
+MODULES = W("algebra quad dataq geometry functions calc mathlit phys phys2 phys3 phys_rot phys_ent rw_words rw_gram rw_cards rw_evid")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық"}

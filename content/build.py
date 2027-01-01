@@ -143,6 +143,7 @@ def mocks(cid):
                     items += [pick([nm[j % len(nm)][0]], nm[j % len(nm)][1]) for j in range(5)]
             else: items = slots(k, weights)
             if c.get("up"): items.sort(key=lambda q: q["d"])
+            if c.get("bytopic"): items.sort(key=lambda q: (q["t"], q["d"]))
             assert len(items) == k and None not in items, (cid, n, title, len(items))
             parts.append((title, minutes, items))
         out.append((n, lv, parts))

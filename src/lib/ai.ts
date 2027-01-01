@@ -21,6 +21,7 @@ export class AiError extends Error { constructor(public kind: 'limit' | 'error',
 export async function askAi(body: { mode: AiMode; lang: Lang; data: string; messages?: Msg[] }, onText: (text: string) => void) {
   const r = await fetch('/api/advisor', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).catch(() => null)
   if (r?.status === 429) throw new AiError('limit', Math.max(1, Math.ceil(Number(r.headers.get('retry-after') ?? 60) / 60)))
+  if (r?.status === 503) known = Promise.resolve(false) // not connected: later pages do not offer the AI
   if (!r?.ok || !r.body) throw new AiError('error')
   const reader = r.body.pipeThrough(new TextDecoderStream()).getReader()
   let out = ''

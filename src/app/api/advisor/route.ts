@@ -87,8 +87,13 @@ function wait(ip: string) {
   return 0
 }
 
+/** The gateway refuses everybody until the owner's Vercel account may use the free credit. Until then the pages do not offer the AI at all. */
+let closed = 0
+const open = () => (own() || gateway()) && Date.now() > closed
+const REFUSED = [401, 402, 403]
+
 export function GET() {
-  return Response.json({ on: own() || gateway() })
+  return Response.json({ on: open() })
 }
 
 type Msg = { role: 'user' | 'assistant'; content: string }
@@ -104,7 +109,7 @@ function parse(x: unknown): { mode: Mode; lang: Lang; data: string; messages: Ms
 }
 
 export async function POST(req: Request) {
-  if (!own() && !gateway()) return new Response('off', { status: 503 })
+  if (!open()) return new Response('off', { status: 503 })
   const origin = req.headers.get('origin')
   if (origin && new URL(origin).host !== req.headers.get('host')) return new Response('forbidden', { status: 403 })
   const s = wait((req.headers.get('x-forwarded-for') ?? 'local').split(',')[0].trim())
@@ -116,6 +121,7 @@ export async function POST(req: Request) {
   const enc = new TextEncoder()
   let ready: Awaited<ReturnType<typeof setup>>
   try { ready = await setup() } catch { return new Response('off', { status: 503 }) }
+  let refused = 0
   for (const model of ready.models) {
     const stream = ready.client.beta.messages.stream({
       model,
@@ -138,6 +144,7 @@ export async function POST(req: Request) {
       for (;;) { const { done, value } = await events.next(); if (done) break; first = text(value); if (first) break }
     } catch (e) {
       console.error('advisor', model, e instanceof Anthropic.APIError ? `${e.status} ${e.type}` : 'stream failed')
+      if (e instanceof Anthropic.APIError && REFUSED.includes(e.status ?? 0)) refused++
       continue
     }
     if (!first) continue
@@ -155,5 +162,6 @@ export async function POST(req: Request) {
       { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } },
     )
   }
+  if (refused === ready.models.length) { closed = Date.now() + 10 * 60_000; return new Response('off', { status: 503 }) }
   return new Response('busy', { status: 502 })
 }

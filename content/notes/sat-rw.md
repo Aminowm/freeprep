@@ -1,4 +1,6 @@
 ## 1.1
+The texts, people and studies in these tasks are invented for practice. They are not sources of facts.
+
 Read the text and guess your own word for the blank **before** you look at the choices. Then pick the choice closest to your word.
 
 Look for the clue. Colons, dashes and “that is” introduce an explanation. “Although”, “but” and “however” show that the word has the opposite meaning.
