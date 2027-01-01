@@ -465,6 +465,8 @@ Expliquer mon résultat avec l’IA
 Poser une question là-dessus
 Je réfléchis…
 L’IA est occupée ou sa limite gratuite est atteinte pour le moment. Tout le reste de la page fonctionne. Réessayez plus tard.
+Ici, c’est Google Gemini qui répond, et Google ne l’autorise qu’à partir de 18 ans. Google peut lire ces messages et s’en servir pour améliorer ses produits : n’écrivez donc rien de personnel.
+J’ai 18 ans ou plus
 
 # mini
 Vérifiez que c’est clair

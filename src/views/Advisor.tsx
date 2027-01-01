@@ -1,6 +1,7 @@
 'use client'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { Adult } from '@/components/AiText'
 import { L, useT } from '@/components/I18n'
 import { Head } from '@/components/Shell'
 import { Icon } from '@/components/Icons'
@@ -71,7 +72,7 @@ function Chat() {
   return (
     <section className="sect" aria-labelledby="chat">
       <div className="between"><h2 id="chat">{t('adv.chat')}</h2>{log.length > 0 && <button type="button" className="btn quiet" onClick={() => setLog([])}>{t('adv.clear')}</button>}</div>
-      {ready === false ? <p className="aside" style={{ maxWidth: '62ch' }}>{t('adv.off')}</p> : <>
+      {ready === false ? <p className="aside" style={{ maxWidth: '62ch' }}>{t('adv.off')}</p> : ready === 'ask' ? <Adult /> : <>
         <p className="muted small" style={{ maxWidth: '62ch' }}>{t('adv.chatText')}</p>
         <div className="stack" aria-live="polite" aria-busy={busy}>{log.map((m, i) => m.role === 'user' ? <p key={i} style={{ justifySelf: 'end', maxWidth: '44ch', padding: '0.65rem 1rem', borderRadius: 14, background: 'var(--sky-soft)' }}>{m.content}</p> : <Rich key={i} text={m.content} />)}{busy && log.at(-1)?.role === 'user' && <p className="muted">{t('loading')}</p>}<div ref={end} /></div>
         {error && <p className="toast bad" role="alert">{error}</p>}

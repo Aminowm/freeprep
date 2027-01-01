@@ -16,8 +16,10 @@ export type Ui = {
   ent: 'auto' | 'ru' | 'kk'
   /** Whether results may be sent to the AI. */
   ai: boolean
+  /** The person said that they are 18 or older. Some AI services may only answer adults. */
+  adult: boolean
 }
-export const UI: Ui = { theme: 'auto', bright: 100, size: 100, snow: 'auto', calm: false, ent: 'auto', ai: true }
+export const UI: Ui = { theme: 'auto', bright: 100, size: 100, snow: 'auto', calm: false, ent: 'auto', ai: true, adult: false }
 type Store = Ui & { ready: boolean; put: (x: Partial<Ui>) => void }
 
 export const useUi = create<Store>()(
@@ -25,7 +27,7 @@ export const useUi = create<Store>()(
     name: 'freeprep-ui',
     version: 1,
     skipHydration: true,
-    partialize: ({ theme, bright, size, snow, calm, ent, ai }) => ({ theme, bright, size, snow, calm, ent, ai }),
+    partialize: ({ theme, bright, size, snow, calm, ent, ai, adult }) => ({ theme, bright, size, snow, calm, ent, ai, adult }),
   }),
 )
 

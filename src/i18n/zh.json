@@ -425,6 +425,8 @@
   "ai.more": "就此提问",
   "ai.thinking": "正在思考…",
   "ai.busy": "AI 正忙，或者目前的免费额度已用完。页面上的其他功能都可以使用。请稍后再试。",
+  "ai.adult": "这里由 Google Gemini 回答，而 Google 只允许年满 18 岁的人使用。Google 可能会阅读这些消息并用它们改进产品，所以请不要写任何个人信息。",
+  "ai.adultYes": "我已年满 18 岁",
   "mini.title": "检查一下是否弄懂了",
   "mini.text": "同一思路的小题",
   "mini.good": "全部正确。你已经理解了。",

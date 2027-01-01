@@ -465,6 +465,8 @@ Explicar mi resultado con IA
 Preguntar sobre esto
 Pensando…
 La IA está ocupada o se ha agotado su límite gratuito por ahora. Todo lo demás de la página funciona. Inténtalo más tarde.
+Aquí responde Google Gemini, y Google solo lo permite a personas de 18 años o más. Google puede leer estos mensajes y usarlos para mejorar sus productos, así que no escribas nada personal.
+Tengo 18 años o más
 
 # mini
 Comprueba que lo entiendes

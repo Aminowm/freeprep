@@ -58,22 +58,74 @@ End by saying that the test decides nothing and interests change. Stay under 350
   },
 }
 
-/* Where the answers come from.
-   1. ANTHROPIC_API_KEY: the owner's own key.
-   2. On Vercel, or with AI_GATEWAY_API_KEY: Vercel AI Gateway, which gives every team a free monthly credit. No key is needed on Vercel.
-   When the free credit or its rate limit runs out, the pages keep their built-in analysis. */
-const own = () => Boolean(process.env.ANTHROPIC_API_KEY)
-const gateway = () => Boolean(process.env.AI_GATEWAY_API_KEY || process.env.VERCEL)
-const FREE = ['anthropic/claude-haiku-5.5', 'anthropic/claude-haiku-4.5']
+/* Where the answers come from. The first service that answers is used, and a key is only needed for one of them.
+   1. ANTHROPIC_API_KEY: paid by use. ADVISOR_MODEL picks the model.
+   2. GROQ_API_KEY: free within daily limits. Its agreement allows sites for people under 18.
+   3. GEMINI_API_KEY: free within daily limits. Google does not allow it for people under 18, and on the free plan it may use the texts.
+      So it only answers those who said that they are 18 or older.
+   4. Vercel AI Gateway: free monthly credit, but Vercel asks for a card. No key is needed on Vercel.
+   When nothing answers, the pages keep their built-in analysis. */
+type Ask = { rules: string; facts: string; max: number; messages: Msg[]; stop: AbortSignal }
+type Service = { name: string; adult?: boolean; models: string[]; say: (model: string, ask: Ask) => AsyncGenerator<string> }
 
-async function setup(): Promise<{ client: Anthropic; models: string[] }> {
-  const pick = process.env.ADVISOR_MODEL
-  if (own()) return { client: new Anthropic(), models: [pick || 'claude-opus-5-6'] }
-  const key = process.env.AI_GATEWAY_API_KEY || (await getVercelOidcToken())
-  return { client: new Anthropic({ apiKey: null, authToken: key, baseURL: 'https://ai-gateway.vercel.sh', maxRetries: 0 }), models: pick ? [pick, ...FREE] : FREE }
+const claude = (name: string, models: string[], client: () => Promise<Anthropic>): Service => ({
+  name, models,
+  async *say(model, { rules, facts, max, messages, stop }) {
+    const stream = (await client()).beta.messages.stream({
+      model,
+      max_tokens: max,
+      // Older small models have no effort setting.
+      ...(/4[.-]5/.test(model) ? {} : { output_config: { effort: 'low' as const } }),
+      // If a safety filter stops a harmless question, another model answers. Only the direct API and larger models have this.
+      ...(name === 'anthropic' && !model.includes('haiku') ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const } : {}),
+      system: [{ type: 'text', text: rules, cache_control: { type: 'ephemeral' } }, { type: 'text', text: facts }],
+      messages,
+    }, { signal: stop })
+    for await (const e of stream) if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') yield e.delta.text
+  },
+})
+
+/** Groq and Gemini share one request format. */
+const chat = (name: string, url: string, key: string, models: string[], extra: (model: string, max: number) => object, adult = false): Service => ({
+  name, models, adult,
+  async *say(model, { rules, facts, max, messages, stop }) {
+    const r = await fetch(url, {
+      method: 'POST', signal: stop,
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
+      body: JSON.stringify({ model, stream: true, messages: [{ role: 'system', content: `${rules}\n\n${facts}` }, ...messages], ...extra(model, max) }),
+    })
+    if (!r.ok || !r.body) {
+      // Google answers 400 to a wrong key.
+      const wrong = r.status === 400 && /api key/i.test(await r.text().catch(() => ''))
+      throw Object.assign(new Error(name), { status: wrong ? 401 : r.status })
+    }
+    let rest = ''
+    for await (const part of r.body.pipeThrough(new TextDecoderStream())) {
+      const lines = (rest + part).split('\n')
+      rest = lines.pop() ?? ''
+      for (const line of lines) {
+        if (!line.startsWith('data:') || line.includes('[DONE]')) continue
+        const text = JSON.parse(line.slice(5)).choices?.[0]?.delta?.content
+        if (typeof text === 'string' && text) yield text
+      }
+    }
+  },
+})
+
+function services(): Service[] {
+  const { ANTHROPIC_API_KEY, GROQ_API_KEY, GEMINI_API_KEY, AI_GATEWAY_API_KEY, VERCEL, ADVISOR_MODEL } = process.env
+  return [
+    // The cheapest model by default: the site is free, and the owner pays for this key.
+    ANTHROPIC_API_KEY && claude('anthropic', [ADVISOR_MODEL || 'claude-haiku-5-5'], async () => new Anthropic()),
+    GROQ_API_KEY && chat('groq', 'https://api.groq.com/openai/v1/chat/completions', GROQ_API_KEY, ['openai/gpt-oss-120b', 'qwen/qwen3.8-27b', 'openai/gpt-oss-20b'],
+      (model, max) => ({ max_completion_tokens: Math.min(max, 2500), ...(model.startsWith('openai/') ? { reasoning_effort: 'low', include_reasoning: false } : { reasoning_effort: 'none' }) })),
+    GEMINI_API_KEY && chat('gemini', 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', GEMINI_API_KEY, ['gemini-helium', 'gemini-4-hydrogen'], () => ({ reasoning_effort: 'low' }), true),
+    (AI_GATEWAY_API_KEY || VERCEL) && claude('gateway', ['anthropic/claude-haiku-5.5', 'anthropic/claude-haiku-4.5'],
+      async () => new Anthropic({ apiKey: null, authToken: AI_GATEWAY_API_KEY || (await getVercelOidcToken()), baseURL: 'https://ai-gateway.vercel.sh', maxRetries: 0 })),
+  ].filter((x) => typeof x === 'object')
 }
 
-/** Simple limit per address. It lives in memory of one server; the free credit itself is the hard limit. */
+/** Simple limit per address. It lives in memory of one server; the limits of the free services are the hard stop. */
 const hits = new Map<string, number[]>()
 const WINDOW = 10 * 60_000
 const LIMIT = 20
@@ -87,29 +139,31 @@ function wait(ip: string) {
   return 0
 }
 
-/** The gateway refuses everybody until the owner's Vercel account may use the free credit. Until then the pages do not offer the AI at all. */
-let closed = 0
-const open = () => (own() || gateway()) && Date.now() > closed
+/** A service that refuses the key or asks for a card is left alone for a while, and the pages do not offer it. */
+const closed = new Map<string, number>()
+const open = () => services().filter((x) => Date.now() > (closed.get(x.name) ?? 0))
 const REFUSED = [401, 402, 403]
 
+/** `on`: the AI answers everybody. `adult`: only people aged 18 and over. */
 export function GET() {
-  return Response.json({ on: open() })
+  const now = open()
+  return Response.json({ on: now.some((x) => !x.adult), adult: now.some((x) => x.adult) })
 }
 
 type Msg = { role: 'user' | 'assistant'; content: string }
-function parse(x: unknown): { mode: Mode; lang: Lang; data: string; messages: Msg[] } | null {
+function parse(x: unknown): { mode: Mode; lang: Lang; data: string; adult: boolean; messages: Msg[] } | null {
   if (!x || typeof x !== 'object') return null
-  const { mode = 'chat', lang, data, messages = [] } = x as Record<string, unknown>
+  const { mode = 'chat', lang, data, adult, messages = [] } = x as Record<string, unknown>
   if (typeof mode !== 'string' || !Object.hasOwn(modes, mode) || typeof lang !== 'string' || !isLang(lang) || typeof data !== 'string' || !Array.isArray(messages)) return null
   const first = modes[mode as Mode].ask
   const list = [...(first ? [{ role: 'user', content: first }] : []), ...messages.slice(first ? -10 : -12)] as Msg[]
   while (list[0]?.role === 'assistant') list.shift()
   const ok = list.length > 0 && list.at(-1)?.role === 'user' && list.every((m, i) => m && m.role === (i % 2 ? 'assistant' : 'user') && typeof m.content === 'string' && m.content.trim() && m.content.length <= (m.role === 'user' ? 2000 : 8000))
-  return ok ? { mode: mode as Mode, lang, data: data.slice(0, 9000), messages: list.map(({ role, content }) => ({ role, content })) } : null
+  return ok ? { mode: mode as Mode, lang, data: data.slice(0, 9000), adult: adult === true, messages: list.map(({ role, content }) => ({ role, content })) } : null
 }
 
 export async function POST(req: Request) {
-  if (!open()) return new Response('off', { status: 503 })
+  if (!open().length) return new Response('off', { status: 503 })
   const origin = req.headers.get('origin')
   if (origin && new URL(origin).host !== req.headers.get('host')) return new Response('forbidden', { status: 403 })
   const s = wait((req.headers.get('x-forwarded-for') ?? 'local').split(',')[0].trim())
@@ -118,50 +172,41 @@ export async function POST(req: Request) {
   if (!body) return new Response('bad request', { status: 400 })
 
   const { rule, max } = modes[body.mode]
+  const list = open().filter((x) => !x.adult || body.adult)
+  if (!list.length) return new Response('off', { status: 503 })
   const enc = new TextEncoder()
-  let ready: Awaited<ReturnType<typeof setup>>
-  try { ready = await setup() } catch { return new Response('off', { status: 503 }) }
-  let refused = 0
-  for (const model of ready.models) {
-    const stream = ready.client.beta.messages.stream({
-      model,
-      max_tokens: max,
-      // Older small models have no effort setting.
-      ...(model.includes('4.5') ? {} : { output_config: { effort: 'low' as const } }),
-      // If a safety filter stops a harmless question, another model answers. Only the direct API and larger models have this.
-      ...(own() && !model.includes('haiku') ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const } : {}),
-      system: [
-        { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
-        { type: 'text', text: `${rule}\n\nReply in ${names[body.lang]}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<data>\n${body.data.replace(/<\/?data>/g, '')}\n</data>` },
-      ],
-      messages: body.messages,
-    })
-    const events = stream[Symbol.asyncIterator]()
-    const text = (e: Anthropic.Beta.Messages.BetaRawMessageStreamEvent) => (e.type === 'content_block_delta' && e.delta.type === 'text_delta' ? e.delta.text : '')
-    let first = ''
-    try {
-      // Wait for the first words: until then another model can still take over.
-      for (;;) { const { done, value } = await events.next(); if (done) break; first = text(value); if (first) break }
-    } catch (e) {
-      console.error('advisor', model, e instanceof Anthropic.APIError ? `${e.status} ${e.type}` : 'stream failed')
-      if (e instanceof Anthropic.APIError && REFUSED.includes(e.status ?? 0)) refused++
-      continue
-    }
-    if (!first) continue
-    return new Response(
-      new ReadableStream({
-        async start(out) {
-          try {
-            out.enqueue(enc.encode(first))
-            for (;;) { const { done, value } = await events.next(); if (done) break; const x = text(value); if (x) out.enqueue(enc.encode(x)) }
-            out.close()
-          } catch { out.error(new Error('advisor')) }
-        },
-        cancel: () => stream.abort(),
-      }),
-      { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } },
-    )
+  const stop = new AbortController()
+  const ask: Ask = {
+    rules: system, max, messages: body.messages, stop: stop.signal,
+    facts: `${rule}\n\nReply in ${names[body.lang]}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<data>\n${body.data.replace(/<\/?data>/g, '')}\n</data>`,
   }
-  if (refused === ready.models.length) { closed = Date.now() + 10 * 60_000; return new Response('off', { status: 503 }) }
-  return new Response('busy', { status: 502 })
+  for (const service of list) {
+    let refused = 0
+    for (const model of service.models) {
+      const words = service.say(model, ask)
+      let first: IteratorResult<string>
+      try {
+        // Wait for the first words: until then another model can still take over.
+        first = await words.next()
+      } catch (e) {
+        const status = (e as { status?: number }).status
+        console.error('advisor', service.name, model, status ?? 'failed')
+        if (status && REFUSED.includes(status)) refused++
+        continue
+      }
+      if (first.done) continue
+      const start = first.value
+      return new Response(
+        new ReadableStream({
+          async start(out) {
+            try { out.enqueue(enc.encode(start)); for await (const x of words) out.enqueue(enc.encode(x)); out.close() } catch { out.error(new Error('advisor')) }
+          },
+          cancel: () => stop.abort(),
+        }),
+        { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } },
+      )
+    }
+    if (refused === service.models.length) closed.set(service.name, Date.now() + 10 * 60_000)
+  }
+  return list.some((x) => Date.now() > (closed.get(x.name) ?? 0)) ? new Response('busy', { status: 502 }) : new Response('off', { status: 503 })
 }

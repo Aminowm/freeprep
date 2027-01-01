@@ -425,6 +425,8 @@
   "ai.more": "Perguntar sobre isto",
   "ai.thinking": "Pensando…",
   "ai.busy": "A IA está ocupada ou o limite grátis acabou por enquanto. Todo o resto da página funciona. Tente mais tarde.",
+  "ai.adult": "Aqui quem responde é o Google Gemini, e o Google só o permite a pessoas com 18 anos ou mais. O Google pode ler estas mensagens e usá-las para melhorar seus produtos, então não escreva nada pessoal.",
+  "ai.adultYes": "Tenho 18 anos ou mais",
   "mini.title": "Veja se ficou claro",
   "mini.text": "Perguntas curtas sobre a mesma ideia",
   "mini.good": "Tudo certo. Você entendeu a ideia.",
