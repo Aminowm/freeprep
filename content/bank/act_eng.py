@@ -38,30 +38,34 @@ CARDS = []
 for _c in re.split(r"^@ ", (DIR / "act-cards.txt").read_text(), flags=re.M)[1:]:
     _h, *_l = _c.strip().split("\n"); _t, _v = _h.split(" | "); _a, _w = _l[6][3:].split(" | "); CARDS.append({"t": _t, "lv": int(_v), "s": _l[:5], "o": _l[5][3:], "a": _a, "why": _w, "z": _l[7][3:].split(" | ")})
 num = lambda ss: " ".join(f"[{i}] {s}" for i, s in enumerate(ss, 1))
-def _order(R, lv):
-    c = R.choice([c for c in CARDS if c["lv"] == lv]); i = R.randint(1, 4); rest = [s for j, s in enumerate(c["s"]) if j != i]; j = R.choice([x for x in range(0, 5) if x != i]); ss = rest[:j] + [c["s"][i]] + rest[j:]; k = j + 1
+CQ = {}
+def card(name, lv):
+    def w(f): CQ[name] = (f, lv); tpl("ae_" + name, lv)(lambda R: f(R, R.choice(CARDS))); return f
+    return w
+def _order(R, lv, c=None):
+    c = c or R.choice([c for c in CARDS if c["lv"] == lv]); i = R.randint(1, 4); rest = [s for j, s in enumerate(c["s"]) if j != i]; j = R.choice([x for x in range(0, 5) if x != i]); ss = rest[:j] + [c["s"][i]] + rest[j:]; k = j + 1
     lab = lambda pos: "before sentence 1" if pos == 0 else f"after sentence {[x for x in range(1, 6) if x != k][pos - 1]}"; here = j
     opt = [lab(p) for p in range(5) if p != here]; right = lab(i); w = [x for x in opt if x != right]; R.shuffle(w)
     return fixed(f"{num(ss)}\n\nFor the paragraph to be most logical, sentence {k} should be placed", ["where it is now"] + sorted([right] + w[:2], key=opt.index), 1 + sorted([right] + w[:2], key=opt.index).index(right), f"The logical order: “{c['s'][i - 1]}” comes first, and then “{c['s'][i]}” Look for words that point back, such as “it”, “they”, “then”, and “the”.", key=f"{c['t']}{i}{j}")
 for _v in (1, 2, 3): tpl(f"ae_order{_v}", _v)(lambda R, v=_v: _order(R, v))
-@tpl("ae_off", 1)
-def _(R):
-    c = R.choice(CARDS); j = R.randint(1, 4); ss = c["s"][:j] + [c["o"]] + c["s"][j:]; w = R.sample([x for x in range(1, 7) if x != j + 1], 3); o = sorted(w + [j + 1])
+@card("off", 1)
+def _(R, c):
+    j = R.randint(1, 4); ss = c["s"][:j] + [c["o"]] + c["s"][j:]; w = R.sample([x for x in range(1, 7) if x != j + 1], 3); o = sorted(w + [j + 1])
     return fixed(f"{num(ss)}\n\nWhich sentence should be deleted because it does not belong to the topic of the paragraph?", [f"Sentence {x}" for x in o], o.index(j + 1), f"The paragraph is about {c['t']}. Sentence {j + 1} tells about something else, and the sentences around it join well without it.", key=f"{c['t']}{j}")
-@tpl("ae_add", 2)
-def _(R):
-    c = R.choice(CARDS); yes = R.random() < .5; t = " ".join(c["s"]); s = c["a"] if yes else c["o"]
+@card("add", 2)
+def _(R, c):
+    yes = R.random() < .5; t = " ".join(c["s"]); s = c["a"] if yes else c["o"]
     o = [f"Yes, because {c['why']}.", "Yes, because it corrects a mistake in the first sentence.", "No, because it repeats what the first sentence has already said.", "No, because it has no connection with the topic of the paragraph."]
     return fixed(f"{t}\n\nThe writer is thinking about adding this sentence to the paragraph: “{s}” Should it be added?", o if yes else [f"Yes, because it explains the main idea of the paragraph.", "Yes, because it corrects a mistake in the first sentence.", "No, because it contradicts the last sentence.", "No, because it moves away from the topic of the paragraph."], 0 if yes else 3, (f"The paragraph is about {c['t']}. " + (f"The sentence belongs to it: {c['why']}." if yes else "The new sentence names something from the text but says nothing about this topic.")), key=f"{c['t']}{yes}")
-@tpl("ae_open", 1)
-def _(R):
-    c = R.choice(CARDS); w = R.sample(c["z"], 2) + [c["o"]]; return mc(f"______ {' '.join(c['s'][1:])}\n\nWhich choice introduces the paragraph most effectively?", c["s"][0], w, f"The opening must announce what the paragraph is about: {c['t']}. The other choices speak about something that the paragraph never returns to.", key=c["t"])
-@tpl("ae_end", 2)
-def _(R):
-    c = R.choice(CARDS); w = R.sample(c["z"], 2) + [c["o"]]; return mc(f"{' '.join(c['s'][:4])} ______\n\nWhich choice ends the paragraph most effectively?", c["s"][4], w, f"The ending must complete the thought of the sentence before it: “{c['s'][3]}” The other choices start a new topic.", key=c["t"])
-@tpl("ae_goal", 3)
-def _(R):
-    c = R.choice(CARDS); o = R.choice([x for x in CARDS if x is not c]); t = " ".join(c["s"]); k = R.randrange(3); G = [(f"to give a short account of {c['t']}", 0), (f"to write a detailed report about {o['t']}", 1), ("to persuade readers to change a law", 2)][k]
+@card("open", 1)
+def _(R, c):
+    w = R.sample(c["z"], 2) + [c["o"]]; return mc(f"______ {' '.join(c['s'][1:])}\n\nWhich choice introduces the paragraph most effectively?", c["s"][0], w, f"The opening must announce what the paragraph is about: {c['t']}. The other choices speak about something that the paragraph never returns to.", key=c["t"])
+@card("end", 2)
+def _(R, c):
+    w = R.sample(c["z"], 2) + [c["o"]]; return mc(f"{' '.join(c['s'][:4])} ______\n\nWhich choice ends the paragraph most effectively?", c["s"][4], w, f"The ending must complete the thought of the sentence before it: “{c['s'][3]}” The other choices start a new topic.", key=c["t"])
+@card("goal", 3)
+def _(R, c):
+    o = R.choice([x for x in CARDS if x is not c]); t = " ".join(c["s"]); k = R.randrange(3); G = [(f"to give a short account of {c['t']}", 0), (f"to write a detailed report about {o['t']}", 1), ("to persuade readers to change a law", 2)][k]
     ch = [f"Yes, because every sentence adds something to the topic of {c['t']}.", "Yes, because the paragraph compares several opinions.", f"No, because the paragraph is about {c['t']} and not about {o['t'] if k == 1 else 'a law'}." if k else "No, because the paragraph never names its topic.", "No, because the paragraph gives no facts at all."]
     return fixed(f"{t}\n\nSuppose the writer's goal had been {G[0]}. Would this paragraph accomplish that goal?", ch, 2 if k else 0, f"First say in a few words what the paragraph does: it tells about {c['t']}. Then compare this with the goal in the question.", key=f"{c['t']}{k}{o['t'] if k == 1 else ''}")
 
@@ -119,10 +123,33 @@ for _n in ("rw_word1", "rw_word2", "rw_word3"): tpl("ae_" + _n, T[_n][1])(wrap(_
 PLAN = {"1.1": "ae_order1 ae_order2 ae_order3 ae_off ae_add ae_open ae_end ae_goal ae_rw_link1 ae_rw_link2 ae_rw_link3".split(), "1.2": "ae_freq ae_adj ae_verb ae_phrase ae_style ae_rw_word1 ae_rw_word2 ae_rw_word3".split(), "1.3": ["ae_" + n for n in GRAM]}
 def mock_english(R, lv, pick, slots, n):
     """Two essays and single sentences up to 50 questions."""
-    es = sorted(ESSAYS, key=lambda e: (e["lv"], e["id"])); order = {1: [0, 1, 2, 3, 4, 5]}; levels = {1: [e for e in es if e["lv"] == 1], 2: [e for e in es if e["lv"] == 2], 3: [e for e in es if e["lv"] == 3]}
-    pairs = PAIRS[n - 1]; by = {e["id"]: e for e in ESSAYS}; out = []
-    for x in pairs:
+    by = {e["id"]: e for e in ESSAYS}; out = []
+    for x in PAIRS[n - 1]:
         for j, (t, d, raw) in enumerate(essay(by[x], R, n)): out.append({"f": f"m_{x}_{j}", "i": f"m{n}", "t": t, "d": d, "q": {0: build(raw, 0, R)}})
-    rest = slots(50 - len(out), {"1.1": 11, "1.2": 8, "1.3": 11}); rest.sort(key=lambda q: (q["t"], q["d"])); return out + rest
+    deck = sorted(CARDS, key=lambda c: seed("act", c["t"])); mine = [deck[((n - 1) * 6 + j) % len(deck)] for j in range(6)]; kinds = ["order", "off", "order", "add", "open" if n % 2 else "end", "goal" if lv > 1 else "off"]
+    for j, (c, k) in enumerate(zip(mine, kinds)):
+        raw = _order(R, 0, c) if k == "order" else CQ[k][0](R, c); out.append({"f": f"m_card{j}", "i": f"m{n}", "t": "1.1", "d": c["lv"] if k == "order" else CQ[k][1], "q": {0: build(raw, 0, R)}})
+    links = lambda x: "link" in x or not x.startswith("ae_") or x not in PLAN["1.1"]
+    rest = slots(50 - len(out), {"1.1": 5, "1.2": 8, "1.3": 11}, links); rest.sort(key=lambda q: (q["t"], q["d"])); return out + rest
 # easy, easy, easy, medium ×4, hard ×3
 PAIRS = [("e1", "e5"), ("e8", "e11"), ("e15", "e19"), ("e2", "e3"), ("e6", "e7"), ("e10", "e13"), ("e16", "e18"), ("e4", "e9"), ("e12", "e14"), ("e17", "e20")]
+
+# ---------------- reading ----------------
+def texts():
+    out = {}
+    for f in ("1", "2"):
+        for e in re.split(r"^@ ", (DIR / f"act-read-{f}.txt").read_text(), flags=re.M)[1:]:
+            h, *ls = e.strip().split("\n"); i, title, kind, lv = h.split(" | "); out[i] = {"title": title, "kind": kind, "lv": int(lv), "text": "\n".join(x for x in ls if not x.startswith("? ")).strip(), "q": [x[2:].split(" | ") for x in ls if x.startswith("? ")]}
+    return out
+TEXTS = texts()
+READ = {"3.1": "rc_main1 rc_main2 rc_main3 rc_detail1 rc_detail2 rc_detail3 rv_infer1 rv_infer2 rv_infer3 rv_hours rv_date rv_third".split(), "3.2": "rw_mean1 rw_mean2 rw_mean3 rc_struct1 rc_struct2 rc_struct3 rc_aim1 rc_aim2 rc_aim3 rc_role1 rc_role2 rc_role3".split(),
+  "3.3": "rx_resp1 rx_resp2 rx_resp3 rx_both1 rx_both2 rx_both3 rx_does1 rx_does2 rx_does3 rx_more rx_cond rx_third rv_claim1 rv_claim2 rv_claim3 rv_quote1 rv_quote2 rv_quote3 rv_lot rt_most rt_diff rt_except rt_trend rt_control".split()}
+def mock_reading(R, lv, pick, slots, n):
+    """A story and a factual text with nine questions each, and eighteen short texts."""
+    out = []
+    for x in (f"r{n}a", f"r{n}b"):
+        t = TEXTS[x]
+        for j, (c, s, r, *w, why) in enumerate(t["q"]): out.append({"f": f"m_{x}_{j}", "i": f"m{n}", "t": f"3.{c[0]}", "d": int(c[1]), "q": {0: build({**mc(s if s[-1] in "?," else s + ":", r, w, why), "p": {"title": t["title"], "text": t["text"]}}, 0, R)}})
+    rest = slots(18, {"3.1": 9, "3.2": 5, "3.3": 4}); rest.sort(key=lambda q: (q["t"], q["d"])); start = [q["q"][0]["s"].replace("<u>", "")[:60] for q in rest]
+    # two questions about the same short text stand next to each other
+    return out + sorted(rest, key=lambda q: start.index(q["q"][0]["s"].replace("<u>", "")[:60]))

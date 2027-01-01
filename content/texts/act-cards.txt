@@ -107,7 +107,7 @@ When the group reaches the school, the street behind it is quiet, and nobody has
 o: The school was built of red brick.
 a: A small flag marks each stop along the way. | it adds a detail about how the group works
 z: Bells are made of metal. | Friday is the last school day of the week. | Some cars are electric.
-@ paper from wasps | 3
+@ wasps that make paper | 3
 For centuries paper was made from old clothes, and there were never enough of them.
 In the 1700s a French scientist watched wasps build a nest in his garden.
 They chewed small pieces of wood and turned them into something very much like paper.
@@ -188,7 +188,7 @@ A good dog can find a truffle that lies as deep as your arm is long.
 o: There are more than three hundred breeds of dogs.
 a: By the time the farmer arrived, the truffle was often gone. | it explains why the taste was a problem
 z: Biscuits are made of flour. | Farms can be large or small. | Arms and legs have muscles.
-@ the night train comes back | 2
+@ the return of a night train | 2
 Ten years ago the last night train in our region was taken out of service.
 Cheap flights, it was said, had made it useless.
 Now it runs again, and its beds are sold out for weeks.
