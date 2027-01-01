@@ -11,6 +11,8 @@ The first questions give two short sentences and ask what they are about. Learn 
 | 날씨 weather | 비, 눈, 맑다, 흐리다 |
 
 ! 나이 (age) uses 살, while 날짜 (date) uses 일. Look at the counting word.
+
+The reading part on paper has 40 questions and 60 minutes. The computer version (IBT) is shorter: 26 questions and 40 minutes. The mocks here follow the paper version. All texts, people and prices in our questions are invented.
 |||
 В первых заданиях дают два коротких предложения и спрашивают, о чём они. Учите слова группами:
 
@@ -24,6 +26,8 @@ The first questions give two short sentences and ask what they are about. Learn 
 | 날씨 погода | 비, 눈, 맑다, 흐리다 |
 
 ! 나이 (возраст) считают словом 살, а 날짜 (дата) словом 일. Смотрите на счётное слово.
+
+Чтение на бумаге это 40 заданий и 60 минут. Компьютерная версия (IBT) короче: 26 заданий и 40 минут. Пробники здесь построены по бумажной версии. Все тексты, люди и цены в наших заданиях придуманы.
 ## 1.2
 Most of these questions test particles, verbs and connectors.
 
@@ -141,6 +145,8 @@ Listen for the question word.
 Without a question word, the answer begins with 네 or 아니요. Then check that the rest agrees.
 
 ! 네, 없어요 and 아니요, 있어요 are typical traps.
+
+The listening part on paper has 30 questions and about 40 minutes; IBT has 26 questions and 30 minutes. Here the browser reads the recordings aloud. If you hear nothing, install a Korean voice in the settings of your phone or computer, or open the text of the recording.
 |||
 Слушайте вопросительное слово.
 
@@ -156,6 +162,8 @@ Without a question word, the answer begins with 네 or 아니요. Then check tha
 Если вопросительного слова нет, ответ начинается с 네 или 아니요. Проверьте, что остальное согласуется.
 
 ! 네, 없어요 и 아니요, 있어요 это типичные ловушки.
+
+Аудирование на бумаге это 30 заданий и около 40 минут, в IBT 26 заданий и 30 минут. Здесь записи читает вслух сам браузер. Если звука нет, добавьте корейский голос в настройках телефона или компьютера либо откройте текст записи.
 ## 2.2
 Learn polite phrases in pairs:
 

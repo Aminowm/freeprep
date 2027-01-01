@@ -1,0 +1,72 @@
+# word=English=Russian
+비=rain=дождь; 바람=wind=ветер; 눈=snow=снег; 하늘=sky=небо; 맑다=to be clear=быть ясным; 흐리다=to be cloudy=быть пасмурным; 덥다=to be hot=жарко; 춥다=to be cold=холодно; 따뜻하다=to be warm=тепло; 시원하다=to be cool=прохладно; 우산=umbrella=зонт; 구름=cloud=облако
+봄=spring=весна; 여름=summer=лето; 가을=autumn=осень; 겨울=winter=зима
+사과=apple=яблоко; 배=pear=груша; 포도=grapes=виноград; 딸기=strawberry=клубника; 수박=watermelon=арбуз; 귤=tangerine=мандарин; 바나나=banana=банан
+김밥=gimbap=кимбап; 비빔밥=bibimbap=пибимпап; 불고기=bulgogi=пулькоги; 냉면=cold noodles=холодная лапша; 라면=instant noodles=рамён; 김치찌개=kimchi stew=суп с кимчи; 삼계탕=ginseng chicken soup=куриный суп с женьшенем; 갈비=ribs=рёбрышки; 떡볶이=spicy rice cakes=острый ттокпокки
+축구=football=футбол; 농구=basketball=баскетбол; 야구=baseball=бейсбол; 수영=swimming=плавание; 테니스=tennis=теннис; 태권도=taekwondo=тхэквондо; 배드민턴=badminton=бадминтон; 스키=skiing=лыжи
+등산=hiking=походы в горы; 낚시=fishing=рыбалка; 요리=cooking=готовка; 그림을 그리다=to draw=рисовать; 사진을 찍다=to take photos=фотографировать; 기타를 치다=to play the guitar=играть на гитаре; 피아노를 치다=to play the piano=играть на пианино; 영화를 보다=to watch films=смотреть фильмы; 우표를 모으다=to collect stamps=собирать марки; 춤을 추다=to dance=танцевать; 시간이 나다=to have free time=появляться о свободном времени
+의사=doctor=врач; 간호사=nurse=медсестра или медбрат; 선생님=teacher=учитель; 회사원=office worker=служащий компании; 요리사=cook=повар; 경찰=police officer=полицейский; 기자=reporter=журналист; 은행원=bank clerk=служащий банка; 가수=singer=певец; 배우=actor=актёр; 운전기사=driver=водитель; 미용사=hairdresser=парикмахер
+부모님=parents=родители; 아버지=father=отец; 어머니=mother=мать; 형=older brother (of a man)=старший брат (у мужчины); 누나=older sister (of a man)=старшая сестра (у мужчины); 오빠=older brother (of a woman)=старший брат (у женщины); 언니=older sister (of a woman)=старшая сестра (у женщины); 동생=younger brother or sister=младший брат или сестра; 여동생=younger sister=младшая сестра; 남동생=younger brother=младший брат; 할머니=grandmother=бабушка; 할아버지=grandfather=дедушка
+미국=the USA=США; 중국=China=Китай; 일본=Japan=Япония; 베트남=Vietnam=Вьетнам; 몽골=Mongolia=Монголия; 프랑스=France=Франция; 독일=Germany=Германия; 카자흐스탄=Kazakhstan=Казахстан; 브라질=Brazil=Бразилия; 호주=Australia=Австралия; 사람=person, people=человек, люди
+태어나다=to be born=родиться; 자라다=to grow up=вырасти; 어릴 때=in childhood=в детстве
+살=years old=лет (возраст); 몇 살=how old=сколько лет; 연세=age (polite)=возраст (вежливо)
+생일=birthday=день рождения; 케이크=cake=торт; 미역국=seaweed soup, a birthday dish=суп из водорослей, его едят в день рождения; 선물=present=подарок; 선물하다=to give as a present=подарить; 드리다=to give (to an elder)=подарить (старшему); 주다=to give=дать, подарить; 받다=to receive=получить
+월요일=Monday=понедельник; 화요일=Tuesday=вторник; 수요일=Wednesday=среда; 목요일=Thursday=четверг; 금요일=Friday=пятница; 토요일=Saturday=суббота; 일요일=Sunday=воскресенье; 무슨 요일=what day of the week=какой день недели
+월=month=месяц; 일=day of the month=число; 며칠=what date=какое число
+시=o'clock=час; 분=minute=минута; 몇 시=what time=который час; 반=half=половина
+만나기로 하다=to agree to meet=договориться встретиться; 만날까요=shall we meet=встретимся?; 만나다=to meet=встретиться; 기다리다=to wait=ждать
+방학=school holidays=каникулы; 수업이 없다=there are no classes=нет занятий; 학교에 안 가다=not to go to school=не ходить в школу; 휴가=leave from work=отпуск; 회사에 안 가다=not to go to work=не ходить на работу; 쉬다=to rest=отдыхать
+비행기표=plane ticket=авиабилет; 호텔=hotel=гостиница; 제주도=Jeju Island=остров Чеджу; 부산=Busan=Пусан; 경주=Gyeongju=Кёнджу; 강릉=Gangneung=Каннын; 구경하다=to see the sights=осматривать; 바다=sea=море; 관광지=tourist sights=достопримечательности; 여권=passport=загранпаспорт
+사다=to buy=купить; 백화점=department store=универмаг; 시장=market=рынок; 인터넷으로 사다=to buy online=купить в интернете; 싸다=to be cheap=дёшево; 비싸다=to be expensive=дорого
+치마=skirt=юбка; 바지=trousers=брюки; 티셔츠=T-shirt=футболка; 코트=coat=пальто; 원피스=dress=платье; 양복=suit=костюм; 입다=to wear (clothes)=носить (одежду); 스웨터=sweater=свитер
+구두=dress shoes=туфли; 운동화=trainers=кроссовки; 부츠=boots=сапоги; 슬리퍼=slippers=тапочки; 신다=to wear (shoes)=носить (обувь)
+빨간색=red=красный; 파란색=blue=синий; 노란색=yellow=жёлтый; 하얀색=white=белый; 까만색=black=чёрный; 초록색=green=зелёный; 무슨 색=what colour=какой цвет
+달다=to be sweet=сладкий; 맵다=to be spicy=острый; 짜다=to be salty=солёный; 시다=to be sour=кислый; 쓰다=to be bitter=горький
+원=won, the currency=вона, валюта; 얼마=how much=сколько стоит
+버스=bus=автобус; 지하철=subway=метро; 택시=taxi=такси; 기차=train=поезд; 자전거=bicycle=велосипед; 걸어서=on foot=пешком; 타다=to ride, to take=ехать на чём-то; 갈아타다=to change trains or buses=пересесть; 비행기=plane=самолёт; 배로=by ship=на корабле
+방=room=комната; 거실=living room=гостиная; 부엌=kitchen=кухня; 화장실=bathroom=ванная, туалет; 마당=yard=двор; 층=floor=этаж; 아파트=flat, apartment=квартира; 창문=window=окно
+옆=next to=рядом; 앞=in front of=перед; 뒤=behind=позади; 건너편=across the street=напротив; 오른쪽=right side=справа; 왼쪽=left side=слева; 사이=between=между; 어디에 있다=where is it=где находится
+침대=bed=кровать; 책상=desk=письменный стол; 의자=chair=стул; 옷장=wardrobe=шкаф; 소파=sofa=диван; 식탁=dining table=обеденный стол; 책장=bookcase=книжный шкаф
+시험=exam=экзамен; 단어=word=слово; 외우다=to memorise=учить наизусть; 문법=grammar=грамматика; 배우다=to learn=учиться; 한국어=Korean=корейский язык; 영어=English=английский язык; 수학=maths=математика; 숙제=homework=домашнее задание; 도서관=library=библиотека; 수업=class=урок; 교실=classroom=класс; 학생=student=ученик
+소설=novel=роман; 읽다=to read=читать; 작가=writer=писатель; 만화=comics=комиксы; 시집=book of poems=сборник стихов
+극장=cinema=кинотеатр; 배우가=actor=актёр; 감독=film director=режиссёр; 표=ticket=билет; 재미있다=to be interesting=интересно; 영화=film=фильм
+노래=song=песня; 듣다=to listen=слушать; 부르다=to sing=петь; 콘서트=concert=концерт; 악기=musical instrument=музыкальный инструмент; 피아노=piano=пианино; 바이올린=violin=скрипка
+하려고 하다=to plan to do=собираться сделать; 할 것이다=going to do=буду делать; 내년=next year=следующий год; 다음 달=next month=следующий месяц; 나중에=later=потом; 되고 싶다=to want to become=хотеть стать
+번호=number=номер; 전화하다=to phone=звонить; 공일공=010, the start of a mobile number=010, начало мобильного номера; 몇 번=what number=какой номер
+이름=name=имя; 씨=Mr, Ms=обращение к человеку; 부르다 (이름)=to call someone=называть
+장미=rose=роза; 튤립=tulip=тюльпан; 피다=to bloom=цвести; 꽃=flower=цветок; 개나리=forsythia=форзиция; 국화=chrysanthemum=хризантема
+고양이=cat=кошка; 강아지=puppy=щенок; 호랑이=tiger=тигр; 코끼리=elephant=слон; 토끼=rabbit=кролик; 원숭이=monkey=обезьяна; 키우다=to keep, to raise=держать, растить
+커피=coffee=кофе; 주스=juice=сок; 우유=milk=молоко; 녹차=green tea=зелёный чай; 마시다=to drink=пить; 물=water=вода; 콜라=cola=кола
+열=fever=температура; 머리=head, hair=голова, волосы; 배가 아프다=to have a stomach ache=болит живот; 아프다=to hurt, to be ill=болеть; 열이 나다=to have a fever=есть температура; 감기=a cold=простуда; 기침=cough=кашель; 목=throat=горло; 다리=leg=нога; 허리=lower back=поясница
+약=medicine=лекарство; 식사=meal=приём пищи; 식후=after a meal=после еды; 하루에=per day=в день; 번=times=раз
+주말=weekend=выходные; 키=height=рост; 센티미터=centimetre=сантиметр; 크다=to be tall, big=быть большим, высоким; 작다=to be small, short=быть маленьким, невысоким
+# places
+메뉴=menu=меню; 주문하다=to order=заказать; 몇 분=how many people (polite)=сколько человек (вежливо); 반찬=side dish=закуска; 맛있게=enjoy the meal=приятного аппетита; 인분=servings=порций; 테이블=table=столик
+통장=bank book=банковская книжка; 돈을 찾다=to withdraw money=снять деньги; 돈을 바꾸다=to exchange money=обменять деньги; 카드를 만들다=to get a card made=оформить карту; 돈을 보내다=to send money=перевести деньги; 신분증=ID card=удостоверение личности; 달러=dollar=доллар
+편지=letter=письмо; 소포=parcel=посылка; 부치다=to send by post=отправить по почте; 우표=stamp=марка; 보내다=to send=отправить
+두통약=headache medicine=лекарство от головной боли; 감기약=cold medicine=лекарство от простуды; 소화제=medicine for digestion=средство для пищеварения; 드시다=to take, to eat (polite)=принимать, есть (вежливо); 밴드=plaster=пластырь
+주사=injection=укол; 어디가 아프세요=where does it hurt=что болит; 입을 벌리다=to open one's mouth=открыть рот; 접수하다=to register=записаться в регистратуре; 푹 쉬다=to rest well=хорошо отдохнуть
+책을 빌리다=to borrow a book=взять книгу; 반납하다=to return=вернуть (книгу); 조용히=quietly=тихо; 열람실=reading room=читальный зал; 학생증=student card=студенческий билет
+잡지=magazine=журнал; 새로 나온 책=a newly published book=новая книга; 여행 책=travel guide=книга о путешествиях; 어린이 책=children's book=детская книга
+앞자리=front seat=место впереди; 팝콘=popcorn=попкорн; 시작하다=to begin=начинаться; 상영관=cinema hall=кинозал
+자르다=to cut=стричь; 파마=perm=завивка; 염색=hair dye=окраска волос; 앞머리=fringe=чёлка; 짧게=short=коротко
+빵=bread=хлеб; 샌드위치=sandwich=сэндвич; 굽다=to bake=печь; 초=candle=свеча
+장미꽃=roses=розы; 꽃다발=bouquet=букет; 송이=counter for flowers=штука (о цветах)
+출발하다=to depart=отправляться; 도착하다=to arrive=прибывать; 창가 자리=window seat=место у окна; 기내식=meal on a plane=еда в самолёте; 짐을 부치다=to check in luggage=сдать багаж; 가방을 올리다=to put a bag up=поставить сумку; 호 차=carriage number=номер вагона; 타는 곳=platform=платформа; 비행기를 타다=to take a plane=лететь на самолёте
+방을 예약하다=to book a room=забронировать номер; 열쇠=key=ключ; 체크인=check-in=заселение; 침대방=room with a bed=номер с кроватью; 묵다=to stay (overnight)=останавливаться
+선생님 질문=question to a teacher=вопрос учителю; 칠판=blackboard=доска; 책을 펴다=to open a book=открыть книгу; 쪽=page=страница; 출석=roll call=перекличка; 숙제를 내다=to hand in homework=сдать домашнее задание
+그림=picture=картина; 화가=painter=художник; 옛날 물건=things from the past=старинные вещи; 만지다=to touch=трогать; 전시회=exhibition=выставка; 조선 시대=the Joseon period=эпоха Чосон; 왕=king=король
+입어 보다=to try on=примерить; 사이즈=size=размер; 신어 보다=to try on shoes=примерить обувь; 탈의실=fitting room=примерочная; 어울리다=to suit=идти, быть к лицу
+아저씨=a way to address a man=обращение к мужчине; 손님=customer, passenger=покупатель, пассажир; 세워 주다=to stop (a car)=остановить (машину); 내리다=to get off=выйти (из транспорта); 기사님=driver (polite)=водитель (вежливо); 교통 카드=transport card=транспортная карта; 정류장=bus stop=остановка
+산책하다=to walk, to stroll=гулять; 나무=tree=дерево; 벤치=bench=скамейка; 자전거를 타다=to ride a bicycle=кататься на велосипеде
+물이 깊다=the water is deep=вода глубокая; 수영복=swimsuit=купальник; 수영모자=swimming cap=шапочка для плавания; 수영하다=to swim=плавать; 준비 운동=warm-up=разминка
+양복을 맡기다=to leave a suit=сдать костюм; 세탁하다=to clean clothes=почистить одежду; 얼룩=stain=пятно; 다리다=to iron=гладить; 드라이클리닝=dry cleaning=химчистка
+증명사진=ID photo=фото на документы; 웃다=to smile=улыбаться; 찍다=to take (a photo)=снимать; 가족사진=family photo=семейное фото; 여기 보다=to look here=смотреть сюда
+공책=notebook=тетрадь; 볼펜=ballpoint pen=ручка; 연필=pencil=карандаш; 지우개=rubber=ластик; 가위=scissors=ножницы
+회의=meeting=совещание; 사장님=boss=директор; 부장님=department head=начальник отдела; 회의실=meeting room=переговорная; 복사하다=to copy=копировать; 출근하다=to come to work=прийти на работу; 퇴근하다=to leave work=уйти с работы
+집을 구하다=to look for a home=искать жильё; 월세=monthly rent=месячная аренда; 이사하다=to move house=переехать; 빈방=vacant room=свободная комната
+여행 상품=package tour=готовый тур; 단체 여행=group tour=групповая поездка; 가이드=guide=гид; 표를 예약하다=to book a ticket=забронировать билет
+마이크=microphone=микрофон; 노래를 고르다=to choose a song=выбрать песню; 한 곡=one song=одна песня
+먹이를 주다=to feed (animals)=кормить (животных); 동물=animal=животное; 놀이 기구=ride, attraction=аттракцион; 무섭다=to be scary=страшно; 퍼레이드=parade=парад
+채소=vegetables=овощи; 생선=fish=рыба; 깎아 주다=to give a discount=сделать скидку; 아주머니=a way to address a woman=обращение к женщине; 덤=something extra for free=добавка бесплатно; 싱싱하다=to be fresh=свежий
+경기=match, game=матч; 이기다=to win=победить; 공=ball=мяч; 선수=player=игрок; 응원하다=to cheer=болеть за команду

@@ -1,5 +1,5 @@
 """Which templates feed which topic, and how the mock exams of each course are put together."""
-from . import reading, facts
+from . import reading, facts, topik
 W = str.split
 SATM = {
  "1.1": W("lin_both lin_frac lin_paren lin_expr lin_inf lin_none lin_twofrac literal lin_word lin_consec"), "1.2": W("fn_eval fn_find fn_two fn_table fn_mean fn_model fn_comb fn_param"), "1.3": W("slope line_ps perp parallel intercept line_tri line_onk line_std"), "1.4": W("sys_add sys_sub sys_word sys_sum sys_none sys_inf sys_mix"), "1.5": W("ineq ineq_flip ineq_max ineq_min ineq_two ineq_pt ineq_syspt ineq_int"),
@@ -90,7 +90,8 @@ READ = {t: [n for k in v.split() for n in reading.KINDS.get(k, [k])] for t, v in
  "1.1": "r_find r_true r_false", "1.2": "r_idea r_title r_detail r_aim p_claim", "1.3": "r_infer r_cannot r_proverb", "1.4": "r_word r_style r_idiom r_mean r_device r_which", "1.5": "p_about p_only p_agree p_differ p_answer p_against"}.items()}
 COURSES["ent-reading"] = dict(langs=[1, 2], plan=READ, apart=True, parts=[("Грамотность чтения", 20, 10, reading.mock_part)])
 COURSES["ent-history-kz"] = dict(langs=[1, 2], plan=facts.PLAN, apart=True, parts=[("История Казахстана", 20, 20, facts.mock_part)])
+COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, parts=[("듣기 Listening", 40, 30, topik.mock_listening), ("읽기 Reading", 60, 40, topik.mock_reading)])
 # Courses that still have only the hand-written bank.
-for cid, old in {"ielts": "ielts", "topik-1": "topik1"}.items(): COURSES[cid] = dict(langs=[0], old=old)
+for cid, old in {"ielts": "ielts"}.items(): COURSES[cid] = dict(langs=[0], old=old)
 MODULES = W("algebra quad dataq geometry functions calc mathlit phys phys2 phys3 phys_rot phys_ent rw_words rw_gram rw_cards rw_evid")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
