@@ -1,6 +1,7 @@
 """AP Calculus BC, unit 10: series. Sums and radii are checked with numbers."""
 from math import factorial, comb
 import sympy as sp
+import math
 from .core import *
 from .algebra import nz
 from .calc import x, tx, X, n, Q, frq
@@ -167,7 +168,7 @@ def _(R):
     k = F(c * b ** (i - 1)); v = k / i; return Q(rf"$f(x) = \displaystyle {S0} {c if c > 1 else ''}{' ' + chr(92) + 'cdot ' if c > 1 else ''}{b}^n x^n$ for $|x| < \frac{{1}}{{{b}}}$, and $g(x) = \int_0^x f(t)\,dt$. What is the coefficient of $x^{i}$ in the series for $g$?", v, rep(v, k, k * b / i, k * i, F(c * b ** i)), rf"Integrate term by term: $\int_0^x {fr(k)}t^{i - 1}\,dt = {fr(v)}x^{i}$.".replace("t^1", "t"))
 @tpl("w_geo", 2)
 def _(R):
-    a, b = R.randint(2, 7), R.randint(1, 5); k = R.randint(1, 6); s = lambda z: m_(f"{S0} {z}"); plus = R.random() < .5; r = F(a, b)
+    a, b = R.choice([(p, q) for p in range(2, 10) for q in range(1, 6) if math.gcd(p, q) == 1]); k = R.randint(1, 6); s = lambda z: m_(f"{S0} {z}"); plus = R.random() < .5; r = F(a, b)
     bx = co(b); top = lambda sg_, c: (("(-1)^n " if sg_ else "") + (rf"\frac{{{c} \cdot {b}^n x^n}}{{{a}^{{n+1}}}}" if b > 1 else rf"\frac{{{c} x^n}}{{{a}^{{n+1}}}}")).replace("1 \\cdot ", "" if c == 1 else "1 \\cdot ").replace("{1 x", "{x"); w = rf"\frac{{{k}}}{{{a} {'+' if plus else '-'} {bx}}}"
     return mc(rf"Which is the power series for $f(x) = {w}$ about $x = 0$, and for which $x$ does it converge?", f"{s(top(plus, k))} for $|x| < {fr(r)}$", [f"{s(top(not plus, k))} for $|x| < {fr(r)}$", f"{s(top(plus, k))} for $|x| < {fr(1 / r) if r != 1 else 2}$", f"{s(top(plus, k).replace('^{n+1}', '^n'))} for $|x| < {fr(r)}$"], rf"${w} = \frac{{{fr(F(k, a)) if F(k, a).denominator == 1 else f'{k}/{a}'}}}{{1 {'+' if plus else '-'} \frac{{{bx}}}{{{a}}}}}$ is the sum of a geometric series with ratio ${'-' if plus else ''}\frac{{{bx}}}{{{a}}}$. It converges when $\left|\frac{{{bx}}}{{{a}}}\right| < 1$.")
 @tpl("w_must", 2)
