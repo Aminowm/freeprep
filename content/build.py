@@ -15,9 +15,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT, SRC = ROOT / "public/data", ROOT / "src/data"
 PER_TOPIC = 100
 
+plain_number = lambda v: int(v) if v == int(v) else round(float(v), 4)  # fractions in the coordinates of graphs
 def dump(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":"), default=plain_number), encoding="utf-8")
 
 def catalog():
     cat, cur = [], None
@@ -65,6 +66,7 @@ def finish(it, lang, prefix, num):
     if "_v" in q:
         if h < num and len(str(q["_v"])) <= 6 and "Which" not in q["s"]: q = numeric_answer(q)
         else: q = {k: z for k, z in q.items() if k != "_v"}
+    q = {k: z for k, z in q.items() if k != "_o"}
     return {"id": f"{prefix}{it['f']}.{it['i']}", "f": it["f"], "t": it["t"], "d": it["d"], **q}
 
 def lift_passages(items, extra=None):
@@ -86,7 +88,7 @@ def old_bank(cid, c):
 
 def practice(a):
     cid, t = a; c = plan.COURSES[cid]
-    return cid, t, core.fill(cid, t, c["plan"][t], PER_TOPIC, c["langs"])
+    return cid, t, core.fill(cid, t, c["plan"][t], PER_TOPIC, c["langs"], salt="p" + t if c.get("apart") else "p")
 
 def spread(weights, n, R):
     """n topics, as close to the weights as possible."""
@@ -114,15 +116,21 @@ def mocks(cid):
                     if q: want[d] -= 1; res.append(q); break
             return res
         for title, minutes, k, weights in c["parts"]:
-            if weights is None: items = [pick([x], "8.3") for x in R.sample(c["frq"], k)]
+            if weights is None and isinstance(c["frq"][0], dict):
+                # one task of every kind; the next mock starts from the next template
+                items = []
+                for g in c["frq"]:
+                    names = list(g); items.append(next(filter(None, (pick([x], g[x]) for x in names[(n - 1) % len(names):] + names)), None))
+            elif weights is None: items = [pick([x], "8.3") for x in R.sample(c["frq"], k)]
             elif callable(weights): items = weights(R, lv, pick, slots)
             elif c.get("ent"):
                 plain = lambda x: not x.startswith("z_"); items = slots(25, weights, plain)
-                name = sorted(mathlit.CTX, key=lambda x: core.seed(cid, x))[(n - 1) % len(mathlit.CTX)]; f, d = mathlit.CTX[name]; i = 0
+                name = sorted(c["ctx"], key=lambda x: core.seed(cid, x))[(n - 1) % len(c["ctx"])]; f, d = mathlit.CTX[name]; i = 0
                 while True:
                     i += 1; r = f(random.Random(core.seed(cid, name, n, i)))
                     if r is None: continue
                     title_, text, raws = r; qs = []
+                    if None in raws: continue
                     for j, raw in enumerate(raws):
                         raw["p"] = {"title": title_, "text": text}
                         v = {l: core.build(raw, l, random.Random(core.seed(cid, name, n, i, j))) for l in lg}

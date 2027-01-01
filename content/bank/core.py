@@ -92,8 +92,8 @@ def openq(stem, model, points, **kw): return dict(k="open", s=stem, e=model, a=p
 
 def fix(s, lang):
     """Local habits: 3,5 and (2; 3) in Russian and Kazakh."""
-    s = agree(s.replace("^{1}", ""), lang)
-    if lang == 0: return s.replace("§", ", ")
+    s = agree(re.sub(r"(?<!\{\})\^\{1\}", "", s), lang)
+    if lang == 0: return re.sub(r"\b([Aa]) (?=(?:8|11|18|8\d|8\d\d)(?:\D|$))", r"\1n ", s.replace("§", ", "))
     s = s.replace(r"\arctan", r"\arctg").replace(r"\tan", r"\tg").replace(r"\cot", r"\ctg")
     parts = s.replace("§", "; ").split("$")
     for i, p in enumerate(parts): parts[i] = re.sub(r"(?<=\d)\.(?=\d)", "{,}" if i % 2 else ",", p)
@@ -118,6 +118,7 @@ def build(raw, lang, R, n=4):
     k = raw["k"]; q = {"k": k, "s": w(raw["s"]), "e": w(raw["e"])}
     if raw.get("p"): q["p"] = {"title": w(raw["p"]["title"]), "text": w(raw["p"]["text"]), **({"audio": raw["p"]["audio"]} if raw["p"].get("audio") else {})}
     if raw.get("er"): q["er"] = raw["er"]
+    if raw.get("once"): q["_o"] = 1
     if raw.get("g"): q["g"] = {a: w(b) if a in ("xl", "yl") else b for a, b in raw["g"].items()}
     if k == "open": return {**q, "a": [w(x) for x in raw["a"]]}
     if k == "match":
@@ -169,6 +170,7 @@ def variant(name, course, salt, i, langs, n=4):
 
 def key(q):
     """What makes a question the same as another one. Stems without numbers are told apart by their choices."""
+    if q.get("_o"): return q["s"]
     if q["k"] in ("multi", "match"): return q["s"] + repr(q.get("l")) + repr(sorted(q["c"]))
     if "g" in q: return q["s"] + repr(q["g"])
     return q["s"] if re.search(r"\d", q["s"]) else q["s"] + "|" + "|".join(sorted(map(str, q.get("c", []))))

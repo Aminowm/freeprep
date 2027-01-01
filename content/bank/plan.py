@@ -27,14 +27,49 @@ CALC = {
  "8.1": W("c_avgval c_avgval2 c_avg_inv"), "8.2": W("c_motint1 c_dist c_dist_graph c_flow"), "8.3": W("c_area1 c_area_set c_area_y"), "8.4": W("c_vol1 c_washer c_cross")}
 FRQ = W("c_frq_rate c_frq_table c_frq_area c_frq_de c_frq_motion c_frq_graph")
 
+# Physics: the same templates serve three exams.
+KIN = W("p_avg_v p_disp_dist p_acc p_s_uat p_v2 p_fall p_up p_nth p_two_legs"); GRA = W("p_vt_area p_vt_slope p_xt_slope p_xt_parts p_vt_back p_at_dv"); PRO = W("p_proj_h p_proj_speed p_proj_ang p_proj_top"); VEC = W("p_vec_sum p_vec_comp p_vec_range p_vec_boat p_scalar")
+NEW = W("p_f_ma p_net2 p_f_kin p_third p_lift p_two_blocks p_atwood"); FRI = W("p_fric p_fric_a p_fric_stop p_fric_static p_fric_inc"); SPR = W("p_spring p_spring_hang p_spring_graph p_spring_two p_spring_a"); CIR = W("p_ac p_fc p_circ_ratio p_period p_turn_mu p_bridge"); GRV = W("p_grav_ratio p_grav_g p_weight p_grav_h")
+ENE = W("e_work e_work_sign e_work_graph e_ke e_pe e_spring e_wke e_cons e_cons_spring e_loss e_loop e_change e_power e_eff"); MOM = W("k_mom k_imp k_bounce k_imp_graph k_recoil k_stick k_headon k_elastic k_swap k_2d")
+OSC = W("o_freq o_eq o_graph o_spring o_where o_pend o_energy"); WAV = W("v_wave v_crest v_string v_concept")
+ELS = W("q_coulomb q_coul_ratio q_contact q_count q_field q_point q_volt q_cap q_cap_ratio q_dust q_mid q_signs"); DCC = W("i_ohm i_charge i_wire i_conn i_mixed i_split i_emf i_power i_heat i_graph"); MAG = W("b_amp b_lor b_radius b_float b_dir b_zero"); IND = W("u_flux u_far u_rod u_self u_trans u_graph u_lenz")
+MKT = W("t_mol t_kin t_kelvin"); GAS = W("t_boyle t_isobar t_clap t_mend t_proc"); THE = W("t_first t_isobar_work t_pv_graph t_engine t_heat t_mix t_melt")
+OPT = W("g_mirror g_snell g_depth g_lens g_dpt g_image"); WOP = W("w_grating w_order w_young w_path w_lam w_name w_scale"); PHO = W("h_photon h_ein h_red h_stop h_graph h_what h_ratio h_power"); NUC = W("n_decay n_react n_half n_graph n_mass n_rays")
+PHY1 = {
+ "1.1": VEC, "1.2": KIN, "1.3": GRA, "1.4": PRO,
+ "2.1": NEW, "2.2": W("p_fbd p_normal p_ropes p_incline p_lift"), "2.3": FRI, "2.4": SPR, "2.5": CIR, "2.6": GRV,
+ "3.1": W("e_work e_work_sign e_work_graph"), "3.2": W("e_ke e_pe e_spring e_wke"), "3.3": W("e_cons e_cons_spring e_loss e_loop e_change"), "3.4": W("e_power e_eff"),
+ "4.1": W("k_mom k_imp k_bounce k_imp_graph"), "4.2": W("k_recoil k_stick k_headon k_swap"), "4.3": W("k_stick k_headon k_elastic k_swap k_2d"),
+ "5.1": W("r_wat r_theta r_w2 r_link r_rev r_wgraph"), "5.2": W("r_torque r_tnet r_alpha r_pull r_drop r_tidea"), "5.3": W("r_points r_shape r_axis r_iratio r_ifind r_iidea"), "5.4": W("s_lever s_beam r_seesaw r_rodpiv r_cable r_support r_eqidea"),
+ "6.1": W("r_rke r_rkeratio r_rwork r_rodfall r_massdrop r_keidea"), "6.2": W("r_L r_Limp r_skater r_ldrop r_lchild r_lidea"), "6.3": W("r_rollv r_rollsplit r_rollh r_rolla r_race r_rollidea"), "6.4": W("r_orbv r_kepler r_ellipse r_orbE r_orbidea r_orbnum p_grav_h"),
+ "7.1": W("o_freq o_eq o_graph o_spring o_where"), "7.2": W("o_pend r_pratio r_pcount r_pspeed r_pgraph r_t2 r_pidea"), "7.3": W("o_energy o_where e_cons_spring"),
+ "8.1": W("f_rho f_press f_hydro f_pascal"), "8.2": W("f_arch f_float f_arch_rope"), "8.3": W("f_cont r_flow r_branch r_contratio r_contdiam r_contidea"), "8.4": W("r_bernh r_torr r_bernup r_torrange r_wing r_bernidea")}
+PHYC = {
+ "1.1": KIN + GRA + PRO + VEC, "1.2": NEW + FRI + SPR + W("p_fbd p_normal p_ropes p_incline"), "1.3": ENE, "1.4": MOM, "1.5": CIR + GRV, "1.6": OSC + WAV,
+ "2.1": ELS, "2.2": DCC, "2.3": MAG, "2.4": IND, "3.1": MKT, "3.2": GAS, "3.3": THE, "4.1": OPT, "4.2": WOP, "5.1": PHO, "5.2": W("n_comp n_bohr n_level n_ion n_charge n_idea"), "5.3": NUC}
+PHYE = {
+ "1.1": KIN + GRA + PRO + CIR[:4] + W("z_move_multi z_match_xt"), "1.2": NEW + FRI + SPR + GRV + W("p_normal p_incline p_turn_mu p_bridge z_dyn_multi z_match_mech"), "1.3": ENE + MOM + W("z_cons_multi z_match_energy"), "1.4": W("s_lever s_beam s_pulley f_rho f_press f_hydro f_pascal f_arch f_float f_arch_rope z_hydro_multi"),
+ "2.1": MKT, "2.2": GAS + W("z_gas_multi z_match_gas"), "2.3": THE + W("z_match_heat"),
+ "3.1": ELS + W("z_charge_multi"), "3.2": DCC + W("z_circ_multi z_match_res"), "3.3": MAG, "3.4": IND + W("z_match_el"),
+ "4.1": OSC + W("z_match_osc"), "4.2": WAV + W("z_wave_multi"), "4.3": OPT + W("z_lens_multi"), "4.4": WOP + W("z_match_light"),
+ "5.1": PHO + W("z_photo_multi"), "5.2": W("n_comp n_bohr n_charge n_idea") + NUC + W("z_nuc_multi z_match_nuc z_match_rays"), "5.3": W("a_planet a_kepler a_parallax a_light a_hubble a_wien a_height a_star a_mag a_syn z_match_sky")}
+# The four kinds of free-response tasks of AP Physics 1, in the order of the exam.
+PHYF = [{"r_f_math1": "4.3", "r_f_math2": "3.3", "r_f_math3": "5.2"}, {"r_f_rep1": "1.3", "r_f_rep2": "7.3", "r_f_rep3": "4.2"}, {"r_f_lab1": "7.2", "r_f_lab2": "2.4", "r_f_lab3": "2.3"}, {"r_f_qual1": "6.3", "r_f_qual2": "4.1", "r_f_qual3": "8.2", "r_f_qual4": "6.4"}]
+
 # languages: 0 English, 1 Russian, 2 Kazakh. `old` is the hand-written bank that is kept next to the generated one.
 # A part of a mock: title, minutes, how many questions, {topic: weight}, extras.
 def w(plan, **k): return {t: k.get("u" + t.split(".")[0], 1) for t in plan}
+def share(plan, *units):
+    """The share of each unit in the exam, divided between its topics."""
+    us = [t.split(".")[0] for t in plan]; return {t: units[int(t.split(".")[0]) - 1] / us.count(t.split(".")[0]) for t in plan}
 COURSES = {
  "sat-math": dict(langs=[0], plan=SATM, num=.25, old="sat_math", parts=[("Math, Module 1", 35, 22, w(SATM, u1=1.25, u2=2.1, u3=.45, u4=.7)), ("Math, Module 2", 35, 22, w(SATM, u1=1.25, u2=2.1, u3=.45, u4=.7))], up=True),
  "csca-math": dict(langs=[0], plan=CSCA, old="csca_math", parts=[("Mathematics (no calculator)", 60, 48, w(CSCA))]),
  "ent-math": dict(langs=[1, 2], plan=ENTM, old="ent_math", parts=[("Математика", 100, 40, w(ENTM))], ent=True),
  "ent-mathlit": dict(langs=[1, 2], plan=ENTL, old="ent_mathlit", parts=[("Математическая грамотность", 20, 10, w(ENTL))]),
+ "ap-physics-1": dict(langs=[0], plan=PHY1, apart=True, parts=[("Section I, multiple choice", 80, 40, share(PHY1, 12, 20, 20, 12, 12, 6, 6, 12)), ("Section II, free response", 100, 4, None)], frq=PHYF),
+ "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
+ "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
  "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 60, 30, w(CALC)), ("Section I, Part B (calculator allowed)", 45, 15, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
 }
 # Share of easy, medium and hard questions in an easy, medium and hard mock.
@@ -43,5 +78,5 @@ LEVELS = [1, 1, 1, 2, 2, 2, 2, 3, 3, 3]
 COURSES["ent-math"]["ctx"] = {"x_hall": "3.4", "x_ball": "3.1", "x_shop": "1.2", "x_yurt": "4.4", "x_box": "5.2", "x_taxi": "3.1"}
 # Courses that still have only the hand-written bank.
 for cid, old in {"sat-rw": "sat_rw", "ielts": "ielts", "topik-1": "topik1"}.items(): COURSES[cid] = dict(langs=[0], old=old)
-MODULES = W("algebra quad dataq geometry functions calc mathlit")
-TITLES_KK = {"Математика": "Математика", "Математическая грамотность": "Математикалық сауаттылық"}
+MODULES = W("algebra quad dataq geometry functions calc mathlit phys phys2 phys3 phys_rot phys_ent")
+TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық"}
