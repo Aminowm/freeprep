@@ -7,32 +7,35 @@ import { Practice } from '@/components/Practice'
 import { Rich } from '@/components/Rich'
 import { LoadState } from '@/components/Shell'
 import { Links } from '@/components/Links'
-import { byId, topicsOf } from '@/lib/catalog'
+import { dirIdOf, topicsOf } from '@/lib/catalog'
+import { useExams } from '@/lib/exams'
 import { linksFor, videosFor, videoSearch, type VideoMap } from '@/lib/library'
 import { levelOf } from '@/lib/progress'
 import { useStore } from '@/lib/store'
-import { pickSet, useCourse, useJson, visible } from '@/lib/useCourse'
+import { pickSet, useJson, usePool, visible } from '@/lib/useCourse'
 
 export function Topic({ id, topic }: { id: string; topic: string }) {
   const { t, lang } = useT()
-  const e = byId[id]
+  const { ex, kk } = useExams()
+  const e = ex[id]
   const topics = topicsOf(e)
   const at = topics.findIndex((x) => x.id === topic)
   const me = topics[at]
   const next = topics[at + 1]
   const s = useStore()
-  const data = useCourse(e.deep ? id : null)
-  const notes = useJson<Record<string, string>>(e.deep ? `/data/notes/${id}.json` : null)
+  const data = usePool(id, topic, kk)
+  const notes = useJson<Record<string, string>>(e.deep ? `/data/notes/${id}${kk && e.kk ? '.kk' : ''}.json` : null)
   const taken = s.mocks.some((m) => m.course === id && m.topics)
   const [round, setRound] = useState(0)
-  const pool = useMemo(() => (data.data ? visible(data.data.items, taken).filter((q) => q.t === topic) : []), [data.data, topic, taken])
+  const [size, setSize] = useState(10)
+  const pool = useMemo(() => (data.data ? visible(data.data.items, taken) : []), [data.data, topic, taken])
   // `seen` is read once per set on purpose: the set must not change while the student is answering.
-  const set = useMemo(() => pickSet(pool, 5, useStore.getState().seen), [pool, round])
+  const set = useMemo(() => pickSet(pool, size, useStore.getState().seen), [pool, round, size])
   const note = notes.data?.[topic]?.split('\n|||\n')
   const done = Boolean(s.read[`${id}/${topic}`])
   return (
     <>
-      <nav className="small" style={{ marginBottom: '0.75rem' }}><L href={`/course/${id}`} lang={e.lang}>{e.title}</L></nav>
+      <nav className="small" style={{ marginBottom: '0.75rem' }}><L href={`/my/${dirIdOf(id)}`}>{t('learn.mine')}</L> / <L href={`/course/${id}`} lang={e.lang}>{e.title}</L></nav>
       <header className="head"><h1 lang={e.lang}>{me.name}</h1><div className="between"><p lang={e.lang}>{me.unitName}</p>{e.deep && <LevelMark level={levelOf(s.stats[id]?.[topic])} />}</div></header>
       <Video key={topic} id={id} topic={topic} />
       <section className="sect" aria-labelledby="notes">
@@ -40,7 +43,8 @@ export function Topic({ id, topic }: { id: string; topic: string }) {
         {!e.deep ? <p className="muted">{t('topic.noNotes')}</p> : !notes.data ? <LoadState error={notes.error} retry={notes.retry} /> : note ? <div lang={note[1] && (lang === 'ru' || lang === 'kk') ? 'ru' : e.lang === 'ko' ? 'en' : e.lang}><Rich text={note[1] && (lang === 'ru' || lang === 'kk') ? note[1] : note[0]} labels={{ example: t('topic.example'), careful: t('topic.careful') }} /></div> : <p className="muted">{t('topic.noNotes')}</p>}
       </section>
       <section className="sect" aria-labelledby="practice">
-        <h2 id="practice">{t('topic.practice')}</h2>
+        <div className="between"><div><h2 id="practice">{t('topic.practice')}</h2>{pool.length > 0 && <p className="muted small" style={{ marginTop: '0.3rem' }}>{t('topic.left', { n: pool.filter((q) => s.seen[q.id] === undefined).length, all: pool.length })}</p>}</div>
+          {pool.length > 10 && <div className="chips" role="radiogroup" aria-label={t('bank.count')}>{[5, 10, 20, 40].map((x) => <button key={x} type="button" role="radio" aria-checked={x === size} className="chip" onClick={() => setSize(x)}>{x}</button>)}</div>}</div>
         {!e.deep ? <><p className="muted">{t('topic.noPractice')}</p><Links items={linksFor(e, lang).slice(0, 4)} />
           <div className="row"><button type="button" className={`btn ${done ? 'line' : ''}`} disabled={done} onClick={() => s.markRead(id, topic)}>{done && <Icon name="check" />}{done ? t('topic.done') : t('topic.markDone')}</button></div></>
           : !data.data ? <LoadState error={data.error} retry={data.retry} /> : <Practice course={id} lang={e.lang} data={data.data} set={set} onAgain={() => setRound(round + 1)} />}
@@ -56,7 +60,8 @@ export function Topic({ id, topic }: { id: string; topic: string }) {
 /** The player loads only after a click, so a topic page stays light and YouTube sets no cookies before that. */
 function Video({ id, topic }: { id: string; topic: string }) {
   const { t, lang, list, langName } = useT()
-  const e = byId[id]
+  const { ex } = useExams()
+  const e = ex[id]
   const data = useJson<VideoMap>(`/data/videos/${id}.json`)
   const videos = useMemo(() => (data.data ? videosFor(data.data, e, topic, lang) : []), [data.data, e, topic, lang])
   const [at, setAt] = useState(0)

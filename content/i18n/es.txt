@@ -1,22 +1,8 @@
 # common
 Preparación gratuita para los exámenes que te llevan al extranjero
-Estudio
-Cursos
-Banco de preguntas
-Simulacros
-Resultados
-Asesor
-Test de profesión
-Biblioteca
-Cuenta
-Más
-Menú principal
 Ir al contenido
 Idioma
 Tema
-Como el dispositivo
-Claro
-Oscuro
 Cerrar
 Atrás
 Siguiente
@@ -38,6 +24,21 @@ Esta página no existe
 Puede que la dirección tenga un error. Tu progreso está a salvo.
 Ir a la página de estudio
 FreePrep es un proyecto independiente y gratuito. No tiene relación con las entidades que organizan los exámenes. Los nombres de los exámenes pertenecen a sus propietarios.
+Estudio
+Cursos
+Banco de preguntas
+Simulacros
+Resultados
+Asesor
+Test de profesión
+Biblioteca
+Más
+Menú principal
+Ajustes
+Como el dispositivo
+Claro
+Oscuro
+
 # home
 Tu carta de admisión espera a ser enviada
 Elige dónde quieres estudiar, escoge cinco cursos y empieza hoy. Gratis, sin anuncios y en diez idiomas.
@@ -50,10 +51,10 @@ Por ejemplo, KAIST
 Año en que quieres empezar
 ¿Qué exámenes harás?
 Cada examen es una puerta en el camino. Elige uno o varios. Podrás cambiarlo después.
-Elige cinco cursos
-Cada curso es un sello. Sin sellos, la carta no sale.
+Elige hasta cinco direcciones
+Cada dirección es un sello. Sin sellos la carta no sale.
 {n} de 5 sellos
-Ya tienes cinco. Quita uno para añadir otro.
+Ya tienes cinco. Quita una para añadir otra.
 Una prueba rápida en el aire
 Seis preguntas cortas de tus cursos. Muestran por dónde empezar. No hay nota.
 Los cursos que elegiste aún no tienen preguntas en este sitio, así que puedes seguir adelante.
@@ -65,6 +66,7 @@ Empezar con este tema
 Estimada oficina de admisiones:
 Me gustaría estudiar en
 Hecho para estudiantes. Gratis para siempre y sin anuncios.
+
 # dest
 EE. UU.
 China
@@ -74,14 +76,14 @@ Kazajistán
 Unión Europea
 Japón
 Canadá
+
 # learn
 Estudio
 Siguiente paso
 Aquí hubo errores. Repásalo una vez más.
 El siguiente tema nuevo de este curso.
 Resuelve preguntas mezcladas para dominarlo.
-Mis cinco cursos
-Cambiar cursos
+Cambiar direcciones
 Aún no tienes cursos
 Elige hasta cinco. Estarán en esta página cada vez que vuelvas.
 Elegir cursos
@@ -97,30 +99,37 @@ Conviene repasar
 Responde algunas preguntas de tus cursos y aquí aparecerán los temas flojos.
 {n}% dominado
 Lugar libre
+Hola, {name}
+Mis direcciones
+
 # courses
-Cursos
-Arriba están tus cinco. Abajo, todos los demás; puedes cambiarlos cuando quieras.
+Direcciones
+Las tuyas están arriba, hasta cinco. Debajo están los demás exámenes y puedes cambiarlos cuando quieras.
 Buscar por examen o tema
 Curso completo
-Apuntes, preguntas propias y un simulacro con tiempo
+Apuntes, preguntas propias y simulacros con tiempo
 Temas y videos
 Plan de temas, videos y materiales oficiales
 ¿Qué curso quieres reemplazar por «{name}»?
 No se encontró nada. Prueba con una palabra más corta.
 Exámenes: {n}
+Ir a estudiar
+¿No sabes qué elegir?
+
 # course
 Temas
 Materiales oficiales
 Los exámenes reales pertenecen a sus autores, por eso ponemos enlaces. Después anota tu puntuación y contará en tus resultados.
 Añadir a mis cursos
 En mis cursos
-Simulacro
 {q} preguntas, {m} minutos, con el formato del examen.
 Hacer el simulacro
 Formato del examen
 {q} preguntas, {m} minutos
 Anotar mi puntuación
 {a} de {b} temas seguros o dominados
+Simulacros: {n}
+
 # level
 Sin empezar
 Empezado
@@ -128,6 +137,7 @@ Conocido
 Seguro
 Dominado
 Conocido: 70% de aciertos. Seguro: 85% en al menos 5 respuestas. Dominado: también acertado en un simulacro.
+
 # topic
 Video
 Lista de reproducción
@@ -144,6 +154,8 @@ Ya aprendí este tema
 Aprendido
 Siguiente tema
 Preguntar al asesor
+Preguntas nuevas: {n} de {all}
+
 # q
 Comprobar
 Correcto
@@ -172,10 +184,11 @@ Serie terminada
 {r} de {n} correctas
 Otra serie
 Texto
+Gráfica
+
 # bank
 Banco de preguntas
 {n} preguntas con explicación, escritas para este sitio.
-Curso
 Tema
 Todos los temas
 Mostrar
@@ -187,10 +200,11 @@ Ninguna pregunta coincide. Cambia los filtros.
 Empezar la serie
 Bancos de preguntas en otros sitios
 Las preguntas del simulacro aparecen aquí después de que lo hagas.
+Materia
+
 # mock
 Simulacros
 Con tiempo, sin pistas y con un análisis por temas al final.
-En este sitio
 Simulacros oficiales
 Antes de empezar
 El tiempo no se detiene, así que busca un lugar tranquilo.
@@ -206,7 +220,32 @@ Terminar la sección
 ¿Terminar esta sección? No podrás volver a ella.
 Sin responder: {n}
 Seguir trabajando
-Último resultado: {s}
+Examen completo
+Media de tus últimos simulacros ({k}): {n}%
+Empieza por uno fácil. Aquí aparecerá tu media.
+Aún no tenemos simulacros propios para este examen. Los oficiales están abajo.
+Sin empezar
+En curso
+Terminados
+Tipo
+Ordenar por
+Número
+Dificultad
+Los más recientes primero
+Los peores resultados primero
+Simulacro {n}
+secciones: {n}
+Último resultado: {s}, {d}
+Ver el análisis
+Repetir
+Todas las materias comparten un mismo reloj: {n} minutos. Puedes pasar de una a otra en cualquier momento.
+Es un simulacro fácil: sobre todo preguntas básicas.
+Es un simulacro medio: preguntas fáciles, medias y difíciles mezcladas.
+Es un simulacro difícil: hay más preguntas difíciles de lo normal.
+Hemos escrito las preguntas nosotros, con el formato del examen. La nota oficial puede ser distinta.
+Terminar el simulacro
+¿Terminar el simulacro y ver el resultado?
+
 # results
 Resultados
 Todos tus simulacros, los nuestros y los oficiales.
@@ -235,6 +274,17 @@ Practicar este tema
 Oficial
 Nuestro simulacro
 Primero {n}%, último {m}%
+Lo principal
+Dónde se perdieron más puntos
+Lo que ya te sale bien
+Sin responder: {n}. Los errores no restan puntos, así que marca siempre algo.
+Muy buen resultado. Haz el próximo simulacro un nivel más difícil.
+Trabaja una semana los temas de arriba y luego haz otro simulacro del mismo nivel.
+No tengas prisa por hacer el siguiente. Primero repasa los temas de arriba y luego haz uno fácil.
+Abre una pregunta: dentro hay una explicación y dos preguntas cortas sobre la misma idea.
+Aquí no hay errores.
+Ver todos los temas: {n}
+
 # adv
 Asesor
 Lee tus resultados y te dice qué hacer después.
@@ -254,13 +304,14 @@ Preguntar al asesor
 Es una IA. Ve tus cursos y resultados sin tu nombre, y puede equivocarse.
 ¿Qué debería repasar antes del examen?
 Enviar
-El chat aún no está conectado. El análisis de esta página funciona sin él.
+El chat con IA está desactivado ahora. El análisis de esta página funciona sin él.
 El asesor no respondió. Inténtalo dentro de un minuto.
 Demasiadas preguntas seguidas. Inténtalo dentro de {n} min.
 ¿Dónde pierdo más puntos?
 Haz un plan para siete días
 Explícame mi tema más flojo de forma sencilla
 Borrar el chat
+
 # career
 Test de profesión
 Dos partes cortas: cómo te gusta pensar y trabajar, y qué te interesa. Unos seis minutos.
@@ -278,9 +329,9 @@ Tipo {code}
 Tus intereses
 Profesiones que mirar
 Se eligen según tus intereses. El tipo solo cambia el orden.
-Exámenes que ayudan
 Hacerlo otra vez
 Las preguntas las escribimos nosotros. Siguen dos ideas conocidas: las preferencias de Jung y los seis tipos de intereses de Holland. El test no está validado científicamente.
+
 # lib
 Biblioteca
 {n} materiales: pruebas oficiales, videos, libros y práctica.
@@ -292,12 +343,12 @@ Herramientas
 Admisión
 Se abre en otro sitio
 Gratis en parte
+Materiales para tus exámenes y tu admisión: {n}. Todos gratis.
+
 # acc
-Cuenta
 Tu progreso se guarda en este dispositivo. Inicia sesión para verlo en el teléfono y en el ordenador.
 Entrar con Google
 El inicio de sesión aún no está conectado. Tu progreso se guarda en este dispositivo.
-Has entrado como {name}
 Salir
 Progreso guardado en la cuenta
 Guardando…
@@ -310,3 +361,141 @@ Borrar mis datos
 ¿Borrar todo el progreso? No se puede recuperar.
 Datos borrados
 Guardamos tus cursos, respuestas y resultados. No vendemos datos ni mostramos anuncios.
+
+# set
+Todo cambia al momento. No hace falta guardar nada.
+Aspecto
+Estudio
+Privacidad
+Perfil
+El sitio y las respuestas del asesor
+Brillo
+Por la noche puedes oscurecer la página.
+Tamaño del texto
+Pequeño
+Normal
+Grande
+Muy grande
+Nieve y luces
+El invierno va de diciembre a febrero. En los simulacros nunca nieva.
+En invierno
+Sí
+No
+Menos movimiento
+Sin vuelo y sin nieve cayendo.
+Idioma del ЕНТ (ҰБТ)
+Temas, preguntas y simulacros
+Como el sitio
+Fecha del examen
+Tu cuenta guarda tu correo, nombre, curso, exámenes, respuestas y resultados. Los demás estudiantes no los ven. El dueño del sitio recibe un correo sobre tu registro.
+Tu nombre, curso, exámenes, respuestas y resultados se guardan solo en este navegador.
+Cuando pulsas un botón de IA, tus resultados y la pregunta van a un servicio de IA sin tu nombre ni tu correo.
+Los vídeos vienen de YouTube, que tiene sus propias normas de privacidad.
+Usar la IA
+Si está desactivada, no se envía nada al servicio de IA.
+Copia de mis datos
+Guárdala en un archivo o pásala a otro dispositivo.
+Eliminar mi cuenta
+Los exámenes, respuestas y resultados desaparecen para siempre.
+Eliminar
+Mostrar la guía otra vez
+Volver al aspecto habitual
+
+# join
+Primero, vamos a conocernos
+Te enviaremos un código de seis cifras al correo. Así verás tu progreso en cualquier dispositivo.
+Tu correo
+Acepto que el sitio guarde mi correo, curso y resultados, y que su dueño reciba un correo sobre mi registro. Si tengo menos de 13 años, me registro con mi madre, padre o tutor.
+Recibir el código
+Enviando…
+Demasiados correos seguidos. Espera unos minutos e inténtalo de nuevo.
+El correo no se ha enviado. Revisa la dirección e inténtalo de nuevo.
+Escribe el código del correo
+Lo enviamos a {email}. Si no lo ves, mira en Spam.
+Código
+Confirmar
+El código es incorrecto o ha caducado. Revísalo o pide uno nuevo.
+Enviar otra vez
+Enviar otra vez en {n} s
+Otra dirección
+Unas palabras sobre ti
+Con esto elegimos consejos para tu edad.
+Con esto elegimos consejos para tu edad. El acceso por correo aún no está conectado, así que todo queda en este dispositivo.
+Tu nombre (opcional)
+Curso escolar
+Ya terminé la escuela
+¿Ya sabes cuál es tu meta?
+Si no, haz primero el test de profesión. Dura unos seis minutos y termina con un consejo sencillo: a qué aspirar, por dónde empezar y qué exámenes hacer primero.
+Ya hiciste el test de profesión. Mira el resultado o sigue volando.
+Hacer el test de profesión
+Ver mi resultado
+Sé cuál es mi meta, volemos
+
+# tour
+Solo tus exámenes
+Elige hasta cinco. Cada uno tiene su propia ventana con temas, preguntas, simulacros y materiales. Los demás exámenes no estorban.
+Un tema tras otro
+Cada tema tiene un vídeo, apuntes breves y práctica. La página de estudio siempre muestra el siguiente paso.
+Practica todo lo que quieras
+En el banco de preguntas elige un tema, una dificultad y cuántas preguntas quieres. Todas tienen explicación.
+Ponte a prueba con simulacros
+Los hay fáciles, medios y difíciles. Empieza por uno fácil. Al final verás un análisis y preguntas cortas sobre tus errores.
+¿Algo no está claro? Pregunta
+El asesor mira tus resultados y te dice qué reforzar. También explica con palabras más sencillas cualquier pregunta de un simulacro.
+Ajústalo a tu gusto
+El idioma, el brillo, el tamaño del texto, la nieve y la privacidad están en los ajustes. Esta guía también está ahí.
+Saltar
+Entendido
+
+# my
+Este examen no está entre tus direcciones
+Días hasta el examen: {n}
+Materias
+Temas dominados: {a} de {b}
+Todos los simulacros
+Materiales para este examen
+Tus dos materias de especialidad
+Materias que vas a hacer
+
+# ai
+Explicación de la IA
+Explicar más fácil
+Análisis detallado con IA
+Explicar mi resultado con IA
+Preguntar sobre esto
+Pensando…
+La IA está ocupada o se ha agotado su límite gratuito por ahora. Todo lo demás de la página funciona. Inténtalo más tarde.
+
+# mini
+Comprueba que lo entiendes
+Preguntas cortas sobre la misma idea
+Todo correcto. Has entendido la idea.
+Aún no está del todo claro. Lee otra vez la explicación o abre el tema.
+
+# path
+Qué hacer ahora
+Lo que más te atrae es: {a}; {b}. Por eso vale la pena mirar estas profesiones: {jobs}.
+Tienes mucho tiempo, así que empieza poco a poco.
+Dedica 20 minutos al día al inglés: mira, lee y repite en voz alta. Casi todas las universidades extranjeras lo piden.
+No te quedes atrás en matemáticas. La mayoría de los exámenes se apoyan en ellas.
+Prueba un club o un proyecto pequeño sobre algo que te guste. Verás si el interés es de verdad y más tarde te ayudará en la admisión.
+Empieza por un examen, no por cinco. Basta con diez preguntas al día.
+Los exámenes están cerca, así que empieza por lo que piden las universidades.
+Abre las webs de tres universidades y apunta qué exámenes y notas quieren.
+Haz un simulacro de cada examen. Verás cuánto falta para la meta.
+Pon las fechas de los exámenes en los ajustes y deja al menos dos meses para cada uno.
+Trabaja los temas débiles cada semana y haz un simulacro completo cada dos semanas.
+La escuela quedó atrás, así que cuenta hacia atrás desde el fin del plazo de solicitud.
+Busca los plazos de solicitud. Si ya pasaron, prepárate para la próxima convocatoria.
+Inscríbete primero en el examen de idioma: las plazas se acaban y los resultados tardan.
+Haz un simulacro, encuentra tus tres temas más débiles y trabájalos dos semanas.
+Reúne los documentos al mismo tiempo: certificado escolar, traducciones y cartas.
+Qué exámenes hacer primero
+Empezar ahora
+Después
+Más adelante, en los grados 10 y 11
+Demuestra que puedes estudiar en ese idioma.
+Las universidades lo piden a menudo. Mira la página de la tuya.
+El examen principal para las universidades de Kazajistán.
+Muestra que eres fuerte en una materia cercana a tus intereses.
+Seguir volando

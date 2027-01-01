@@ -1,7 +1,7 @@
 'use client'
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import { MAX_COURSES, byId } from './catalog'
+import { BUNDLES, MAX_DIRS, byId, dirIdOf, dirsOf } from './catalog'
 
 export type TopicStat = { n: number; r: number; last: (0 | 1)[]; mix?: 1; at: number }
 export type Mock = {
@@ -13,12 +13,25 @@ export type Mock = {
   secs?: number
   /** Right and total points by topic. Missing for official tests entered by hand. */
   topics?: Record<string, [number, number]>
+  /** Which mock of this site it was: course or direction, a dot, and the number. */
+  key?: string
+  d?: 1 | 2 | 3
+  /** Subjects of a full exam. `score`, `max` and `topics` of the record itself then belong to the whole exam. */
+  subs?: { course: string; score: number; max: number; topics: Record<string, [number, number]> }[]
+  /** 1 if it was taken in Kazakh. */
+  kk?: 1
   answers?: Record<string, unknown>
   official?: string
 }
-export type Career = { at: number; axes: [number, number, number, number]; interests: number[] }
+export type Career = { at: number; axes: [number, number, number, number]; interests: number[]; /** Courses that fit the interests. */ exams?: string[] }
+
+export type Profile = { name?: string; grade?: number; at: number }
 
 export type Progress = {
+  /** Filled in before the first flight. */
+  profile?: Profile
+  /** 1 after the short tour. */
+  tour?: 1
   courses: string[]
   goal: { place?: string; dest?: string; year?: number; tracks?: string[] }
   dates: Record<string, string>
@@ -38,13 +51,18 @@ export const emptyProgress: Progress = { courses: [], goal: {}, dates: {}, stats
 type Actions = {
   hydrated: boolean
   toggleCourse: (id: string) => boolean
-  swapCourse: (out: string, into: string) => void
+  toggleDir: (id: string) => boolean
+  swapDir: (out: string, into: string) => void
+  /** Subjects of one big exam. */
+  setSubjects: (dir: string, courses: string[]) => void
+  setProfile: (p: Partial<Profile>) => void
+  endTour: () => void
   setGoal: (g: Partial<Progress['goal']>) => void
   setDate: (course: string, date: string) => void
   setWeekGoal: (n: number) => void
   answer: (course: string, topic: string, qid: string, right: boolean) => void
   markRead: (course: string, topic: string) => void
-  addMock: (m: Mock, results?: { t: string; id: string; right: boolean }[]) => void
+  addMock: (m: Mock, results?: { c: string; t: string; id: string; right: boolean }[]) => void
   removeMock: (id: string) => void
   setCareer: (c: Career) => void
   replace: (p: Progress) => void
@@ -68,12 +86,24 @@ export const useStore = create<Store>()(
       hydrated: false,
       toggleCourse: (id) => {
         const { courses } = get()
-        if (courses.includes(id)) set({ courses: courses.filter((c) => c !== id), at: Date.now() })
-        else if (courses.length >= MAX_COURSES) return false
-        else set({ courses: [...courses, id], at: Date.now() })
+        if (courses.includes(id)) return set({ courses: courses.filter((c) => c !== id), at: Date.now() }), true
+        const next = [...courses, ...(BUNDLES[dirIdOf(id)]?.base ?? []).filter((c) => c !== id && !courses.includes(c)), id]
+        if (dirsOf(next).length > MAX_DIRS) return false
+        set({ courses: next, at: Date.now() })
         return true
       },
-      swapCourse: (out, into) => set((s) => ({ courses: s.courses.map((c) => (c === out ? into : c)), at: Date.now() })),
+      toggleDir: (id) => {
+        const { courses } = get()
+        const rest = courses.filter((c) => dirIdOf(c) !== id)
+        if (rest.length < courses.length) return set({ courses: rest, at: Date.now() }), true
+        if (dirsOf(rest).length >= MAX_DIRS) return false
+        set({ courses: [...rest, ...(BUNDLES[id]?.start ?? [id])], at: Date.now() })
+        return true
+      },
+      swapDir: (out, into) => set((s) => ({ courses: dirsOf(s.courses).flatMap((d) => (d.id === out ? (BUNDLES[into]?.start ?? [into]) : d.courses)), at: Date.now() })),
+      setSubjects: (dir, list) => set((s) => ({ courses: dirsOf(s.courses).flatMap((d) => (d.id === dir ? list : d.courses)), at: Date.now() })),
+      setProfile: (p) => set((s) => ({ profile: { ...s.profile, ...p, at: Date.now() }, at: Date.now() })),
+      endTour: () => set({ tour: 1, at: Date.now() }),
       setGoal: (g) => set((s) => ({ goal: { ...s.goal, ...g }, at: Date.now() })),
       setDate: (course, date) => set((s) => ({ dates: { ...s.dates, [course]: date }, at: Date.now() })),
       setWeekGoal: (weekGoal) => set({ weekGoal, at: Date.now() }),
@@ -90,7 +120,7 @@ export const useStore = create<Store>()(
           let stats = s.stats
           const seen = { ...s.seen }
           for (const r of results) {
-            stats = bump(stats, m.course, r.t, r.right, 1)
+            stats = bump(stats, r.c, r.t, r.right, 1)
             seen[r.id] = r.right ? 1 : 0
           }
           return { mocks: [...s.mocks, m], stats, seen, days: { ...s.days, [dayKey()]: (s.days[dayKey()] ?? 0) + results.length }, at: Date.now() }
@@ -104,7 +134,7 @@ export const useStore = create<Store>()(
       name: 'freeprep',
       version: 1,
       skipHydration: true,
-      partialize: ({ courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at }) => ({ courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at }),
+      partialize: ({ profile, tour, courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at }) => ({ profile, tour, courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at }),
       merge: (saved, now) => {
         const p = { ...now, ...(saved as Partial<Progress>) }
         return { ...p, courses: p.courses.filter((c) => byId[c]) }
@@ -114,8 +144,8 @@ export const useStore = create<Store>()(
 )
 
 export function snapshot(): Progress {
-  const { courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at } = useStore.getState()
-  return { courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at }
+  const { profile, tour, courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at } = useStore.getState()
+  return { profile, tour, courses, goal, dates, stats, seen, read, mocks, days, weekGoal, career, at }
 }
 
 /** Joins progress from two devices. Nothing a student has done is lost. */
@@ -130,6 +160,18 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     ...old, ...fresh, stats, days, mocks,
     courses: fresh.courses.length ? fresh.courses : old.courses,
     goal: { ...old.goal, ...fresh.goal }, dates: { ...old.dates, ...fresh.dates },
-    seen: { ...old.seen, ...fresh.seen }, read: { ...old.read, ...fresh.read }, career: fresh.career ?? old.career,
+    seen: { ...old.seen, ...fresh.seen }, read: { ...old.read, ...fresh.read }, career: fresh.career ?? old.career, profile: fresh.profile ?? old.profile, tour: fresh.tour ?? old.tour,
   }
+}
+
+/** Every result of one course: its own mocks and its part of full exams. */
+export const resultsOf = (p: Pick<Progress, 'mocks'>, course: string) =>
+  p.mocks.flatMap((m) => {
+    const part = m.subs?.find((x) => x.course === course)
+    return part ? [{ ...m, ...part }] : m.course === course && !m.subs ? [m] : []
+  }).sort((a, b) => a.at - b.at)
+/** Share of the possible score, from 0 to 100. Official scales do not start at zero. */
+export const percent = (m: Pick<Mock, 'official' | 'course' | 'score' | 'max'>) => {
+  const low = m.official ? (byId[m.course]?.scale[0] ?? 0) : 0
+  return Math.round((100 * (m.score - low)) / Math.max(1, m.max - low))
 }

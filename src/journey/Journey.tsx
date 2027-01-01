@@ -3,12 +3,16 @@ import dynamic from 'next/dynamic'
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { L, useT } from '@/components/I18n'
 import { Icon, Plane } from '@/components/Icons'
+import { Join } from '@/components/Join'
 import { LangSelect } from '@/components/Shell'
 import { Stamp } from '@/components/Stamp'
-import { TRACKS, byId, catalog, destinations, trackName } from '@/lib/catalog'
+import { accountsOn, useAccount } from '@/lib/account'
+import { MAX_DIRS, TRACKS, allDirs, byId, destinations, dirIdOf, dirTrack, faceOf, trackName } from '@/lib/catalog'
 import { stampColor } from '@/lib/colors'
+import { useDirs, useExams } from '@/lib/exams'
 import { nextStep } from '@/lib/progress'
 import { useStore } from '@/lib/store'
+import { useUi } from '@/lib/ui'
 import type { Key } from '@/i18n'
 import { QuickCheck } from './QuickCheck'
 
@@ -31,12 +35,23 @@ export function Journey() {
   const [stop, setStop] = useState(0)
   const [three, setThree] = useState(false)
   const [drawn, setDrawn] = useState(false)
-  const [calm, setCalm] = useState(false)
+  const [still, setCalm] = useState(false)
+  const calm = useUi((x) => x.calm) || still
   const flight = useRef(0)
   const [years, setYears] = useState<number[]>([])
   // Admission opens in autumn, so from September the nearest year is the next one.
   useEffect(() => { const d = new Date(), y = d.getFullYear() + (d.getMonth() >= 8 ? 1 : 0); setYears([0, 1, 2, 3, 4].map((i) => y + i)) }, [])
   const onReady = useCallback(() => setDrawn(true), [])
+
+  // The flight starts after the student has signed up and seen the short tour.
+  const { user } = useAccount()
+  const dirs = useDirs()
+  const { ex } = useExams()
+  const joined = s.hydrated && Boolean(s.profile && s.tour) && (!accountsOn || Boolean(user))
+  const [asking, setAsking] = useState(false)
+  const join = useRef<HTMLDialogElement>(null)
+  const wantFly = useRef(false)
+  useEffect(() => { if (asking) join.current?.showModal(); else join.current?.close() }, [asking])
 
   useEffect(() => {
     const q = matchMedia('(prefers-reduced-motion: reduce)')
@@ -89,14 +104,27 @@ export function Journey() {
     flight.current = requestAnimationFrame(step)
   }, [calm])
 
+  const begin = useCallback(() => { if (joined) fly(1); else setAsking(true) }, [joined, fly])
+  const done = useCallback(() => { wantFly.current = true; setAsking(false) }, [])
+  // The stops appear only after joining, so the flight waits for them to be on the page.
+  useEffect(() => { if (joined && !asking && wantFly.current) { wantFly.current = false; requestAnimationFrame(() => fly(1)) } }, [joined, asking, fly])
+  // Back from Google, or from the career test.
+  useEffect(() => {
+    if (!s.hydrated) return
+    const q = new URLSearchParams(location.search)
+    if (!q.has('join') && !q.has('fly')) return
+    if (accountsOn && !user && q.has('fly')) { /* still signing in */ } else history.replaceState(null, '', location.pathname)
+    if (joined) { wantFly.current = false; requestAnimationFrame(() => fly(1)) } else if (q.has('join')) setAsking(true)
+  }, [s.hydrated, joined]) // eslint-disable-line react-hooks/exhaustive-deps
+
   const { place, dest, year } = s.goal
   const suggested = destinations.find((d) => d.id === place)?.tracks ?? []
   const tracks = s.goal.tracks ?? []
   const letter = useMemo(() => ({ dear: t('home.dearSir'), ask: t('home.letter'), dest: dest?.trim() ?? '', place: list(place && t(`dest.${place}` as Key), !!year && String(year)) }), [t, list, dest, place, year])
-  const gates = useMemo(() => (tracks.length ? tracks : s.courses.map((c) => byId[c]?.track).filter((x, i, a) => x && a.indexOf(x) === i)).map((x) => trackName[x]), [tracks.join(), s.courses.join()]) // eslint-disable-line react-hooks/exhaustive-deps
-  const stamps = useMemo(() => s.courses.map((id) => byId[id]).filter(Boolean).map((e) => ({ id: e.id, name: e.short, color: stampColor(e) })), [s.courses])
+  const gates = useMemo(() => (tracks.length ? tracks : dirs.map(dirTrack).filter((x, i, a) => a.indexOf(x) === i)).map((x) => trackName[x]), [tracks.join(), dirs]) // eslint-disable-line react-hooks/exhaustive-deps
+  const stamps = useMemo(() => dirs.map((d) => { const f = faceOf(d, ex); return { id: d.id, name: f.short, color: stampColor(f) } }), [dirs, ex])
   const setTrack = (x: string) => s.setGoal({ tracks: tracks.includes(x) ? tracks.filter((y) => y !== x) : [...tracks, x] })
-  const steps = s.courses.map((id) => byId[id]).filter(Boolean).map((e) => nextStep(e, s)).filter((x) => x !== null)
+  const steps = s.courses.map((id) => ex[id]).filter(Boolean).map((e) => nextStep(e, s)).filter((x) => x !== null)
   const first = steps.find((x) => x.why === 'weak') ?? steps[0]
   const names: Key[] = ['home.title', 'home.s1', 'home.s2', 'home.s3', 'home.s4', 'home.s5']
 
@@ -107,16 +135,17 @@ export function Journey() {
         {three && <div style={{ position: 'absolute', inset: 0, opacity: drawn ? 1 : 0, transition: 'opacity .7s' }}><Scene s={pos} letter={letter} rtl={lang === 'ar'} gates={gates} stamps={stamps} sign={dest?.trim() || (place ? t(`dest.${place}` as Key) : 'University')} calm={calm} onReady={onReady} /></div>}
       </div>
       <header className="trip-top"><L href="/" className="brand"><Plane />FreePrep</L><div className="row" style={{ flexWrap: 'nowrap' }}><LangSelect compact /><L className="btn trip-study" href="/learn">{t('home.toStudy')}</L></div></header>
-      <nav className="trip-way" aria-label={t('nav.menu')}>{STOPS.map((x, i) => <a key={x} href={`#${x}`} aria-current={i === stop ? 'step' : undefined} onClick={(e) => { e.preventDefault(); fly(i) }}><span>{t(names[i])}</span></a>)}</nav>
+      {joined && <nav className="trip-way" aria-label={t('nav.menu')}>{STOPS.map((x, i) => <a key={x} href={`#${x}`} aria-current={i === stop ? 'step' : undefined} onClick={(e) => { e.preventDefault(); fly(i) }}><span>{t(names[i])}</span></a>)}</nav>}
       <main id="main">
         <Stop id="letter" bare>
           <h1 tabIndex={-1}>{t('home.title')}</h1>
           <p className="trip-lead">{t('home.lead')}</p>
           <div className="row" style={{ marginTop: '0.5rem' }}>
-            <button type="button" className="btn go big" onClick={() => fly(1)}>{t('start')}</button>
-            {s.hydrated && s.courses.length ? <L className="btn line big" href="/learn">{t('home.toStudy')}</L> : <L className="btn line big" href="/courses">{t('home.skipAll')}</L>}
+            <button type="button" className="btn go big" disabled={!s.hydrated} onClick={begin}>{t('start')}</button>
+            {joined && (dirs.length ? <L className="btn line big" href="/learn">{t('home.toStudy')}</L> : <L className="btn line big" href="/courses">{t('home.skipAll')}</L>)}
           </div>
         </Stop>
+        {joined && <>
 
         <Stop id="goal">
           <h2 tabIndex={-1}>{t('home.s1')}</h2><p className="muted">{t('home.s1text')}</p>
@@ -150,9 +179,14 @@ export function Journey() {
             <div style={{ display: 'grid', gridTemplateColumns: 'auto 1fr', gap: '1.1rem', alignItems: 'center' }}><Stamp exam={first.exam} width="6rem" /><p><span lang={first.exam.lang} style={{ font: '750 1.6rem/1.1 var(--display)' }}>{first.topic.name}</span><br /><span className="muted" lang={first.exam.lang}>{first.exam.title}</span></p></div>
             <div className="row"><L className="btn go big" href={`/course/${first.exam.id}/${first.topic.id}`}>{t('home.begin')}</L><L className="btn line big" href="/learn">{t('home.toStudy')}</L></div>
           </> : <><p className="muted">{t('home.s5none')}</p><Go onClick={() => fly(3)}>{t('learn.choose')}</Go></>}
-          <p className="small muted" style={{ borderTop: '1px solid var(--line)', paddingTop: '0.9rem' }}>{t('home.credits')} <L href="/library">{t('nav.library')}</L></p>
+          <p className="small muted" style={{ borderTop: '1px solid var(--line)', paddingTop: '0.9rem' }}>{t('home.credits')}</p>
         </Stop>
+        </>}
       </main>
+      <dialog ref={join} className="sheet join" aria-label={t('start')} onClose={() => setAsking(false)}>
+        <button type="button" className="btn icon quiet x" onClick={() => setAsking(false)}><Icon name="close" /><span className="vh">{t('close')}</span></button>
+        {asking && <Join onDone={done} />}
+      </dialog>
     </div>
   )
 }
@@ -165,24 +199,30 @@ function Go({ children, ...p }: { children: ReactNode; onClick: () => void; disa
   return <div><button type="button" className="btn go" {...p}>{children}</button></div>
 }
 
+/** A stamp here is a direction: the whole SAT is one stamp, not two. */
 function CoursePick({ tracks }: { tracks: string[] }) {
   const { t } = useT()
   const s = useStore()
+  const mine = useDirs()
+  const { ex } = useExams()
   const [all, setAll] = useState(false)
   const [full, setFull] = useState(false)
+  const liked = s.career?.exams
   const list = useMemo(() => {
-    const pool = tracks.length ? catalog.filter((e) => tracks.includes(e.track)) : catalog.filter((e) => e.deep)
-    return [...pool].sort((a, b) => Number(Boolean(b.deep)) - Number(Boolean(a.deep)) || tracks.indexOf(a.track) - tracks.indexOf(b.track))
-  }, [tracks])
-  const shown = all ? list : list.slice(0, 12)
-  const extra = s.courses.filter((id) => !shown.some((e) => e.id === id)).map((id) => byId[id]).filter(Boolean)
-  const toggle = (id: string) => setFull(!s.toggleCourse(id))
+    const at = (d: (typeof allDirs)[number]) => { const i = tracks.indexOf(dirTrack(d)); return i < 0 ? 99 : i }
+    const fit = (id: string) => { const i = (liked ?? []).findIndex((c) => dirIdOf(c) === id); return i < 0 ? 99 : i }
+    const deep = (d: (typeof allDirs)[number]) => (d.courses.some((c) => byId[c].deep) ? 0 : 1)
+    return [...allDirs].sort((a, b) => at(a) - at(b) || fit(a.id) - fit(b.id) || deep(a) - deep(b))
+  }, [tracks, liked])
+  const near = tracks.length ? list.filter((d) => tracks.includes(dirTrack(d))).length : list.length
+  const shown = all ? list : list.slice(0, Math.min(12, near))
+  const extra = mine.filter((d) => !shown.some((e) => e.id === d.id))
   return (
     <>
-      <p role="status" style={{ fontWeight: 650, color: full ? 'var(--bad)' : undefined }}>{full ? t('home.s3full') : t('home.s3count', { n: s.courses.length })}</p>
-      <ul className="trip-stamps">{[...extra, ...shown].map((e) => {
-        const on = s.courses.includes(e.id)
-        return <li key={e.id} data-stamp={e.id}><button type="button" aria-pressed={on} aria-label={e.title} title={e.title} onClick={() => toggle(e.id)}><Stamp exam={e} width="100%" />{on && <span className="trip-on"><Icon name="check" /></span>}</button></li>
+      <p role="status" style={{ fontWeight: 650, color: full ? 'var(--bad)' : undefined }}>{full ? t('home.s3full') : t('home.s3count', { n: mine.length })}</p>
+      <ul className="trip-stamps">{[...extra, ...shown].map((d) => {
+        const on = mine.some((x) => x.id === d.id), f = faceOf(d, ex)
+        return <li key={d.id} data-stamp={d.id}><button type="button" aria-pressed={on} aria-label={f.title} title={f.title} onClick={() => setFull(!s.toggleDir(d.id) && mine.length >= MAX_DIRS)}><Stamp exam={f} width="100%" />{on && <span className="trip-on"><Icon name="check" /></span>}</button></li>
       })}</ul>
       {list.length > shown.length && <button type="button" className="btn quiet" style={{ justifySelf: 'start' }} onClick={() => setAll(true)}>{t('all')} ({list.length})</button>}
     </>

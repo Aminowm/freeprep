@@ -1,7 +1,3 @@
-import { getDict, isLang } from '@/i18n'
-import { Account } from '@/views/Account'
-export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
-  const { lang } = await params
-  return isLang(lang) ? { title: (await getDict(lang))['nav.account'] } : {}
-}
-export default function Page() { return <Account /> }
+import { redirect } from 'next/navigation'
+/** The account lives in the settings now. Old links still work. */
+export default async function Page({ params }: { params: Promise<{ lang: string }> }) { redirect(`/${(await params).lang}/settings#account`) }

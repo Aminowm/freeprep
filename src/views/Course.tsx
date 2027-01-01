@@ -6,7 +6,8 @@ import { Stamp } from '@/components/Stamp'
 import { Icon } from '@/components/Icons'
 import { LevelMark } from '@/components/Level'
 import { SwapDialog } from './Courses'
-import { byId } from '@/lib/catalog'
+import { dirIdOf } from '@/lib/catalog'
+import { useExams } from '@/lib/exams'
 import { useStore } from '@/lib/store'
 import { courseProgress, nextStep } from '@/lib/progress'
 import { linksFor } from '@/lib/library'
@@ -15,13 +16,14 @@ import { Links } from '@/components/Links'
 export function Course({ id }: { id: string }) {
   const { t, lang } = useT()
   const s = useStore()
-  const e = byId[id]
+  const { ex } = useExams()
+  const e = ex[id]
   const dlg = useRef<HTMLDialogElement>(null)
   const p = courseProgress(e, s)
   const step = nextStep(e, s)
   const mine = s.courses.includes(id)
   const links = linksFor(e, lang)
-  const total = e.mock?.reduce((a, m) => ({ q: a.q + m.n, m: a.m + m.minutes }), { q: 0, m: 0 })
+  const total = e.parts?.reduce((a, m) => ({ q: a.q + m.n, m: a.m + m.minutes }), { q: 0, m: 0 })
   return (
     <>
       <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) auto', gap: '1.25rem', alignItems: 'start' }}>
@@ -36,7 +38,7 @@ export function Course({ id }: { id: string }) {
       </div>
       {total && (
         <section className="airmail" style={{ marginBlock: '0.5rem 1rem' }}>
-          <div className="between"><div><h2>{t('course.mock')}</h2><p style={{ marginTop: '0.4rem' }}>{t('course.mockText', { q: total.q, m: total.m })}</p></div><L className="btn" href={`/mock/${id}`}>{t('course.takeMock')}</L></div>
+          <div className="between"><div><h2>{t('course.mocks', { n: e.levels!.length })}</h2><p style={{ marginTop: '0.4rem' }}>{t('course.mockText', { q: total.q, m: total.m })}</p></div><L className="btn" href={`/mock?dir=${dirIdOf(id)}`}>{t('course.takeMock')}</L></div>
         </section>
       )}
       <section className="sect" aria-labelledby="topics">
@@ -46,7 +48,7 @@ export function Course({ id }: { id: string }) {
             <h3 lang={e.lang} style={{ marginBottom: '0.5rem' }}>{u.name}</h3>
             <ul className="list">{u.topics.map((name, j) => {
               const k = p.topics.findIndex((x) => x.id === `${i + 1}.${j + 1}`)
-              return <li key={j}><L className="item" style={{ gridTemplateColumns: 'minmax(0,1fr) auto' }} href={`/course/${id}/${i + 1}.${j + 1}`}><span lang={e.lang}>{name}</span>{e.deep ? <LevelMark level={p.levels[k]} /> : p.levels[k] ? <span className="small" style={{ color: 'var(--good)' }}><Icon name="check" /><span className="vh">{t('topic.done')}</span></span> : null}</L></li>
+              return <li key={j}><L className="item" style={{ gridTemplateColumns: 'minmax(0,1fr) auto' }} href={`/course/${id}/${i + 1}.${j + 1}`}><span><span lang={e.lang}>{name}</span>{e.bank?.[`${i + 1}.${j + 1}`] ? <span className="small muted" style={{ display: 'block' }}>{t('questions', { n: e.bank[`${i + 1}.${j + 1}`] })}</span> : null}</span>{e.deep ? <LevelMark level={p.levels[k]} /> : p.levels[k] ? <span className="small" style={{ color: 'var(--good)' }}><Icon name="check" /><span className="vh">{t('topic.done')}</span></span> : null}</L></li>
             })}</ul>
           </div>
         ))}
@@ -56,7 +58,7 @@ export function Course({ id }: { id: string }) {
         <p className="muted" style={{ maxWidth: '62ch' }}>{t('course.officialText')}</p>
         <Links items={links} />
       </section>
-      <SwapDialog dlg={dlg} exam={e} />
+      <SwapDialog dlg={dlg} into={dirIdOf(id)} />
     </>
   )
 }

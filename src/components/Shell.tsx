@@ -1,32 +1,46 @@
 'use client'
 import { usePathname, useRouter } from 'next/navigation'
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import { LANGS, langName, type Key } from '@/i18n'
 import { L, useT } from './I18n'
-import { Icon, Plane } from './Icons'
+import { dirIdOf, faceOf } from '@/lib/catalog'
+import { stampColor } from '@/lib/colors'
+import { useDirs, useExams } from '@/lib/exams'
+import { Gate } from './Gate'
+import { Glyph, Icon, Plane } from './Icons'
 
-const MAIN = ['learn', 'courses', 'bank', 'mock', 'results'] as const
-const MORE = ['advisor', 'career', 'library', 'account'] as const
-const TABS = ['learn', 'bank', 'results', 'advisor'] as const
+const MAIN = ['bank', 'mock', 'results', 'library'] as const
+const HELP = ['advisor', 'career'] as const
+const TABS = ['learn', 'bank', 'mock', 'results'] as const
 
+/** The menu knows only the student's own directions. The full list of exams lives on one separate page. */
 export function Shell({ children }: { children: ReactNode }) {
   const { t, lang } = useT()
   const path = usePathname().replace(`/${lang}`, '') || '/'
-  const here = (id: string) => (path === `/${id}` || path.startsWith(`/${id}/`) || (id === 'courses' && path.startsWith('/course/')) ? 'page' : undefined)
+  const dirs = useDirs()
+  const { ex } = useExams()
+  const open = path.startsWith('/course/') ? dirIdOf(path.split('/')[2]) : path.startsWith('/my/') ? path.split('/')[2] : ''
+  const here = (id: string) => (path === `/${id}` || path.startsWith(`/${id}/`) ? 'page' : undefined)
   const menu = useRef<HTMLDialogElement>(null)
   useEffect(() => { menu.current?.close() }, [path])
   const item = (id: string) => <L key={id} href={`/${id}`} aria-current={here(id)}><Icon name={id} />{t(`nav.${id}` as Key)}</L>
+  const mine = (
+    <div><p className="navname">{t('learn.mine')}</p><nav className="nav" aria-label={t('learn.mine')}>
+      {dirs.map((d) => { const f = faceOf(d, ex); return <L key={d.id} href={`/my/${d.id}`} aria-current={open === d.id ? 'page' : undefined}><i className="chipstamp" style={{ background: stampColor(f) }}><Glyph name={f.glyph} /></i><span lang={f.lang}>{f.short}</span></L> })}
+      <L href="/courses" aria-current={here('courses')}><Icon name="courses" />{t(dirs.length ? 'learn.change' : 'learn.choose')}</L></nav></div>
+  )
   const brand = <L href="/" className="brand"><Plane />FreePrep</L>
   return (
     <div className="app">
       <a className="btn skip" href="#main">{t('skip')}</a>
       <aside className="side">
         {brand}
-        <nav className="nav" aria-label={t('nav.menu')}>{MAIN.map(item)}<hr />{MORE.map(item)}</nav>
-        <div style={{ marginTop: 'auto' }}><Settings /></div>
+        <nav className="nav" aria-label={t('nav.menu')}>{item('learn')}</nav>
+        {mine}
+        <nav className="nav" aria-label={t('nav.more')}>{MAIN.map(item)}<hr />{HELP.map(item)}{item('settings')}</nav>
       </aside>
-      <header className="topbar">{brand}<LangSelect compact /></header>
-      <main className="main" id="main" tabIndex={-1} style={{ outline: 'none' }}><div className="page">{children}</div><footer className="foot small muted">{t('legal')}</footer></main>
+      <header className="topbar">{brand}<L className="btn icon quiet" href="/settings"><Icon name="settings" /><span className="vh">{t('nav.settings')}</span></L></header>
+      <main className="main" id="main" tabIndex={-1} style={{ outline: 'none' }}><div className="page"><Gate>{children}</Gate></div><footer className="foot small muted">{t('legal')}</footer></main>
       <nav className="tabbar" aria-label={t('nav.menu')}>
         {TABS.map(item)}
         <button type="button" onClick={() => menu.current?.showModal()}><Icon name="more" />{t('nav.more')}</button>
@@ -34,8 +48,8 @@ export function Shell({ children }: { children: ReactNode }) {
       <dialog ref={menu} className="sheet low" aria-label={t('nav.more')} onClick={(e) => e.target === menu.current && menu.current?.close()}>
         <div className="stack">
           <div className="between"><h2>{t('nav.more')}</h2><button type="button" className="btn icon line" onClick={() => menu.current?.close()}><Icon name="close" /><span className="vh">{t('close')}</span></button></div>
-          <nav className="nav">{(['courses', 'mock', 'career', 'library', 'account'] as const).map(item)}</nav>
-          <Settings />
+          {mine}
+          <nav className="nav"><hr />{(['library', 'advisor', 'career', 'settings'] as const).map(item)}</nav>
         </div>
       </dialog>
     </div>
@@ -55,26 +69,6 @@ export function LangSelect({ compact }: { compact?: boolean }) {
     </label>
   )
 }
-function Settings() {
-  const { t } = useT()
-  const [theme, setTheme] = useState('auto')
-  useEffect(() => { try { setTheme(localStorage.getItem('theme') ?? 'auto') } catch { /* private mode */ } }, [])
-  const change = (v: string) => {
-    setTheme(v)
-    try { if (v === 'auto') localStorage.removeItem('theme'); else localStorage.setItem('theme', v) } catch { /* private mode */ }
-    if (v === 'auto') delete document.documentElement.dataset.theme
-    else document.documentElement.dataset.theme = v
-  }
-  return (
-    <div className="stack" style={{ gap: '0.75rem', paddingInline: '0.65rem' }}>
-      <LangSelect />
-      <label className="field"><span className="small">{t('theme')}</span>
-        <select className="select" value={theme} onChange={(e) => change(e.target.value)}>{(['auto', 'light', 'dark'] as const).map((v) => <option key={v} value={v}>{t(`theme.${v}`)}</option>)}</select>
-      </label>
-    </div>
-  )
-}
-
 /** Same frame on every page, so the page is readable before saved progress is loaded. */
 export function Head({ title, lead, children }: { title: ReactNode; lead?: ReactNode; children?: ReactNode }) {
   return <header className="head"><h1>{title}</h1>{lead && <p>{lead}</p>}{children}</header>

@@ -1,22 +1,8 @@
 # common
 Preparação gratuita para os exames que levam você ao exterior
-Estudo
-Cursos
-Banco de questões
-Simulados
-Resultados
-Orientador
-Teste de profissão
-Biblioteca
-Conta
-Mais
-Menu principal
 Ir para o conteúdo
 Idioma
 Tema
-Como no aparelho
-Claro
-Escuro
 Fechar
 Voltar
 Avançar
@@ -38,6 +24,21 @@ Esta página não existe
 Pode haver um erro no endereço. Seu progresso está salvo.
 Ir para a página de estudo
 O FreePrep é um projeto independente e gratuito. Não tem ligação com as organizações que aplicam os exames. Os nomes dos exames pertencem aos seus proprietários.
+Estudo
+Cursos
+Banco de questões
+Simulados
+Resultados
+Orientador
+Teste de profissão
+Biblioteca
+Mais
+Menu principal
+Configurações
+Como no aparelho
+Claro
+Escuro
+
 # home
 Sua carta de admissão está pronta para ser enviada
 Escolha onde quer estudar, pegue cinco cursos e comece hoje. Grátis, sem anúncios, em dez idiomas.
@@ -50,10 +51,10 @@ Por exemplo, KAIST
 Ano em que quer começar
 Quais exames você vai fazer?
 Cada exame é um portão no caminho. Escolha um ou vários. Dá para mudar depois.
-Escolha cinco cursos
-Cada curso é um selo. Sem selos, a carta não parte.
+Escolha até cinco direções
+Cada direção é um selo. Sem selos, a carta não sai.
 {n} de 5 selos
-Você já tem cinco. Remova um para adicionar outro.
+Você já tem cinco. Tire uma para adicionar outra.
 Um teste rápido no ar
 Seis perguntas curtas dos seus cursos. Elas mostram por onde começar. Não vale nota.
 Os cursos escolhidos ainda não têm questões neste site, então você pode seguir em frente.
@@ -65,6 +66,7 @@ Começar por este tema
 Prezada comissão de admissão,
 Eu gostaria de estudar em
 Feito para estudantes. Sempre grátis e sem anúncios.
+
 # dest
 EUA
 China
@@ -74,14 +76,14 @@ Cazaquistão
 União Europeia
 Japão
 Canadá
+
 # learn
 Estudo
 Próximo passo
 Houve erros aqui. Reveja o tema mais uma vez.
 O próximo tema novo deste curso.
 Resolva questões misturadas para dominar o tema.
-Meus cinco cursos
-Trocar cursos
+Trocar direções
 Ainda não há cursos
 Escolha até cinco. Eles estarão nesta página sempre que você voltar.
 Escolher cursos
@@ -97,30 +99,37 @@ Vale rever
 Responda algumas questões dos seus cursos e os temas fracos aparecem aqui.
 {n}% dominado
 Lugar livre
+Olá, {name}
+Minhas direções
+
 # courses
-Cursos
-Os seus cinco ficam no topo. Todos os outros estão abaixo, e você pode trocar quando quiser.
+Direções
+As suas estão no topo, até cinco. Todos os outros exames estão abaixo, e você pode trocar quando quiser.
 Buscar por exame ou tema
 Curso completo
-Resumos, questões próprias e simulado com tempo
+Resumos, questões próprias e simulados com tempo
 Temas e vídeos
 Plano de temas, vídeos e materiais oficiais
 Qual curso trocar por “{name}”?
 Nada encontrado. Tente uma palavra mais curta.
 Exames: {n}
+Ir estudar
+Não sabe o que escolher?
+
 # course
 Temas
 Materiais oficiais
 As provas reais pertencem aos seus autores, por isso colocamos links. Depois anote sua nota, e ela entra nos resultados.
 Adicionar aos meus cursos
 Nos meus cursos
-Simulado
 {q} questões, {m} minutos, no formato do exame.
 Fazer o simulado
 Formato do exame
 {q} questões, {m} minutos
 Anotar minha nota
 {a} de {b} temas seguros ou dominados
+Simulados: {n}
+
 # level
 Não iniciado
 Iniciado
@@ -128,6 +137,7 @@ Conhecido
 Seguro
 Dominado
 Conhecido: 70% certas. Seguro: 85% em pelo menos 5 respostas. Dominado: certo também em um simulado.
+
 # topic
 Vídeo
 Playlist
@@ -144,6 +154,8 @@ Aprendi este tema
 Aprendido
 Próximo tema
 Perguntar ao orientador
+Questões novas: {n} de {all}
+
 # q
 Conferir
 Certo
@@ -172,10 +184,11 @@ Série concluída
 {r} de {n} certas
 Outra série
 Texto
+Gráfico
+
 # bank
 Banco de questões
 {n} questões com explicação, escritas para este site.
-Curso
 Tema
 Todos os temas
 Mostrar
@@ -187,10 +200,11 @@ Nenhuma questão encontrada. Mude os filtros.
 Começar a série
 Bancos de questões em outros sites
 As questões do simulado aparecem aqui depois que você o fizer.
+Matéria
+
 # mock
 Simulados
 Com tempo, sem dicas e com análise por tema no final.
-Neste site
 Simulados oficiais
 Antes de começar
 O tempo não para, então procure um lugar tranquilo.
@@ -206,7 +220,32 @@ Encerrar a seção
 Encerrar esta seção? Não será possível voltar a ela.
 Sem resposta: {n}
 Continuar resolvendo
-Último resultado: {s}
+Exame completo
+Média dos seus últimos simulados ({k}): {n}%
+Comece por um fácil. Sua média vai aparecer aqui.
+Ainda não temos simulados próprios para este exame. Os oficiais estão abaixo.
+Não iniciados
+Em andamento
+Concluídos
+Tipo
+Ordenar por
+Número
+Dificuldade
+Mais recentes primeiro
+Piores resultados primeiro
+Simulado {n}
+seções: {n}
+Último resultado: {s}, {d}
+Ver a análise
+Fazer de novo
+Todas as matérias usam o mesmo cronômetro: {n} minutos. Você pode passar de uma para outra a qualquer momento.
+Este é um simulado fácil: quase só questões básicas.
+Este é um simulado médio: questões fáceis, médias e difíceis misturadas.
+Este é um simulado difícil: há mais questões difíceis que o normal.
+Nós mesmos escrevemos as questões no formato do exame. A nota oficial pode ser diferente.
+Terminar o simulado
+Terminar o simulado e ver o resultado?
+
 # results
 Resultados
 Todos os seus simulados, os nossos e os oficiais.
@@ -235,6 +274,17 @@ Praticar este tema
 Oficial
 Nosso simulado
 Primeiro {n}%, último {m}%
+O principal
+Onde você perdeu mais pontos
+O que já dá certo
+Sem resposta: {n}. Erros não tiram pontos, então marque sempre alguma coisa.
+Ótimo resultado. Faça o próximo simulado um nível acima.
+Trabalhe os temas acima por uma semana e depois faça outro simulado do mesmo nível.
+Não tenha pressa de fazer o próximo. Primeiro revise os temas acima e depois faça um fácil.
+Abra uma questão: dentro há uma explicação e duas perguntas curtas sobre a mesma ideia.
+Não há erros aqui.
+Mostrar todos os temas: {n}
+
 # adv
 Orientador
 Ele lê seus resultados e diz o que fazer em seguida.
@@ -254,13 +304,14 @@ Perguntar ao orientador
 Isto é uma IA. Ela vê seus cursos e resultados sem o seu nome, e pode errar.
 O que devo revisar antes do exame?
 Enviar
-O chat ainda não está conectado. A análise desta página funciona sem ele.
+O chat com IA está desligado agora. A análise desta página funciona sem ele.
 O orientador não respondeu. Tente de novo em um minuto.
 Muitas perguntas seguidas. Tente de novo em {n} min.
 Onde estou perdendo mais pontos?
 Faça um plano para sete dias
 Explique meu tema mais fraco de forma simples
 Limpar o chat
+
 # career
 Teste de profissão
 Duas partes curtas: como você gosta de pensar e trabalhar, e o que lhe interessa. Cerca de seis minutos.
@@ -278,9 +329,9 @@ Tipo {code}
 Seus interesses
 Profissões para conhecer
 Foram escolhidas pelos seus interesses. O tipo só muda a ordem.
-Exames que ajudam
 Fazer de novo
 Nós mesmos escrevemos as perguntas. Elas seguem duas ideias conhecidas: as preferências de Jung e os seis tipos de interesse de Holland. O teste não foi validado cientificamente.
+
 # lib
 Biblioteca
 {n} materiais: provas oficiais, vídeos, livros e prática.
@@ -292,12 +343,12 @@ Ferramentas
 Admissão
 Abre em outro site
 Grátis em parte
+Materiais para seus exames e sua admissão: {n}. Todos grátis.
+
 # acc
-Conta
 Seu progresso fica salvo neste aparelho. Entre para vê-lo no celular e no computador.
 Entrar com o Google
 O login ainda não está conectado. Seu progresso fica salvo neste aparelho.
-Você entrou como {name}
 Sair
 Progresso salvo na conta
 Salvando…
@@ -310,3 +361,141 @@ Apagar meus dados
 Apagar todo o progresso? Não será possível recuperar.
 Dados apagados
 Guardamos seus cursos, respostas e resultados. Não vendemos dados nem mostramos anúncios.
+
+# set
+Tudo muda na hora. Não é preciso salvar nada.
+Aparência
+Estudo
+Privacidade
+Perfil
+O site e as respostas do orientador
+Brilho
+À noite, você pode escurecer a página.
+Tamanho do texto
+Pequeno
+Normal
+Grande
+Muito grande
+Neve e luzes
+O inverno aqui vai de dezembro a fevereiro. Nos simulados nunca neva.
+No inverno
+Sim
+Não
+Menos movimento
+Sem voo e sem neve caindo.
+Idioma do ЕНТ (ҰБТ)
+Temas, questões e simulados
+Igual ao site
+Data do exame
+Sua conta guarda seu e-mail, nome, série, exames, respostas e resultados. Os outros estudantes não veem isso. O dono do site recebe um e-mail sobre o seu cadastro.
+Seu nome, série, exames, respostas e resultados ficam só neste navegador.
+Quando você aperta um botão de IA, seus resultados e a pergunta vão para um serviço de IA sem seu nome e e-mail.
+Os vídeos vêm do YouTube, que tem regras próprias de privacidade.
+Usar a IA
+Desligada, nada é enviado ao serviço de IA.
+Cópia dos meus dados
+Salve em um arquivo ou leve para outro aparelho.
+Excluir minha conta
+Exames, respostas e resultados somem para sempre.
+Excluir
+Mostrar o guia de novo
+Voltar à aparência normal
+
+# join
+Primeiro, vamos nos conhecer
+Vamos enviar um código de seis dígitos para o seu e-mail. Depois disso, seu progresso abre em qualquer aparelho.
+Seu e-mail
+Concordo que o site guarde meu e-mail, série e resultados, e que o dono receba um e-mail sobre o meu cadastro. Se eu tiver menos de 13 anos, estou me cadastrando com um responsável.
+Receber o código
+Enviando…
+Muitos e-mails seguidos. Espere alguns minutos e tente de novo.
+O e-mail não foi enviado. Confira o endereço e tente de novo.
+Digite o código do e-mail
+Enviamos para {email}. Se não chegou, veja no Spam.
+Código
+Confirmar
+O código está errado ou venceu. Confira ou peça um novo.
+Enviar de novo
+Enviar de novo em {n} s
+Outro endereço
+Um pouco sobre você
+Com isso escolhemos conselhos para a sua idade.
+Com isso escolhemos conselhos para a sua idade. O acesso por e-mail ainda não está ligado, então tudo fica neste aparelho.
+Seu nome (opcional)
+Série na escola
+Já terminei a escola
+Você já sabe qual é o seu objetivo?
+Se não, faça primeiro o teste de profissão. Leva uns seis minutos e termina com um conselho simples: o que buscar, por onde começar e quais exames fazer primeiro.
+Você já fez o teste de profissão. Veja o resultado ou continue o voo.
+Fazer o teste de profissão
+Ver meu resultado
+Sei meu objetivo, vamos voar
+
+# tour
+Só os seus exames
+Escolha até cinco. Cada um tem sua própria janela com temas, questões, simulados e materiais. Os outros exames não atrapalham.
+Um tema depois do outro
+Cada tema tem um vídeo, um resumo curto e prática. A página de estudo sempre mostra o próximo passo.
+Resolva quanto quiser
+No banco de questões, escolha um tema, uma dificuldade e quantas questões quer. Todas têm explicação.
+Teste-se com simulados
+Há fáceis, médios e difíceis. Comece por um fácil. No fim você vê uma análise e perguntas curtas sobre seus erros.
+Não ficou claro? Pergunte
+O orientador olha seus resultados e diz o que reforçar. Ele também explica com palavras mais simples qualquer questão de um simulado.
+Deixe o site do seu jeito
+Idioma, brilho, tamanho do texto, neve e privacidade ficam nas configurações. Este guia também.
+Pular
+Entendi
+
+# my
+Este exame não está entre as suas direções
+Dias até o exame: {n}
+Matérias
+Temas dominados: {a} de {b}
+Todos os simulados
+Materiais para este exame
+Suas duas matérias específicas
+Matérias que você vai fazer
+
+# ai
+Explicação da IA
+Explicar mais fácil
+Análise detalhada com IA
+Explicar meu resultado com IA
+Perguntar sobre isto
+Pensando…
+A IA está ocupada ou o limite grátis acabou por enquanto. Todo o resto da página funciona. Tente mais tarde.
+
+# mini
+Veja se ficou claro
+Perguntas curtas sobre a mesma ideia
+Tudo certo. Você entendeu a ideia.
+Ainda não está totalmente claro. Leia a explicação de novo ou abra o tema.
+
+# path
+O que fazer agora
+O que mais atrai você: {a}; {b}. Por isso vale a pena olhar estas profissões: {jobs}.
+Você tem bastante tempo, então comece com pouco.
+Dedique 20 minutos por dia ao inglês: assista, leia, repita em voz alta. Quase toda universidade no exterior pede.
+Não fique para trás na matemática da escola. A maioria dos exames se apoia nela.
+Experimente um clube ou um pequeno projeto de que você goste. Você vai ver se o interesse é real, e isso ajuda na candidatura depois.
+Comece com um exame, não com cinco. Dez questões por dia bastam.
+Os exames estão perto, então comece pelo que as universidades pedem.
+Abra os sites de três universidades e anote quais exames e notas elas querem.
+Faça um simulado de cada exame. Você vai ver quanto falta para o objetivo.
+Coloque as datas dos exames nas configurações e deixe pelo menos dois meses para cada um.
+Trabalhe os temas fracos toda semana e faça um simulado completo a cada duas semanas.
+A escola ficou para trás, então conte o tempo a partir do fim das inscrições.
+Descubra os prazos de candidatura. Se já passaram, planeje para a próxima entrada.
+Inscreva-se primeiro no exame de idioma: as vagas acabam e o resultado demora.
+Faça um simulado, encontre seus três temas mais fracos e trabalhe neles por duas semanas.
+Junte os documentos ao mesmo tempo: certificado escolar, traduções, cartas.
+Quais exames fazer primeiro
+Começar agora
+Depois
+Mais tarde, na 10ª e 11ª séries
+Mostra que você consegue estudar nesse idioma.
+As universidades costumam pedir. Veja a página da sua.
+O principal exame para as universidades do Cazaquistão.
+Mostra que você vai bem em uma matéria próxima dos seus interesses.
+Continuar o voo

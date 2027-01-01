@@ -5,18 +5,18 @@ import { useT } from './I18n'
 import { Rich } from './Rich'
 
 /** Writing and speaking tasks. A person cannot be graded by a formula, so the student compares with a model and a checklist. */
-export function OpenTask({ q, lang, onDone }: { q: Question & { k: 'open' }; lang: string; onDone: (share: number) => void }) {
+export function OpenTask({ q, lang, onDone, onText, exam }: { q: Question & { k: 'open' }; lang: string; onDone: (share: number) => void; onText?: (text: string) => void; exam?: boolean }) {
   const { t } = useT()
   const [text, setText] = useState('')
   const [model, setModel] = useState(false)
   const [ok, setOk] = useState<number[]>([])
   useEffect(() => { try { setText(localStorage.getItem(`draft:${q.id}`) ?? '') } catch { /* private mode */ } }, [q.id])
-  const save = (v: string) => { setText(v); try { localStorage.setItem(`draft:${q.id}`, v) } catch { /* private mode */ } }
+  const save = (v: string) => { setText(v); onText?.(v); try { localStorage.setItem(`draft:${q.id}`, v) } catch { /* private mode */ } }
   return (
     <div className="stack">
       <label className="field"><span>{t('q.write')}</span><textarea className="input" lang={lang} rows={9} value={text} onChange={(e) => save(e.target.value)} /></label>
       <div className="between"><span className="small muted num">{t('q.words', { n: text.trim() ? text.trim().split(/\s+/).length : 0 })}</span>
-        <button type="button" className="btn line" aria-expanded={model} onClick={() => setModel(true)} disabled={model}>{t('q.model')}</button></div>
+        {!exam && <button type="button" className="btn line" aria-expanded={model} onClick={() => setModel(true)} disabled={model}>{t('q.model')}</button>}</div>
       {model && <>
         <div className="passage" lang={lang} dir="ltr"><Rich text={q.e} /></div>
         <fieldset className="opts"><legend className="legend" style={{ marginBottom: '0.6rem' }}>{t('q.selfCheck')}</legend>

@@ -1,4 +1,4 @@
-import { byId, topicsOf, type TopicRef } from './catalog'
+import { byId, topicsOf, type Exams, type TopicRef } from './catalog'
 import type { Exam } from './types'
 import type { Progress, TopicStat } from './store'
 
@@ -24,10 +24,10 @@ export function courseProgress(e: Exam, p: Progress) {
 }
 
 export type Weak = { exam: Exam; topic: TopicRef; acc: number; n: number }
-export function weakTopics(p: Progress, limit = 6): Weak[] {
+export function weakTopics(p: Progress, limit = 6, ex: Exams = byId): Weak[] {
   const out: Weak[] = []
   for (const id of p.courses) {
-    const e = byId[id]
+    const e = ex[id]
     if (!e?.deep) continue
     for (const t of topicsOf(e)) {
       const s = p.stats[id]?.[t.id]

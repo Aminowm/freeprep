@@ -1,10 +1,12 @@
 'use client'
 import { useId } from 'react'
 import type { Answer, Question, Passage } from '@/lib/types'
+import { keyText } from '@/lib/answers'
 import { isRight, points } from '@/lib/grade'
 import { useT } from './I18n'
 import { Rich, inline } from './Rich'
 import { Audio } from './Audio'
+import { GraphView } from './Graph'
 import { Icon } from './Icons'
 
 const KEYS = 'ABCDEFGHIJ'
@@ -19,19 +21,10 @@ export function PassageView({ p, lang, exam }: { p: Passage; lang: string; exam?
   )
 }
 
-export function answerText(q: Question, a: Answer | undefined): string {
-  if (a === null || a === undefined || a === '') return ''
-  if (q.k === 'mc') return q.c[a as number] ?? ''
-  if (q.k === 'multi') return (a as number[]).map((i) => q.c[i]).join('; ')
-  if (q.k === 'match') return q.l.map((l, i) => `${l}: ${q.c[(a as number[])[i]] ?? '?'}`).join('; ')
-  return String(a)
-}
-export const keyText = (q: Question) => (q.k === 'mc' || q.k === 'multi' || q.k === 'match' ? answerText(q, q.a) : q.k === 'open' ? '' : q.a[0])
-
 export function QuestionView({ q, lang, value, onChange, shown }: { q: Question; lang: string; value: Answer | undefined; onChange: (a: Answer) => void; shown?: boolean }) {
   const { t } = useT()
   const id = useId()
-  const stem = <div className="stem" id={id} lang={lang}><Rich text={q.s} /></div>
+  const stem = <div className="stack"><div className="stem" id={id} lang={lang}><Rich text={q.s} /></div>{q.g && <GraphView g={q.g} label={t('q.graph')} />}</div>
   if (q.k === 'mc' || q.k === 'multi') {
     const multi = q.k === 'multi'
     const sel = multi ? ((value as number[]) ?? []) : []

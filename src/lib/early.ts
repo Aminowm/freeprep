@@ -1,0 +1,2 @@
+/** Runs before the first paint, so a dark page does not flash white and the text does not jump. */
+export const early = `try{var u=(JSON.parse(localStorage.getItem('freeprep-ui'))||{}).state||{},h=document.documentElement,t=u.theme||localStorage.getItem('theme');if(t&&t!='auto')h.dataset.theme=t;if(u.size&&u.size!=100)h.style.fontSize=u.size+'%';if(u.calm)h.dataset.calm='';if(u.bright<100)h.style.setProperty('--dim',(100-u.bright)/100)}catch(e){}`

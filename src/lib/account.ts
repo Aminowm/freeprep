@@ -6,16 +6,33 @@ import { emptyProgress, mergeProgress, snapshot, useStore, type Progress } from 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL
 const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
 export const accountsOn = Boolean(url && key)
+/** The Google button needs its own setup in Supabase, so it has its own switch. */
+export const googleOn = accountsOn && process.env.NEXT_PUBLIC_GOOGLE_LOGIN === '1'
 
-type Account = { user: User | null; state: 'off' | 'idle' | 'saving' | 'saved' | 'error' }
-export const useAccount = create<Account>(() => ({ user: null, state: accountsOn ? 'idle' : 'off' }))
+type Account = { user: User | null; state: 'off' | 'idle' | 'saving' | 'saved' | 'error'; /** True once it is known whether somebody is signed in. */ checked: boolean }
+export const useAccount = create<Account>(() => ({ user: null, state: accountsOn ? 'idle' : 'off', checked: !accountsOn }))
 
 let client: Promise<SupabaseClient> | null = null
 const supabase = () => (client ??= import('@supabase/supabase-js').then((m) => m.createClient(url!, key!)))
 
 export async function signIn(lang: string) {
   const s = await supabase()
-  return s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${location.origin}/${lang}/account` } })
+  return s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${location.origin}/${lang}?join` } })
+}
+/** Sends a six-digit code. A new address gets an account, a known one just signs in. */
+export async function sendCode(email: string) {
+  const { error } = await (await supabase()).auth.signInWithOtp({ email, options: { shouldCreateUser: true } })
+  return error ? (error.status === 429 ? 'limit' : 'error') : null
+}
+export async function checkCode(email: string, token: string) {
+  const { data, error } = await (await supabase()).auth.verifyOtp({ email, token, type: 'email' })
+  return error || !data.user ? 'bad' : null
+}
+/** Tells the owner of the site about a new student. The server checks the session and does it once per account. */
+export async function announce(lang: string) {
+  if (!accountsOn) return
+  const { data } = await (await supabase()).auth.getSession()
+  if (data.session) await fetch('/api/joined', { method: 'POST', headers: { authorization: `Bearer ${data.session.access_token}`, 'content-type': 'application/json' }, body: JSON.stringify({ lang, grade: useStore.getState().profile?.grade ?? null }) }).catch(() => {})
 }
 /** The progress stays in the account. The copy in this browser goes, so the next person here starts clean. */
 export async function signOut() {
@@ -92,7 +109,7 @@ export function startSync() {
     const { data } = s.auth.onAuthStateChange((_e, session) => {
       const user = session?.user ?? null
       const before = useAccount.getState().user
-      useAccount.setState({ user })
+      useAccount.setState({ user, checked: true })
       if (user && user.id !== before?.id) { ready = false; setTimeout(() => void sync(), 0) }
       if (!user) { ready = false; clearTimeout(timer); useAccount.setState({ state: 'idle' }) }
     })
@@ -101,8 +118,13 @@ export function startSync() {
   return () => { clearTimeout(timer); window.removeEventListener('online', later); stopStore(); stopAuth() }
 }
 
-/** Removes the saved copy from the account. The local copy is cleared by the page. */
+/** Deletes the account with everything in it. The local copy is cleared by the page. */
 export async function wipeAccount() {
-  const { user } = useAccount.getState()
-  if (user) await (await supabase()).from('user_state').delete().eq('user_id', user.id)
+  if (!useAccount.getState().user) return true
+  const s = await supabase()
+  const { error } = await s.rpc('delete_me')
+  if (error) return false
+  await s.auth.signOut({ scope: 'local' })
+  localStorage.removeItem(OWNER)
+  return true
 }

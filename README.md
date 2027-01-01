@@ -36,24 +36,47 @@ npm run dev
 
 После этого каждый push в основную ветку обновляет сайт.
 
-### 2. Аккаунты: Supabase и вход через Google
+### 2. Аккаунты: вход по почте и коду
 
-1. Создайте проект на [supabase.com](https://supabase.com).
+Пока этот шаг не сделан, сайт работает без входа: имя, экзамены и результаты хранятся в браузере ученика.
+
+1. Создайте проект на [supabase.com](https://supabase.com). Хватит бесплатного плана.
 2. Откройте SQL Editor, вставьте содержимое `supabase/schema.sql` и нажмите Run.
-3. В [Google Cloud Console](https://console.cloud.google.com/apis/credentials) создайте OAuth client ID типа Web application. В поле Authorized redirect URIs укажите `https://ВАШ-ПРОЕКТ.supabase.co/auth/v1/callback`.
-4. В Supabase откройте Authentication, Sign In / Providers, Google. Включите его и вставьте Client ID и Client Secret.
-5. Там же в URL Configuration укажите адрес сайта в Site URL и добавьте `https://ВАШ-САЙТ/**` в Redirect URLs.
-6. В Vercel откройте Settings, Environment Variables и добавьте `NEXT_PUBLIC_SUPABASE_URL` и `NEXT_PUBLIC_SUPABASE_ANON_KEY` (подойдёт publishable или anon key). Запустите Redeploy.
+3. Создайте пароль приложения для почты, с которой будут уходить письма. В Gmail: [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords) (нужна двухэтапная проверка).
+4. В Supabase откройте Authentication, Emails, SMTP Settings и включите свой SMTP: Host `smtp.gmail.com`, Port `465`, Username и Sender email это ваша почта, Password это пароль приложения. Без этого Supabase шлёт только 2 письма в час и только участникам команды.
+5. Там же в Templates откройте шаблоны **Magic link or OTP** и **Confirm sign up** и вставьте в оба вот такой текст:
+
+   ```html
+   <h2>FreePrep</h2>
+   <p>Код для входа: <b>{{ .Token }}</b></p>
+   <p>Если вы не входили на сайт, просто удалите это письмо.</p>
+   ```
+
+6. В Authentication, URL Configuration укажите адрес сайта в Site URL.
+7. В Vercel откройте Settings, Environment Variables и добавьте переменные из таблицы. Потом запустите Redeploy.
+
+| Переменная | Что в ней |
+| --- | --- |
+| `NEXT_PUBLIC_SUPABASE_URL` | Project URL из настроек Supabase |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | publishable или anon key оттуда же |
+| `OWNER_EMAIL` | куда присылать письма о новых учениках |
+| `MAIL_USER` | почта, с которой уходят эти письма |
+| `MAIL_PASS` | пароль приложения от неё |
+
+Письмо владельцу приходит один раз на каждого нового ученика: почта, класс и язык сайта. Ученик соглашается с этим при регистрации.
 
 Ключ `service_role` (secret) сайту не нужен. Не добавляйте его.
 
-### 3. Чат советника
+Кнопка «Войти через Google» по желанию: включите Google в Supabase (Authentication, Sign In / Providers) и добавьте в Vercel `NEXT_PUBLIC_GOOGLE_LOGIN=1`.
 
-1. Создайте ключ на [platform.claude.com](https://platform.claude.com) и сразу поставьте месячный лимит расходов.
-2. Добавьте его в Vercel как `ANTHROPIC_API_KEY` и запустите Redeploy.
-3. Модель можно сменить переменной `ADVISOR_MODEL`. По умолчанию стоит `claude-opus-5-6`, дешевле всего `claude-haiku-5-5`.
+### 3. ИИ
 
-Чат платный для владельца сайта. Один посетитель может отправить 15 сообщений за 10 минут, но счётчик живёт в памяти сервера, поэтому лимит расходов в консоли обязателен.
+ИИ отвечает в чате советника, разбирает пробники и отдельные задания, объясняет результат теста на профессию. Сайт берёт первый доступный способ:
+
+1. **Бесплатно, через Vercel AI Gateway.** Ключ не нужен: сайт на Vercel подключается сам. Vercel даёт команде 5 долларов в месяц на модели. Когда они кончаются, кнопки пишут, что ИИ занят, а встроенный разбор продолжает работать. Если купить кредиты, бесплатная сумма пропадает.
+2. **Со своим ключом.** Создайте ключ на [platform.claude.com](https://platform.claude.com), сразу поставьте месячный лимит расходов и добавьте ключ в Vercel как `ANTHROPIC_API_KEY`. Модель меняет `ADVISOR_MODEL`, дешевле всего `claude-haiku-5-5`.
+
+Один посетитель может отправить 20 запросов за 10 минут. Имя и почта в ИИ не уходят.
 
 Gemini сюда не подключён намеренно: условия Gemini API запрещают сервисы, которыми могут пользоваться люди младше 18 лет.
 

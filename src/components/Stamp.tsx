@@ -1,10 +1,9 @@
 'use client'
-import type { Exam } from '@/lib/types'
 import { stampColor } from '@/lib/colors'
 import { Glyph } from './Icons'
 
 /** A course as a postage stamp. The value in the corner is mastery in percent, like the price on a real stamp. */
-export function Stamp({ exam, value, mark, width = '7.5rem' }: { exam: Exam; value?: number; mark?: string; width?: string }) {
+export function Stamp({ exam, value, mark, width = '7.5rem' }: { exam: { track: string; glyph: string; short: string; lang: string }; value?: number; mark?: string; width?: string }) {
   return (
     <span className="stamp" style={{ width, ['--c' as string]: stampColor(exam) }}>
       <span className="stamp-paper">

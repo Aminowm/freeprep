@@ -1,6 +1,7 @@
 // Checks the built data: node scripts/check.mjs
 // Every question has a possible answer, a real topic and an explanation; every translation has every string.
 import fs from 'node:fs'
+import katex from 'katex'
 
 const read = (p) => JSON.parse(fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'))
 const exists = (p) => fs.existsSync(new URL(`../${p}`, import.meta.url))
@@ -24,28 +25,46 @@ for (const e of exams) {
     }
   }
   if (!e.deep) continue
-  const { items, passages, mock } = read(`public/data/q/${e.id}.json`)
   const notes = read(`public/data/notes/${e.id}.json`)
-  const mine = new Map(items.map((q) => [q.id, q]))
-  need(mine.size === items.length, `${e.id}: two questions share an id`)
   for (const t of topics) need(notes[t], `${e.id} ${t}: no notes`)
-  for (const q of items) {
-    questions++
-    const at = `${q.id}:`
-    const inside = (n, list) => Number.isInteger(n) && n >= 0 && n < list.length
-    need(topics.has(q.t), `${at} unknown topic ${q.t}`)
-    need(q.s && q.e, `${at} no text or explanation`)
-    need([1, 2, 3].includes(q.d), `${at} bad difficulty`)
-    need(!q.p || passages[q.p], `${at} passage ${q.p} is missing`)
-    if (q.c) need(new Set(q.c).size === q.c.length, `${at} two choices are the same`)
-    if (q.k === 'mc') need(inside(q.a, q.c), `${at} answer is not among the choices`)
-    else if (q.k === 'multi') need(q.a.length && q.a.every((a) => inside(a, q.c)), `${at} answers are not among the choices`)
-    else if (q.k === 'match') need(q.a.length === q.l.length && q.a.every((a) => inside(a, q.c)), `${at} pairs do not fit`)
-    else need(q.a.length && q.a.every(Boolean), `${at} no answer`)
+  for (const tail of e.kk && exists(`public/data/q/${e.id}/1.1.kk.json`) ? ['.json', '.kk.json'] : ['.json']) {
+    const seen = new Set()
+    for (const t of topics) {
+      const { items, passages } = read(`public/data/q/${e.id}/${t}${tail}`)
+      for (const q of items) question(q, `${e.id}${tail} ${q.id}`, topics, passages, seen)
+    }
+    for (let n = 1; n <= e.levels.length; n++) {
+      const { d, parts, passages } = read(`public/data/mock/${e.id}/${n}${tail}`)
+      const own = new Set()
+      need(d === e.levels[n - 1] && parts.length === e.parts.length, `${e.id} mock ${n}: does not match the catalog`)
+      parts.forEach((p, i) => {
+        need(p.items.length === e.parts[i].n && p.minutes === e.parts[i].minutes, `${e.id} mock ${n}: part ${i + 1} does not match the catalog`)
+        for (const q of p.items) question(q, `${e.id}${tail} mock ${n} ${q.id}`, topics, passages, own)
+      })
+    }
   }
-  for (const m of mock) {
-    need(new Set(m.ids).size === m.ids.length, `${e.id}: a question repeats in ${m.title}`)
-    for (const id of m.ids) need(mine.get(id)?.m, `${e.id}: ${id} in ${m.title} is missing or not kept for the mock`)
+}
+
+function question(q, at, topics, passages, seen) {
+  questions++
+  const inside = (n, list) => Number.isInteger(n) && n >= 0 && n < list.length
+  need(!seen.has(q.id), `${at}: two questions share an id`)
+  seen.add(q.id)
+  need(topics.has(q.t), `${at}: unknown topic ${q.t}`)
+  need(q.s && q.e, `${at}: no text or explanation`)
+  need([1, 2, 3].includes(q.d), `${at}: bad difficulty`)
+  need(!q.p || passages[q.p], `${at}: passage ${q.p} is missing`)
+  if (q.c) need(new Set(q.c).size === q.c.length, `${at}: two choices are the same`)
+  if (q.k === 'mc') need(inside(q.a, q.c), `${at}: answer is not among the choices`)
+  else if (q.k === 'multi') need(q.a.length && q.a.every((a) => inside(a, q.c)), `${at}: answers are not among the choices`)
+  else if (q.k === 'match') need(q.a.length === q.l.length && q.a.every((a) => inside(a, q.c)), `${at}: pairs do not fit`)
+  else need(q.a.length && q.a.every(Boolean), `${at}: no answer`)
+  for (const text of [q.s, q.e, ...(q.c ?? []), ...(q.l ?? [])]) {
+    const bits = text.replace(/\\\$/g, '').split('$')
+    need(bits.length % 2, `${at}: a formula is not closed: ${text}`)
+    for (let i = 1; i < bits.length; i += 2) {
+      try { katex.renderToString(bits[i].replace(/\\([tc])g\b/g, '\\tan').replace(/\\arc(c?)tg\b/g, '\\arctan'), { throwOnError: true, strict: false }) } catch (x) { need(false, `${at}: ${x.message}`) }
+    }
   }
 }
 

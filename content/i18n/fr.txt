@@ -1,22 +1,8 @@
 # common
 Préparation gratuite aux examens qui mènent à l’étranger
-Étudier
-Cours
-Banque de questions
-Examens blancs
-Résultats
-Conseiller
-Test métier
-Bibliothèque
-Compte
-Plus
-Menu principal
 Aller au contenu
 Langue
 Thème
-Comme l’appareil
-Clair
-Sombre
 Fermer
 Retour
 Suivant
@@ -38,6 +24,21 @@ Cette page n’existe pas
 L’adresse contient peut-être une erreur. Votre progression est conservée.
 Aller à la page d’étude
 FreePrep est un projet indépendant et gratuit. Il n’est pas lié aux organisateurs des examens. Les noms des examens appartiennent à leurs propriétaires.
+Étudier
+Cours
+Banque de questions
+Examens blancs
+Résultats
+Conseiller
+Test métier
+Bibliothèque
+Plus
+Menu principal
+Réglages
+Comme l’appareil
+Clair
+Sombre
+
 # home
 Votre lettre d’admission attend d’être envoyée
 Choisissez où vous voulez étudier, prenez cinq cours et commencez aujourd’hui. Gratuit, sans publicité, en dix langues.
@@ -50,10 +51,10 @@ Par exemple, KAIST
 Année d’entrée souhaitée
 Quels examens passerez-vous ?
 Chaque examen est une porte sur le chemin. Choisissez-en un ou plusieurs. Vous pourrez changer plus tard.
-Choisissez cinq cours
-Chaque cours est un timbre. Sans timbres, la lettre ne part pas.
+Choisissez jusqu’à cinq directions
+Chaque direction est un timbre. Sans timbre, la lettre ne part pas.
 {n} timbres sur 5
-Vous en avez déjà cinq. Retirez-en un pour en ajouter un autre.
+Vous en avez déjà cinq. Retirez-en une pour en ajouter une autre.
 Un petit contrôle en vol
 Six questions courtes tirées de vos cours. Elles montrent par où commencer. Il n’y a pas de note.
 Les cours choisis n’ont pas encore de questions sur ce site, vous pouvez donc continuer.
@@ -65,6 +66,7 @@ Commencer par ce thème
 Madame, Monsieur,
 Je souhaite étudier ici :
 Fait pour les élèves. Gratuit pour toujours, sans publicité.
+
 # dest
 États-Unis
 Chine
@@ -74,14 +76,14 @@ Kazakhstan
 Union européenne
 Japon
 Canada
+
 # learn
 Étudier
 Prochaine étape
 Il y a eu des erreurs ici. Reprenez ce thème encore une fois.
 Le prochain nouveau thème de ce cours.
 Faites des questions mélangées pour le maîtriser.
-Mes cinq cours
-Changer de cours
+Changer de directions
 Pas encore de cours
 Choisissez-en jusqu’à cinq. Ils vous attendront sur cette page.
 Choisir des cours
@@ -97,30 +99,37 @@ Indiquer la date de l’examen
 Répondez à quelques questions de vos cours, et les thèmes fragiles s’afficheront ici.
 Maîtrisé à {n} %
 Place libre
+Bonjour, {name}
+Mes directions
+
 # courses
-Cours
-Vos cinq cours sont en haut. Tous les autres sont en dessous, et vous pouvez changer à tout moment.
+Directions
+Les vôtres sont en haut, cinq au maximum. Tous les autres examens sont en dessous, et vous pouvez changer à tout moment.
 Chercher un examen ou un thème
 Cours complet
-Fiches, questions originales et examen blanc chronométré
+Fiches, questions originales et examens blancs chronométrés
 Thèmes et vidéos
 Plan des thèmes, vidéos et documents officiels
 Quel cours remplacer par « {name} » ?
 Aucun résultat. Essayez un mot plus court.
 Examens : {n}
+Aller étudier
+Vous ne savez pas quoi choisir ?
+
 # course
 Thèmes
 Documents officiels
 Les vrais sujets appartiennent à leurs auteurs, nous donnons donc des liens. Notez ensuite votre score, il comptera dans vos résultats.
 Ajouter à mes cours
 Dans mes cours
-Examen blanc
 {q} questions, {m} minutes, au format de l’examen.
 Passer l’examen blanc
 Format de l’examen
 {q} questions, {m} minutes
 Saisir mon score
 {a} thèmes sur {b} sûrs ou maîtrisés
+Examens blancs : {n}
+
 # level
 Pas commencé
 Commencé
@@ -128,6 +137,7 @@ Connu
 Sûr
 Maîtrisé
 Connu : 70 % de bonnes réponses. Sûr : 85 % sur au moins 5 réponses. Maîtrisé : juste aussi dans un examen blanc.
+
 # topic
 Vidéo
 Playlist
@@ -144,6 +154,8 @@ J’ai appris ce thème
 Appris
 Thème suivant
 Demander au conseiller
+Nouvelles questions : {n} sur {all}
+
 # q
 Vérifier
 Juste
@@ -172,10 +184,11 @@ Série terminée
 {r} bonnes réponses sur {n}
 Une autre série
 Texte
+Graphique
+
 # bank
 Banque de questions
 {n} questions expliquées, écrites pour ce site.
-Cours
 Thème
 Tous les thèmes
 Afficher
@@ -187,10 +200,11 @@ Aucune question ne correspond. Modifiez les filtres.
 Commencer la série
 Banques de questions sur d’autres sites
 Les questions de l’examen blanc s’affichent ici une fois que vous l’avez passé.
+Matière
+
 # mock
 Examens blancs
 Un chronomètre, aucun indice, et un bilan par thème à la fin.
-Sur ce site
 Examens blancs officiels
 Avant de commencer
 Le chronomètre ne s’arrête pas, installez-vous au calme.
@@ -206,7 +220,32 @@ Terminer la section
 Terminer cette section ? Vous ne pourrez pas y revenir.
 Sans réponse : {n}
 Continuer à répondre
-Dernier résultat : {s}
+Examen complet
+Moyenne de vos derniers examens blancs ({k}) : {n} %
+Commencez par un examen facile. Votre moyenne apparaîtra ici.
+Nous n’avons pas encore nos propres examens blancs pour cet examen. Les officiels sont plus bas.
+Pas commencés
+En cours
+Terminés
+Type
+Trier par
+Numéro
+Difficulté
+Les plus récents d’abord
+Les moins réussis d’abord
+Examen blanc {n}
+parties : {n}
+Dernier résultat : {s}, {d}
+Voir l’analyse
+Recommencer
+Toutes les matières partagent un seul chronomètre : {n} minutes. Vous pouvez passer d’une matière à l’autre à tout moment.
+C’est un examen facile : surtout des questions de base.
+C’est un examen moyen : questions faciles, moyennes et difficiles mélangées.
+C’est un examen difficile : plus de questions difficiles que d’habitude.
+Nous avons écrit ces questions nous-mêmes, au format de l’examen. Le score officiel peut être différent.
+Terminer l’examen blanc
+Terminer l’examen blanc et voir le résultat ?
+
 # results
 Résultats
 Tous vos examens blancs, les nôtres et les officiels.
@@ -235,6 +274,17 @@ Travailler ce thème
 Officiel
 Notre examen blanc
 Premier {n} %, dernier {m} %
+L’essentiel
+Où vous avez perdu le plus de points
+Ce que vous réussissez déjà
+Sans réponse : {n}. Les erreurs n’enlèvent pas de points, alors cochez toujours quelque chose.
+Très bon résultat. Prenez le prochain examen blanc un niveau plus haut.
+Travaillez une semaine sur les thèmes ci-dessus, puis faites un autre examen blanc du même niveau.
+Ne vous pressez pas de passer au suivant. Revoyez d’abord les thèmes ci-dessus, puis prenez un examen facile.
+Ouvrez une question : vous y trouverez une explication et deux questions courtes sur la même idée.
+Aucune erreur ici.
+Afficher tous les thèmes : {n}
+
 # adv
 Conseiller
 Il lit vos résultats et vous dit quoi faire ensuite.
@@ -254,13 +304,14 @@ Demander au conseiller
 C’est une IA. Elle voit vos cours et vos résultats sans votre nom, et elle peut se tromper.
 Que dois-je réviser avant l’examen ?
 Envoyer
-La discussion n’est pas encore connectée. L’analyse de cette page fonctionne sans elle.
+Le chat avec l’IA est désactivé pour le moment. L’analyse de cette page fonctionne sans lui.
 Le conseiller n’a pas répondu. Réessayez dans une minute.
 Trop de questions à la suite. Réessayez dans {n} min.
 Où est-ce que je perds le plus de points ?
 Fais un plan pour sept jours
 Explique simplement mon thème le plus faible
 Effacer la discussion
+
 # career
 Test métier
 Deux parties courtes : comment vous aimez penser et travailler, et ce qui vous intéresse. Environ six minutes.
@@ -278,9 +329,9 @@ Type {code}
 Vos intérêts
 Métiers à découvrir
 Ils sont choisis selon vos intérêts. Le type ne change que l’ordre.
-Examens utiles
 Refaire le test
 Nous avons écrit les questions nous-mêmes. Elles s’appuient sur deux idées connues : les préférences de Jung et les six types d’intérêts de Holland. Le test n’a pas été validé scientifiquement.
+
 # lib
 Bibliothèque
 {n} ressources : tests officiels, vidéos, manuels et exercices.
@@ -292,12 +343,12 @@ Outils
 Admission
 S’ouvre sur un autre site
 Gratuit en partie
+Ressources pour vos examens et votre admission : {n}. Toutes gratuites.
+
 # acc
-Compte
 Votre progression est enregistrée sur cet appareil. Connectez-vous pour la voir sur le téléphone et l’ordinateur.
 Se connecter avec Google
 La connexion n’est pas encore disponible. Votre progression est enregistrée sur cet appareil.
-Connexion : {name}
 Se déconnecter
 Progression enregistrée dans le compte
 Enregistrement…
@@ -310,3 +361,141 @@ Supprimer mes données
 Supprimer toute la progression ? Elle ne pourra pas être récupérée.
 Données supprimées
 Nous conservons vos cours, vos réponses et vos résultats. Nous ne vendons pas de données et n’affichons pas de publicité.
+
+# set
+Chaque changement s’applique tout de suite. Rien à enregistrer.
+Apparence
+Études
+Confidentialité
+Profil
+Le site et les réponses du conseiller
+Luminosité
+Le soir, vous pouvez assombrir la page.
+Taille du texte
+Petite
+Normale
+Grande
+Très grande
+Neige et guirlande
+L’hiver va de décembre à février. Il ne neige jamais pendant les examens blancs.
+En hiver
+Oui
+Non
+Moins de mouvement
+Sans vol ni neige qui tombe.
+Langue de l’ЕНТ (ҰБТ)
+Thèmes, questions et examens blancs
+Comme le site
+Date de l’examen
+Votre compte conserve votre e-mail, votre nom, votre classe, vos examens, vos réponses et vos résultats. Les autres élèves ne les voient pas. Le propriétaire du site reçoit un message à propos de votre inscription.
+Votre nom, votre classe, vos examens, vos réponses et vos résultats restent uniquement dans ce navigateur.
+Quand vous appuyez sur un bouton IA, vos résultats et la question partent vers un service d’IA sans votre nom ni votre e-mail.
+Les vidéos viennent de YouTube, qui a ses propres règles de confidentialité.
+Utiliser l’IA
+Si c’est désactivé, rien n’est envoyé au service d’IA.
+Copie de mes données
+Enregistrez-la dans un fichier ou transférez-la sur un autre appareil.
+Supprimer mon compte
+Les examens, les réponses et les résultats disparaissent pour toujours.
+Supprimer
+Revoir le guide
+Rétablir l’apparence habituelle
+
+# join
+Faisons d’abord connaissance
+Nous enverrons un code à six chiffres à votre adresse. Votre progression s’ouvrira ensuite sur n’importe quel appareil.
+Votre e-mail
+J’accepte que le site conserve mon e-mail, ma classe et mes résultats, et que son propriétaire reçoive un message à propos de mon inscription. Si j’ai moins de 13 ans, je m’inscris avec un parent.
+Recevoir le code
+Envoi…
+Trop de messages à la suite. Attendez quelques minutes et réessayez.
+Le message n’est pas parti. Vérifiez l’adresse et réessayez.
+Saisissez le code reçu
+Nous l’avons envoyé à {email}. S’il n’y a rien, regardez dans les spams.
+Code
+Confirmer
+Le code est faux ou trop ancien. Vérifiez-le ou demandez-en un nouveau.
+Renvoyer
+Renvoyer dans {n} s
+Une autre adresse
+Quelques mots sur vous
+Cela nous permet de choisir des conseils pour votre âge.
+Cela nous permet de choisir des conseils pour votre âge. La connexion par e-mail n’est pas encore activée, donc tout reste sur cet appareil.
+Votre nom (facultatif)
+Classe
+École terminée
+Connaissez-vous déjà votre but ?
+Sinon, passez d’abord le test d’orientation. Il dure environ six minutes et se termine par un conseil simple : que viser, par quoi commencer et quels examens passer en premier.
+Vous avez déjà passé le test d’orientation. Regardez le résultat ou continuez le vol.
+Passer le test d’orientation
+Voir mon résultat
+Je connais mon but, décollons
+
+# tour
+Seulement vos examens
+Choisissez-en jusqu’à cinq. Chacun a sa propre page : thèmes, questions, examens blancs et ressources. Les autres examens ne vous gêneront pas.
+Un thème après l’autre
+Chaque thème a une vidéo, une fiche courte et des exercices. La page d’étude montre toujours l’étape suivante.
+Entraînez-vous autant que vous voulez
+Dans la banque de questions, choisissez un thème, une difficulté et un nombre de questions. Chacune est expliquée.
+Testez-vous avec les examens blancs
+Il y en a des faciles, des moyens et des difficiles. Commencez par un facile. À la fin, vous verrez une analyse et des questions courtes sur vos erreurs.
+Quelque chose n’est pas clair ? Demandez
+Le conseiller regarde vos résultats et dit quoi travailler. Il peut aussi expliquer plus simplement n’importe quelle question d’un examen blanc.
+Adaptez le site à vos goûts
+La langue, la luminosité, la taille du texte, la neige et la confidentialité sont dans les réglages. Ce guide aussi.
+Passer
+Compris
+
+# my
+Cet examen ne fait pas partie de vos directions
+Jours avant l’examen : {n}
+Matières
+Thèmes maîtrisés : {a} sur {b}
+Tous les examens blancs
+Ressources pour cet examen
+Vos deux matières de spécialité
+Les matières que vous passez
+
+# ai
+Explication de l’IA
+Expliquer plus simplement
+Analyse détaillée avec l’IA
+Expliquer mon résultat avec l’IA
+Poser une question là-dessus
+Je réfléchis…
+L’IA est occupée ou sa limite gratuite est atteinte pour le moment. Tout le reste de la page fonctionne. Réessayez plus tard.
+
+# mini
+Vérifiez que c’est clair
+Questions courtes sur la même idée
+Tout est juste. Vous avez compris l’idée.
+Ce n’est pas encore tout à fait clair. Relisez l’explication ou ouvrez le thème.
+
+# path
+Que faire maintenant
+Ce qui vous attire le plus : {a} ; {b}. Ces métiers valent donc le coup d’œil : {jobs}.
+Vous avez beaucoup de temps, alors commencez petit.
+Consacrez 20 minutes par jour à l’anglais : regardez, lisez, répétez à voix haute. Presque toutes les universités étrangères le demandent.
+Ne prenez pas de retard en maths à l’école. La plupart des examens s’appuient dessus.
+Essayez un club ou un petit projet qui vous plaît. Vous verrez si l’intérêt est réel, et cela aidera plus tard pour votre candidature.
+Commencez par un examen, pas par cinq. Dix questions par jour suffisent.
+Les examens approchent, alors partez de ce que demandent les universités.
+Ouvrez les sites de trois universités et notez les examens et les scores qu’elles veulent.
+Faites un examen blanc pour chacun de vos examens. Vous verrez la distance jusqu’au but.
+Notez les dates d’examen dans les réglages et gardez au moins deux mois pour chacun.
+Travaillez vos thèmes faibles chaque semaine et faites un examen blanc complet toutes les deux semaines.
+L’école est finie, alors comptez à rebours depuis la fin des candidatures.
+Trouvez les dates limites de candidature. Si elles sont passées, préparez la prochaine rentrée.
+Inscrivez-vous d’abord à l’examen de langue : les places partent vite et les résultats prennent du temps.
+Faites un examen blanc, trouvez vos trois thèmes les plus faibles et travaillez-les deux semaines.
+Rassemblez les documents en parallèle : diplôme, traductions, lettres de recommandation.
+Quels examens passer en premier
+Commencer maintenant
+Ensuite
+Plus tard, en 10e et 11e année
+Il prouve que vous pouvez étudier dans cette langue.
+Les universités le demandent souvent. Vérifiez la page de la vôtre.
+L’examen principal pour les universités du Kazakhstan.
+Il montre que vous êtes fort dans une matière proche de vos intérêts.
+Continuer le vol

@@ -1,5 +1,5 @@
-import '@fontsource-variable/sofia-sans'
-import '@fontsource-variable/sofia-sans-extra-condensed'
+import '@fontsource-variable/nunito'
+import '@fontsource-variable/shantell-sans'
 import '../globals.css'
 import type { Metadata, Viewport } from 'next'
 import { notFound } from 'next/navigation'
@@ -7,6 +7,8 @@ import type { ReactNode } from 'react'
 import { LANGS, dirOf, getDict, isLang } from '@/i18n'
 import { I18n } from '@/components/I18n'
 import { Boot } from '@/components/Boot'
+import { Snow } from '@/components/Snow'
+import { early } from '@/lib/early'
 import { SITE } from '@/lib/site'
 
 type P = { params: Promise<{ lang: string }> }
@@ -27,16 +29,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   }
 }
 
-/** Sets the theme before the first paint, so a dark page does not flash white. */
-const theme = `try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}`
-
 export default async function Layout({ children, params }: P & { children: ReactNode }) {
   const { lang } = await params
   if (!isLang(lang)) notFound()
   return (
     <html lang={lang} dir={dirOf(lang)} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: theme }} /></head>
-      <body><I18n lang={lang} dict={await getDict(lang)}><Boot />{children}</I18n></body>
+      <head><script dangerouslySetInnerHTML={{ __html: early }} /></head>
+      <body><I18n lang={lang} dict={await getDict(lang)}><Boot /><Snow />{children}<div className="dim" aria-hidden="true" /></I18n></body>
     </html>
   )
 }

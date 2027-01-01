@@ -13,7 +13,25 @@ export type Exam = {
   deep?: boolean
   /** Practice questions per topic, mock questions excluded. */
   bank?: Record<string, number>
-  mock?: { title: string; minutes: number; n: number }[]
+  /** Difficulty of each mock. Mock 1 is the first number. */
+  levels?: (1 | 2 | 3)[]
+  /** Sections of a mock. They are the same in every mock of the course. */
+  parts?: { title: string; minutes: number; n: number }[]
+  /** Kazakh names, for the exam that is taken in Kazakh or Russian. */
+  kk?: { short: string; title: string; units: { name: string; topics: string[] }[] }
+}
+
+/** A drawing made from numbers: ranges, lines, hollow and solid points, short segments, bars, axis names. */
+export type Graph = {
+  x: [number, number]
+  y: [number, number]
+  l?: [number, number][][]
+  o?: [number, number][]
+  d?: [number, number][]
+  s?: [number, number, number, number][]
+  b?: [number | string, number][]
+  xl?: string
+  yl?: string
 }
 
 type Base = {
@@ -27,6 +45,9 @@ type Base = {
   /** Explanation in Russian, only where the course needs both. */
   er?: string
   p?: string
+  g?: Graph
+  /** Questions of one family train the same step. */
+  f?: string
   /** 1 if the question belongs to a mock. */
   m?: 1
 }
@@ -41,8 +62,8 @@ export type Passage = { title: string; text: string; audio?: [string, string][] 
 export type CourseData = {
   items: Question[]
   passages: Record<string, Passage>
-  mock: { title: string; minutes: number; ids: string[] }[]
 }
+export type MockData = { d: 1 | 2 | 3; parts: { title: string; minutes: number; items: Question[] }[]; passages: Record<string, Passage> }
 
 /** mc: index, num/text: string, multi: indexes, match: index per row, open: checked points. */
 export type Answer = number | string | number[] | null

@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'src/i18n'
-GROUPS = 'home dest learn courses course level topic q bank mock results adv career lib acc'.split()
+GROUPS = 'home dest learn courses course level topic q bank mock results adv career lib acc set join tour my ai mini path'.split()
 
 
 def group(key):

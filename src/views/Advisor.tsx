@@ -5,14 +5,17 @@ import { L, useT } from '@/components/I18n'
 import { Head } from '@/components/Shell'
 import { Icon } from '@/components/Icons'
 import { Rich } from '@/components/Rich'
+import { AiError, askAi, useAi, type Msg } from '@/lib/ai'
 import { analyse, brief, weekPlan } from '@/lib/advice'
-import { byId, topicName } from '@/lib/catalog'
+import { byId, dirIdOf, topicName } from '@/lib/catalog'
+import { useExams } from '@/lib/exams'
 import { snapshot, useStore } from '@/lib/store'
 
 export function Advisor() {
   const { t, n } = useT()
   const s = useStore()
-  const a = useMemo(() => analyse(s), [s])
+  const { ex } = useExams()
+  const a = useMemo(() => analyse(s, ex), [s, ex])
   const plan = weekPlan(a)
   return (
     <>
@@ -30,8 +33,8 @@ export function Advisor() {
           </div>
         </>}
         {plan.length > 0 && <div><h3 style={{ marginBottom: '0.6rem' }}>{t('adv.plan')}</h3><ol className="stack" style={{ listStyle: 'decimal', paddingInlineStart: '1.4rem', gap: '0.55rem', maxWidth: '68ch' }}>{plan.map((x, i) => {
-          const c = byId[x.course]
-          return <li key={i}><L style={{ color: 'inherit' }} href={x.topic ? `/course/${x.course}/${x.topic.id}` : `/mock/${x.course}`}>{x.kind === 'weak' ? t('adv.planWeak', { topic: x.topic!.name, n: x.n! }) : x.kind === 'new' ? t('adv.planNew', { topic: x.topic!.name }) : x.kind === 'mock' ? t('adv.planMock', { course: c.title, n: x.n! }) : t('adv.planFirstMock', { course: c.title })}</L></li>
+          const c = ex[x.course]
+          return <li key={i}><L style={{ color: 'inherit' }} href={x.topic ? `/course/${x.course}/${x.topic.id}` : `/mock?dir=${dirIdOf(x.course)}`}>{x.kind === 'weak' ? t('adv.planWeak', { topic: x.topic!.name, n: x.n! }) : x.kind === 'new' ? t('adv.planNew', { topic: x.topic!.name }) : x.kind === 'mock' ? t('adv.planMock', { course: c.title, n: x.n! }) : t('adv.planFirstMock', { course: c.title })}</L></li>
         })}</ol></div>}
         {a.courses.filter((c) => c.days && c.left > 0).map((c) => <p key={c.e.id} className="aside" style={{ maxWidth: '68ch' }}>{t('adv.pace', { course: c.e.title, d: c.days!, n: c.left, k: Math.max(1, Math.ceil(c.left / Math.max(1, c.days! / 7))) })}</p>)}
       </section>}
@@ -40,17 +43,16 @@ export function Advisor() {
   )
 }
 
-type Msg = { role: 'user' | 'assistant'; content: string }
 function Chat() {
   const { t, lang } = useT()
   const about = useSearchParams().get('about')
-  const [ready, setReady] = useState<boolean | null>(null)
+  const ready = useAi()
+  const { ex } = useExams()
   const [log, setLog] = useState<Msg[]>([])
   const [text, setText] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const end = useRef<HTMLDivElement>(null)
-  useEffect(() => { fetch('/api/advisor').then((r) => r.json()).then((x) => setReady(Boolean(x.on)), () => setReady(false)) }, [])
   useEffect(() => {
     if (!about) return
     const [c, topic] = about.split('/')
@@ -61,14 +63,10 @@ function Chat() {
     const next: Msg[] = [...log, { role: 'user', content: q.trim() }]
     setLog(next); setText(''); setError(''); setBusy(true)
     try {
-      const r = await fetch('/api/advisor', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang, brief: brief(snapshot()), messages: next.slice(-12) }) })
-      if (r.status === 429) { setError(t('adv.limit', { n: Math.max(1, Math.ceil(Number(r.headers.get('retry-after') ?? 60) / 60)) })); setLog(log); setText(q); return }
-      if (!r.ok || !r.body) throw new Error(String(r.status))
-      const reader = r.body.pipeThrough(new TextDecoderStream()).getReader()
-      let out = ''
-      for (;;) { const { done, value } = await reader.read(); if (done) break; out += value; setLog([...next, { role: 'assistant', content: out }]); end.current?.scrollIntoView({ block: 'nearest' }) }
-      if (!out.trim()) throw new Error('empty')
-    } catch { setError(t('adv.error')); setLog(log); setText(q) } finally { setBusy(false) }
+      await askAi({ mode: 'chat', lang, data: brief(snapshot(), ex), messages: next.slice(-12) }, (out) => { setLog([...next, { role: 'assistant', content: out }]); end.current?.scrollIntoView({ block: 'nearest' }) })
+    } catch (e) {
+      setError(e instanceof AiError && e.kind === 'limit' ? t('adv.limit', { n: e.minutes }) : t('adv.error')); setLog(log); setText(q)
+    } finally { setBusy(false) }
   }
   return (
     <section className="sect" aria-labelledby="chat">
