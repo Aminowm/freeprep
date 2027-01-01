@@ -111,8 +111,11 @@ def mocks(cid):
             have = lambda t, d: [x for x in c["plan"][t] if core.T[x][1] == d and (only is None or only(x))]
             # topics with the fewest levels choose first
             for t in sorted(ts, key=lambda t: sum(bool(have(t, d)) for d in (1, 2, 3))):
-                for d in sorted((1, 2, 3), key=lambda d: (want[d] <= 0, -want[d])):
-                    q = pick(have(t, d), t) if have(t, d) else None
+                order = [(d, have(t, d)) for d in sorted((1, 2, 3), key=lambda d: (want[d] <= 0, -want[d]))]
+                # another kind of question is better than the same kind twice in one mock
+                if c.get("fresh"): order = [(d, [x for x in xs if not used.get(x)]) for d, xs in order] + order
+                for d, xs in order:
+                    q = pick(xs, t) if xs else None
                     if q: want[d] -= 1; res.append(q); break
             return res
         for title, minutes, k, weights in c["parts"]:

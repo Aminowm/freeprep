@@ -96,6 +96,16 @@ RWW = {"1.1": 9.5, "1.2": 3, "1.3": 1.5, "2.1": 3.5, "2.2": 3.5, "2.3": 3, "2.4"
 # languages: 0 English, 1 Russian, 2 Kazakh. `old` is the hand-written bank that is kept next to the generated one.
 # A part of a mock: title, minutes, how many questions, {topic: weight}, extras.
 def w(plan, **k): return {t: k.get("u" + t.split(".")[0], 1) for t in plan}
+PHYM = {
+ "1.1": W("mx_xt mx_vdisp mx_a2v mx_a2x mx_rest mx_vx mx_avg p_vt_area p_v2 p_up"), "1.2": W("mx_rvec mx_vecdisp mx_dot mx_cross mx_relv p_vec_sum p_vec_comp"), "1.3": W("mx_pr_v mx_pr_sym mx_pr_comp mx_pr_ratio p_proj_h p_proj_ang p_proj_top p_proj_speed"),
+ "2.1": W("mx_Ft mx_Fvec mx_sym_at p_net2 p_two_blocks p_atwood p_fric_a p_fric_inc p_fric_static p_lift"), "2.2": W("mx_dr_vt mx_dr_a mx_dr_ratio mx_dr_eq mx_dr_exp mx_dr_idea"), "2.3": W("mx_ci_tot mx_ci_vt mx_ci_vert mx_ci_cone mx_ci_sym p_circ_ratio p_turn_mu p_bridge"), "2.4": W("mx_gr_in mx_gr_shell mx_gr_zero p_grav_ratio p_grav_g p_grav_h"),
+ "3.1": W("mx_w_int mx_w_v mx_w_vec mx_w_spr mx_w_ke e_work_graph e_wke"), "3.2": W("mx_u_f mx_u_eq mx_u_int mx_u_speed mx_u_graph mx_u_grav e_cons e_cons_spring e_loop"), "3.3": W("mx_p_t mx_p_const mx_p_vec mx_p_drag e_power e_eff"),
+ "4.1": W("mx_cm_pts mx_cm_xy mx_cm_rod mx_cm_v mx_cm_boat mx_cm_idea"), "4.2": W("mx_im_int mx_im_hit mx_im_vec mx_im_rocket k_imp k_bounce k_imp_graph"), "4.3": W("mx_co_sym mx_co_pend k_stick k_headon k_elastic k_swap k_2d k_recoil"),
+ "5.1": W("mx_to_cross mx_to_I mx_to_sym r_torque r_tnet r_alpha r_drop r_rodpiv r_cable"), "5.2": W("mx_in_rod mx_in_which mx_in_sys r_points r_shape r_iratio r_ifind"), "5.3": W("mx_pa_shape mx_pa_rod mx_pa_sym mx_pa_two r_axis"),
+ "6.1": W("r_rollv r_rollsplit r_rollh r_rolla r_race r_rollidea"), "6.2": W("mx_am_cross mx_am_dt mx_am_hit r_L r_Limp r_skater r_ldrop r_lchild r_lidea"), "6.3": W("mx_or_sym r_orbv r_kepler r_ellipse r_orbE r_orbidea r_orbnum"),
+ "7.1": W("mx_sh_ode mx_sh_v mx_sh_part mx_sh_U o_eq o_graph o_spring o_energy o_where"), "7.2": W("mx_pp_gen mx_pp_rod mx_pp_sym mx_pp_tors mx_pp_ratio"),
+}
+FRQM = [{"mx_f_rod": "5.2", "mx_f_drag": "2.2"}, {"mx_f_U": "3.2", "r_f_rep1": "1.1"}, {"mx_f_lab": "7.2", "r_f_lab2": "7.1", "r_f_lab3": "2.1"}, {"mx_f_qual": "6.2", "r_f_qual2": "4.3"}]
 def share(plan, *units):
     """The share of each unit in the exam, divided between its topics."""
     us = [t.split(".")[0] for t in plan]; return {t: units[int(t.split(".")[0]) - 1] / us.count(t.split(".")[0]) for t in plan}
@@ -106,6 +116,7 @@ COURSES = {
  "ent-math": dict(langs=[1, 2], plan=ENTM, old="ent_math", parts=[("Математика", 100, 40, w(ENTM))], ent=True),
  "ent-mathlit": dict(langs=[1, 2], plan=ENTL, old="ent_mathlit", parts=[("Математическая грамотность", 20, 10, w(ENTL))]),
  "ap-physics-1": dict(langs=[0], plan=PHY1, apart=True, parts=[("Section I, multiple choice", 80, 40, share(PHY1, 12, 20, 20, 12, 12, 6, 6, 12)), ("Section II, free response", 100, 4, None)], frq=PHYF),
+ "ap-physics-c-mechanics": dict(langs=[0], plan=PHYM, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHYM, 12.5, 22.5, 20, 15, 12.5, 12.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQM),
  "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
  "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 62, 29, w(CALC)), ("Section I, Part B (calculator allowed)", 38, 13, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
@@ -124,5 +135,5 @@ COURSES["ent-history-kz"] = dict(langs=[1, 2], plan=facts.PLAN, apart=True, part
 COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, parts=[("듣기 Listening", 40, 30, topik.mock_listening), ("읽기 Reading", 60, 40, topik.mock_reading)])
 # Courses that still have only the hand-written bank.
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_ent rw_words rw_gram rw_cards rw_evid")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ent rw_words rw_gram rw_cards rw_evid")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
