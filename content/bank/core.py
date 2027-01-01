@@ -150,8 +150,8 @@ def build(raw, lang, R, n=4):
         if v is not None and rv is not None and v <= 0 < rv and len(raw["w"]) and (u or raw.get("pos")): continue
         if any(same(s, o) for o in opts): continue
         opts.append(s); vals.append(v)
-    if len(opts) < n: return None
-    order = list(range(n)); nums = [float(v) if v is not None else numeric(s) for s, v in zip(opts, vals)]
+    if len(opts) < min(n, 4): return None   # with five choices asked for, four are enough
+    order = list(range(len(opts))); nums = [float(v) if v is not None else numeric(s) for s, v in zip(opts, vals)]
     if all(v is not None for v in nums): order.sort(key=lambda i: nums[i])
     elif not raw.get("keep"): R.shuffle(order)
     out = {**q, "c": [opts[i] for i in order], "a": order.index(0)}

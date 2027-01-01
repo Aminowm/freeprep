@@ -88,7 +88,7 @@ def old_bank(cid, c):
 
 def practice(a):
     cid, t = a; c = plan.COURSES[cid]
-    return cid, t, core.fill(cid, t, c["plan"][t], c.get("per", {}).get(t, PER_TOPIC), c["langs"], salt="p" + t if c.get("apart") else "p")
+    return cid, t, core.fill(cid, t, c["plan"][t], c.get("per", {}).get(t, PER_TOPIC), c["langs"], salt="p" + t if c.get("apart") else "p", n=c.get("n", 4))
 
 def spread(weights, n, R):
     """n topics, as close to the weights as possible."""
@@ -103,7 +103,7 @@ def mocks(cid):
         def pick(names, t):
             """A new question from one of the templates, the least used first."""
             for name in sorted(names, key=lambda x: (used.get(x, 0), R.random())):
-                got = core.fill(cid, t, [name], 1, lg, salt=f"m{n}.{used.get(name, 0)}", taken=taken)
+                got = core.fill(cid, t, [name], 1, lg, salt=f"m{n}.{used.get(name, 0)}", taken=taken, n=c.get("n", 4))
                 if got: used[name] = used.get(name, 0) + 1; got[0]["i"] = f"{used[name]}"; return got[0]
             return None
         def slots(k, weights, only=None):

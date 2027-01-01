@@ -114,6 +114,16 @@ PHY2 = {
  "5.1": W("g_mirror pz_otwo pz_orot pz_oimg pz_odeck"), "5.2": W("g_snell g_depth pz_rspd pz_rcrit pz_rslab pz_rbend pz_rdeck"), "5.3": W("g_lens g_image pz_lmirr pz_lmag pz_ldiv pz_lscr pz_ldeck"),
  "6.1": W("v_wave v_crest v_concept w_lam w_scale pw_wgraph pw_weq pw_wten pw_wint pw_wdeck"), "6.2": W("pw_dsrc pw_dspd pw_dwave pw_dlight pw_dcmp pw_ddeck"), "6.3": W("w_young w_path v_string pw_nbeat pw_npipe pw_nfilm pw_nsup pw_nyr pw_nsp pw_ndeck"), "6.4": W("w_grating w_order pw_fslit pw_fwid pw_frat pw_fline pw_fdeck"),
  "7.1": W("h_photon h_ein h_red h_stop h_graph h_what h_ratio h_power pw_hnum pw_hnph pw_hdeck"), "7.2": W("n_bohr n_level n_ion pw_blev pw_bdb pw_bhyd pw_bdeck"), "7.3": W("n_decay n_react n_half n_graph n_comp n_rays n_mass pw_xbind pw_xact pw_xdeck"), "7.4": W("pw_ggam pw_gtime pw_glen pw_gener pw_gadd pw_gdeck")}
+TMUA = {
+ "1.1": W("tm_discrange tm_always tm_minexp tm_expquad tm_logbase tm_remfac tm_intcount tm_symm tm_modcount tm_fshift tm_quadsq polyzero remainder expineq expeq2 logeq2 vieta"),
+ "1.2": W("tm_tele tm_geoap tm_infcond tm_infsq tm_period tm_sumnot tm_apmax tm_bincoef tm_sigma arith_sum geo_sum geo_inf sn_to_an arith_prop"),
+ "1.3": W("tm_trcount tm_trquad tm_trmax tm_trgiven tm_triarea tm_segment tm_trjoint lawcos lawsin pc_trig_count pc_trig_quad"),
+ "1.4": W("tm_tantri tm_incr tm_cubroots tm_selfint tm_areatwo tm_areacub tm_trap tm_optrect tm_fracpow tm_minfrac extrema maxseg tan_slope defint"),
+ "1.5": W("tm_transf tm_linepar tm_circdist tm_circaxes tm_circtouch tm_sinline tm_reflect tm_region tm_mindist tm_root line_circle circ_gen"),
+ "2.1": W("tl_neg tl_neg2 tl_neg3 tl_contra tl_truth tl_only tl_cards tl_quant tl_liars tl_boxes tl_andor"),
+ "2.2": W("tn_cond tn_int tn_geom tn_which tn_quad tn_three tn_words"),
+ "2.3": W("tr_line tr_why tr_sol tr_step"),
+ "2.4": W("tp_counter tp_poly tp_must tp_real tp_order tp_assume tp_remain tp_conj tp_method")}
 FRQ2 = [{"pq_gas": "1.4", "pq_rc": "3.3", "pq_beam": "4.2"}, {"pq_pv": "1.4", "pq_lev": "7.2", "pq_wave": "6.3"}, {"pq_snell": "5.2", "pq_emf": "3.2", "pq_rcl": "3.3"}, {"pq_rail": "4.3", "pq_cap": "2.4", "pq_slit": "6.3"}]
 def share(plan, *units):
     """The share of each unit in the exam, divided between its topics."""
@@ -131,6 +141,7 @@ COURSES = {
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
  "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 62, 29, w(CALC)), ("Section I, Part B (calculator allowed)", 38, 13, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
  "ap-precalculus": dict(langs=[0], plan=PREC, apart=True, parts=[("Section I, Part A (no calculator)", 65, 29, share(PREC, 35, 32, 33, 0)), ("Section I, Part B (calculator allowed)", 40, 13, share(PREC, 35, 32, 33, 0)), ("Section II, free response", 70, 4, None)], frq=FRQP),
+ "tmua": dict(langs=[0], plan=TMUA, apart=True, fresh=True, up=True, n=5, parts=[("Paper 1: Applications of Mathematical Knowledge (no calculator)", 75, 20, {t: 4 for t in TMUA if t[0] == "1"}), ("Paper 2: Mathematical Reasoning (no calculator)", 75, 20, {**{t: 7 / 5 for t in TMUA if t[0] == "1"}, "2.1": 3, "2.2": 4, "2.3": 3, "2.4": 3})]),
  "ap-statistics": dict(langs=[0], plan=STAT, apart=True, parts=[("Section I, multiple choice (calculator allowed)", 90, 42, share(STAT, 25, 20, 20, 17.5, 17.5)), ("Section II, free response (calculator allowed)", 90, 4, None)], frq=FRQS),
  "ap-calculus-bc": dict(langs=[0], plan=CALB, apart=True, parts=[("Section I, Part A (no calculator)", 62, 29, share(CALB, 5.5, 5.5, 5.5, 7.5, 9.5, 18.5, 7.5, 7.5, 11.5, 17.5)), ("Section I, Part B (calculator allowed)", 38, 13, share(CALB, 5.5, 5.5, 5.5, 7.5, 9.5, 18.5, 7.5, 7.5, 11.5, 17.5)), ("Section II, free response", 90, 6, None)], frq=FRQB),
 }
@@ -145,5 +156,5 @@ COURSES["ent-history-kz"] = dict(langs=[1, 2], plan=facts.PLAN, apart=True, part
 COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, parts=[("듣기 Listening", 40, 30, topik.mock_listening), ("읽기 Reading", 60, 40, topik.mock_reading)])
 # Courses that still have only the hand-written bank.
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent rw_words rw_gram rw_cards rw_evid")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent tmua tmua_r tmua_p rw_words rw_gram rw_cards rw_evid")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
