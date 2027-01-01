@@ -1,0 +1,336 @@
+# mock tests, section 3: two people discuss their studies
+@ s3-1 | Planning a survey | 1
+f: Hi, Ben. Have you got time to talk about our survey on reading habits?
+m: Sure. I've just come from the library. How many people do you think we should ask?
+f: I'd like to have two hundred.
+m: That would take weeks. Our tutor said that fifty would be enough, as long as they aren't all our friends.
+f: All right, let's do that. Where shall we find them? We can't just stand in front of the library, or we'll only meet people who read.
+m: That's a good point. What about the bus station? People have to wait there, so they'll be glad if something happens.
+f: Perfect. And when? I'm free in the mornings.
+m: In the morning everybody is in a hurry. I'd go on Saturday afternoon.
+f: Fine with me. Now, the questions. You've written fifteen, and I think that's too many.
+m: Yes, let's go through them. The first one is about age. We need that.
+f: Of course, but nobody likes to be asked at the beginning. Let's move it to the end.
+m: OK. The next one is about income.
+f: That's too personal. And what would we learn from it? I'd cut it.
+m: Agreed. What about the question on favourite books?
+f: I like it. It's easy, and it makes people talk. We don't have to change anything there.
+m: Then there's the one about e-books. “How do you feel about digital media?”
+f: Nobody will understand that. We should say it in simpler words.
+m: You're right. And the last one is about libraries. I thought it was fine.
+f: It is. Leave it as it is.
+m: Good. I'm only worried about one thing. Last year a group lost all their answers when a telephone broke.
+f: Then we'll write them down on paper. It's old-fashioned, but it's safe.
+M1 | How many people will they ask? | Fifty | Fifteen | A hundred | Two hundred | Our tutor said that fifty would be enough
+M2 | Why do they not want to ask people at the library? | They would meet only readers. | It is too noisy. | It is closed on Saturdays. | It is not allowed. | we'll only meet people who read
+M1 | When will they do the survey? | On Saturday afternoon | On weekday mornings | On Saturday morning | In the evening | I'd go on Saturday afternoon
+M2 | Why is the bus station a good place? | People there have time. | It is near the university. | It is warm inside. | Many students live there. | People have to wait there
+M2 | Why will they write the answers on paper? | They are afraid of losing them. | Their tutor asked for it. | It is faster. | They have no telephone. | It's old-fashioned, but it's safe
+O | What do they decide about each question? | They will keep it unchanged. | They will put it in another place. | They will remove it. | They will use easier words.
+P1 | The question about age | They will put it in another place. | Let's move it to the end
+P1 | The question about income | They will remove it. | I'd cut it
+P2 | The question about favourite books | They will keep it unchanged. | We don't have to change anything there
+P2 | The question about e-books | They will use easier words. | We should say it in simpler words
+P1 | The question about libraries | They will keep it unchanged. | Leave it as it is
+@ s3-2 | Talking about a history essay | 1
+m: Come in, Maria. I've read the first version of your essay about the old harbour.
+f: Thank you, Dr Hill. Is it very bad?
+m: Not at all. You've found a wonderful subject. What I liked best was the letters of the sailors that you quote. I had never seen them before.
+f: My grandmother had some of them in a box. That's how I got the idea.
+m: There's only one serious problem. You describe what happened year by year, but you don't say why it happened. An essay needs a question.
+f: I see. I was afraid to give my own opinion.
+m: You shouldn't be. Now, how long is it?
+f: Five thousand words. I know that it should be four.
+m: Then we have to shorten it. Let's look at the chapters. The introduction is clear. I wouldn't touch it.
+f: Good. And the chapter on the old ships?
+m: It's interesting, but it has nothing to do with your subject. Take it out.
+f: That hurts, but you're right. What about the chapter on trade?
+m: That's the heart of your essay, and it's too short. You need more examples there.
+f: I've got some. And the part about the workers' strike?
+m: There are a few wrong dates. Please check them again.
+f: I will. And the ending?
+m: You've only repeated the beginning. Write a new one, with an answer to your question.
+f: All right. When do you need the next version?
+m: Officially in two weeks, but I'm travelling then. If you send it to me by Friday, I can read it on the train.
+f: I'll try. Should I add pictures?
+m: Yes, but only a map. Readers won't know where all these places are.
+M2 | What did Dr Hill like most? | The sailors' letters | The pictures | The introduction | The style | What I liked best was the letters of the sailors
+M1 | How did Maria get the idea for her essay? | From papers in her family | From a book | From a visit to the harbour | From another student | My grandmother had some of them in a box
+M2 | What is the main weakness of the essay? | It does not explain causes. | It is written too quickly. | It contains too many opinions. | It has no introduction. | but you don't say why it happened
+M1 | When should Maria send the next version? | By Friday | In two weeks | Tomorrow | After the holidays | If you send it to me by Friday
+M2 | What should Maria add to help the readers? | A map | Photographs of ships | A list of names | A family tree | Yes, but only a map
+O | What should Maria do with each part? | Leave it as it is | Remove it | Make it longer | Correct mistakes | Write it again
+P1 | The introduction | Leave it as it is | I wouldn't touch it
+P1 | The chapter on old ships | Remove it | Take it out
+P1 | The chapter on trade | Make it longer | You need more examples there
+P2 | The part about the strike | Correct mistakes | Please check them again
+P2 | The ending | Write it again | Write a new one
+@ s3-3 | A project about food waste | 1
+f: So, Sam, how was your week in the canteen?
+m: Smelly. I weighed everything that the students threw away, for five days.
+f: And what did you find out?
+m: I'd thought that it would be mostly bread. But the largest part was vegetables. People take them because they want to be healthy, and then they leave them.
+f: That's funny. Did you talk to the cook?
+m: Yes. At first she wasn't very friendly. She thought that I wanted to criticise her. When I explained that I was only counting, she became really helpful.
+f: I've read a study from Sweden. They simply made the plates smaller, and there was a quarter less waste.
+m: I know that one. I'd like to try it here. But we can't buy new plates.
+f: We could ask for the small ones that are used for cakes.
+m: Brilliant. Shall we divide the rest of the work? There's quite a lot to do.
+f: OK. Somebody has to write to the director. You're good at letters.
+m: Fine, I'll do that. Could you draw the graphs? I always choose the wrong colours.
+f: Gladly. What about the interviews with students?
+m: Let's do them together. One asks, and the other writes.
+f: Good. And the photographs?
+m: My sister has a good camera, and she's promised to take them.
+f: Then there's only the poster left. I don't think that either of us can do it well.
+m: The print shop can make it. We'll just send them the text.
+f: And what will we do with the results? They shouldn't disappear in a drawer.
+m: The student newspaper wants an article. That's better than a talk, because everybody in the canteen will read it.
+M2 | What was thrown away most? | Vegetables | Bread | Cake | Meat | But the largest part was vegetables
+M2 | Why was the cook unfriendly at first? | She was afraid of criticism. | She had no time. | She did not like students. | She was ill. | She thought that I wanted to criticise her
+M1 | What did the study from Sweden show? | Smaller plates reduce waste. | Students prefer large plates. | Cake is rarely thrown away. | New plates are expensive. | They simply made the plates smaller
+M2 | Which plates do they want to use? | The plates for cakes | New plates | Paper plates | Their own plates | the small ones that are used for cakes
+M1 | How will they publish the results? | In the student newspaper | In a talk | On the radio | In a book | The student newspaper wants an article
+O | Who will do each task? | Sam | Sam's partner | Both of them | Somebody else
+P1 | The letter to the director | Sam | Fine, I'll do that
+P1 | The graphs | Sam's partner | Could you draw the graphs
+P1 | The interviews | Both of them | Let's do them together
+P2 | The photographs | Somebody else | she's promised to take them
+P2 | The poster | Somebody else | The print shop can make it
+@ s3-4 | Choosing courses for next year | 2
+m: Hello, Nina. You wanted some advice about your courses for the second year.
+f: Yes, Professor Grant. I have to choose by Wednesday, and I keep changing my mind.
+m: Let's begin with the first year. What did you enjoy?
+f: Statistics, to my own surprise. I'd been afraid of it. I'd expected to love the lectures on advertising, but they were the same every week.
+m: And what would you like to do after university?
+f: At school I wanted to be a journalist. Then I thought about teaching. Now I'd like to work for a charity, if possible one that deals with water.
+m: Then you need more than marketing. Have you thought about going abroad for a term?
+f: I'd love to. But my father isn't well at the moment, so I don't want to be far away. Perhaps in the third year.
+m: I understand. Let's look at the list, then. Here's Media Law.
+f: A friend told me that there's a lot to learn by heart.
+m: There is, and it won't help you much. What about Data Analysis?
+f: I've heard that the group is small and that you work with real companies.
+m: That's right. Places go fast, so put your name down today. Then there's Public Speaking.
+f: That sounds frightening.
+m: That's exactly why you should take it. Everybody is nervous at first.
+f: OK. And Economics of Development?
+m: It would be perfect for you, but the teacher is on leave next year. You'll have to wait.
+f: What a pity. And the last one, Digital Design?
+m: It's a good course, but it ends at ten in the evening, and your last bus leaves at nine.
+f: I see. Is there anything that I should do in the summer?
+m: Read less than you think, and get some experience. Even two weeks in the office of a charity would tell you whether you really like it.
+M2 | Which course did Nina enjoy against her expectations? | Statistics | Advertising | Journalism | Teaching | Statistics, to my own surprise
+M1 | What does Nina want to do now? | Work for a charity | Become a journalist | Teach | Study law | Now I'd like to work for a charity
+M2 | Why will Nina not go abroad next year? | Her father is ill. | It is too expensive. | She has no time. | Her marks are not good enough. | But my father isn't well at the moment
+M1 | By when must Nina decide? | By Wednesday | By Thursday | Today | Before the summer | I have to choose by Wednesday
+M2 | What should Nina do in the summer? | Try out the work | Read a lot | Take a language course | Visit her father | get some experience
+O | What does the professor say about each course? | It contains a lot of facts to memorise. | It fills up quickly. | It will help her to lose her fear. | It is not offered next year. | It finishes too late in the day. | It is too easy.
+P2 | Media Law | It contains a lot of facts to memorise. | there's a lot to learn by heart
+P2 | Data Analysis | It fills up quickly. | Places go fast
+P2 | Public Speaking | It will help her to lose her fear. | That's exactly why you should take it
+P2 | Economics of Development | It is not offered next year. | the teacher is on leave next year
+P2 | Digital Design | It finishes too late in the day. | but it ends at ten in the evening
+@ s3-5 | An experiment with plants | 2
+f: Leo, have you seen our plants? Half of them are brown.
+m: I know. I was there this morning. I thought that somebody had forgotten to water them, but it's the opposite. They've had far too much.
+f: Oh dear. I watered them on Tuesday, and then Max did it too, because he hadn't seen my note.
+m: Well, it's not a disaster. We have three weeks left. We can start again with new seeds.
+f: But then we won't have enough time for the second part, the one with the different colours of light.
+m: Then let's drop the second part. Dr Moss said that one clear result is better than two weak ones.
+f: All right. What exactly is our question, then?
+m: Whether plants grow faster when there's music. I still think that it's nonsense, but other people have claimed it, and nobody has tested it properly.
+f: The problem is that loudspeakers produce warmth. If the plants grow better, it might be because of that.
+m: Good point. So the second group needs a loudspeaker too, but one that is silent.
+f: I'll ask the music department for two of the same kind. Now, what do we still need for the report? There were five things on Dr Moss's list.
+m: The title. I think ours is too long.
+f: She said that it was fine. Don't waste time on it.
+m: OK. The description of the method?
+f: That has to be completely new, since we're changing everything.
+m: True. The photographs of the brown plants?
+f: I'd put them at the back, in the appendix. They show that we were honest about our mistake.
+m: I like that. The table with the temperatures?
+f: There are two columns too many. It'll be clearer without them.
+m: And the list of books?
+f: I've found three more articles, so I'll add those.
+m: Good. Who tells Max about the watering?
+f: You do. I'd only shout at him.
+M2 | What went wrong with the plants? | They got too much water. | They got no water. | They were too warm. | They had no light. | They've had far too much
+M2 | What will they give up? | The part about coloured light | The part about music | The report | The new seeds | Then let's drop the second part
+M3 | Why does the second group of plants need a loudspeaker? | To make the conditions equal | To play different music | To keep the plants warm in winter | To test the loudspeaker | So the second group needs a loudspeaker too
+M2 | What does Leo think of the idea that music helps plants? | He does not believe it. | He is sure that it is true. | He has proved it. | He has never heard of it. | I still think that it's nonsense
+M1 | Who will speak to Max? | Leo | Dr Moss | Leo's partner | Nobody | You do.
+O | What will they do with each part of the report? | Leave it as it is | Write it again | Move it to the end | Make it shorter | Add something
+P1 | The title | Leave it as it is | Don't waste time on it
+P2 | The description of the method | Write it again | That has to be completely new
+P2 | The photographs | Move it to the end | I'd put them at the back
+P2 | The table | Make it shorter | There are two columns too many
+P1 | The list of books | Add something | I've found three more articles
+@ s3-6 | A talk about a book | 2
+m: Hi, Clara. I've finished the book for the seminar. Have you?
+f: Last night, at two in the morning. I couldn't stop. And you?
+m: To be honest, I had to force myself. The first hundred pages are about his childhood on the island, and nothing happens.
+f: But that's the best part. You learn why he can't trust anybody later.
+m: Maybe. I liked the middle better, when he's working on the ship. The writer must have done that himself. You can almost smell the oil.
+f: He did, for two years. It says so in the preface. What did you think of the ending?
+m: I read it three times. Does he come back or not?
+f: I don't think that we're supposed to know. That's what I'd like to discuss in the seminar.
+m: Good, then that can be our main question. How long do we have?
+f: Twenty minutes for the talk and ten for questions. Last week a group spoke for forty minutes, and everybody hated them.
+m: We'll practise with a clock. Shall we use the film as well?
+f: There are two films. The old one is closer to the book, but it's in black and white, and the sound is terrible. I'd show a scene from the new one.
+m: OK. Let's talk about the characters. I made some notes. The father, for example. At first he seems cruel.
+f: But he's only afraid. He has already lost one son to the sea.
+m: Right. The teacher is the only one who helps the boy.
+f: And gets nothing for it. He never even writes to her.
+m: The captain is the one that I understood least. He says one thing and does another.
+f: Exactly, you never know where you are with him. And his sister?
+m: She's stronger than all the men. She runs the whole farm alone.
+f: And the fisherman?
+m: He's the only funny person in the book. Without him I'd have given up.
+M2 | What does Clara like best? | The chapters about childhood | The time on the ship | The ending | The preface | But that's the best part
+M2 | How does Clara know that the writer worked on a ship? | It is mentioned at the start of the book. | He told her. | She saw a film about him. | It was discussed in the seminar. | It says so in the preface
+M2 | What will be the main question of the talk? | Whether the hero returns | Whether the book is too long | Which film is better | Why the father is cruel | Does he come back or not
+M2 | What did last week's group do wrong? | They talked for too long. | They showed a film. | They asked no questions. | They had not practised. | Last week a group spoke for forty minutes
+M2 | Which film will they use? | The new one | The old one | Both | Neither | I'd show a scene from the new one
+O | How do they describe each character? | He or she is frightened. | He or she receives no thanks. | He or she cannot be relied on. | He or she is strong and independent. | He or she makes readers laugh. | He or she is very old.
+P2 | The father | He or she is frightened. | But he's only afraid
+P2 | The teacher | He or she receives no thanks. | And gets nothing for it
+P2 | The captain | He or she cannot be relied on. | you never know where you are with him
+P2 | The sister | He or she is strong and independent. | She runs the whole farm alone
+P2 | The fisherman | He or she makes readers laugh. | He's the only funny person
+@ s3-7 | Results of a school visit | 2
+f: Well, Jack, you've spent three weeks at a primary school. What was it like to stand in front of a class?
+m: Louder than I expected, Mrs Reed. On the first day I thought that I'd lose my voice.
+f: Most people do. What did you do about it?
+m: I watched Miss Cole, who's been there for thirty years. When it gets noisy, she speaks more quietly. It works like magic.
+f: That's an old trick, and a good one. Your task was to observe how children learn to read. What did you notice?
+m: I'd read that boys find it harder than girls. In this class there was no difference. What mattered was whether anybody read to them at home. I could tell after a day who had books and who didn't.
+f: That's in line with the research. And was there anything that you'd do differently?
+m: Yes. I prepared a lesson about volcanoes that was far too long. I talked for half an hour. Then a little girl asked whether she could go home now.
+f: How many of these children will you write about in your report?
+m: I wanted to describe the whole class. But my friends say that I should choose two or three and describe them well.
+f: Listen to your friends. But don't use their real names, please.
+m: Of course not. I also tried out five different activities with the children. Shall I tell you how they went?
+f: Please do.
+m: Reading in pairs was wonderful. The strong ones helped the weak ones, and both enjoyed it.
+f: And the quiet corner?
+m: Nobody used it. It was next to the door, so it was never quiet.
+f: What about the word game?
+m: They loved it, but it ended in tears, because somebody had to lose.
+f: And the theatre play?
+m: That was good for the shy children. One boy who never speaks played a lion.
+f: And writing letters?
+m: They took it seriously, because real people answered. But it took a whole week, and I had planned two days.
+M1 | What surprised Jack on the first day? | The noise | The number of children | The age of the teacher | The size of the school | Louder than I expected
+M2 | What does Miss Cole do when the class is noisy? | She lowers her voice. | She shouts. | She leaves the room. | She reads aloud. | she speaks more quietly
+M2 | What made the greatest difference in learning to read? | Being read to at home | Being a girl | Having a young teacher | Liking volcanoes | What mattered was whether anybody read to them at home
+M2 | What was wrong with Jack's lesson? | He spoke for too long. | It was too difficult. | The children knew everything already. | He had no pictures. | I talked for half an hour
+M2 | What will Jack write about in his report? | A few children | The whole class | The teacher | His friends | I should choose two or three and describe them well
+O | What was the result of each activity? | Children of different levels helped one another. | It was in a bad place. | Some children became unhappy. | It gave quiet children confidence. | It needed more time than planned. | It was too expensive.
+P2 | Reading in pairs | Children of different levels helped one another. | The strong ones helped the weak ones
+P2 | The quiet corner | It was in a bad place. | It was next to the door
+P2 | The word game | Some children became unhappy. | but it ended in tears
+P2 | The theatre play | It gave quiet children confidence. | That was good for the shy children
+P2 | Writing letters | It needed more time than planned. | But it took a whole week
+@ s3-8 | Planning research on noise | 3
+m: Thanks for seeing me, Dr Owen. I've been trying to decide on a subject for my final paper. I'd like to write about noise in hospitals.
+f: That's a wide field. What made you think of it?
+m: I had an operation last year. The doctors were excellent and the food was better than people say. But I hardly slept for five nights, because something was always beeping.
+f: Then you've got a personal reason, and that helps when you're tired of your topic in May. But you can't study noise in general. Whom does it affect?
+m: The patients, of course. Most of the papers are about them. I've found very little about the nurses, though, and they're exposed to it for years.
+f: There's your gap. I'd go for that. How would you measure the effect?
+m: I thought about measuring their heart rate.
+f: You'd need special equipment and the permission of a doctor. That'll take longer than you've got. A questionnaire would be more realistic, together with a sound meter on the ward.
+m: I was hoping to compare three hospitals.
+f: One is enough, if you compare the day shift with the night shift. Otherwise you'd never know whether a difference was due to the noise or to the hospital.
+m: That makes sense. I've brought my list of sources. Could you have a look?
+f: Let me see. Harris, 2009. Everybody quotes him. But the machines have changed since then, so his figures are out of date.
+m: I wondered about that. And Lindgren?
+f: She's careful, and she describes her method so well that you can copy it. Do that.
+m: What about the report by the alarm company?
+f: Be critical. They want to sell something.
+m: Right. And Chandra's article?
+f: The idea is brilliant, but he asked only nine people. You can't build anything on that.
+m: And the last one is Weber's book.
+f: It's four hundred pages long, and you need eleven of them. Read chapter six.
+m: Thank you. That'll save me a week.
+M2 | Why did the student choose the subject? | Because of his own experience | Because of a book | Because of a friend | Because of his job | But I hardly slept for five nights
+M3 | What will be new in his paper? | It will deal with nurses. | It will deal with patients. | It will compare countries. | It will deal with doctors. | I've found very little about the nurses
+M3 | Why does Dr Owen advise against measuring the heart rate? | It would take too much time. | It is dangerous. | It is not accurate. | It has been done before. | That'll take longer than you've got
+M3 | Why is one hospital enough? | Comparing several would make the cause unclear. | The others would not give permission. | The student has no car. | All hospitals are the same. | Otherwise you'd never know whether
+M2 | What will he compare? | Two shifts | Three hospitals | Two kinds of machine | Men and women | if you compare the day shift with the night shift
+O | What does Dr Owen say about each source? | Its data is too old. | Its method is worth following. | It may not be neutral. | It studied too few people. | Only a small part of it is useful. | It is badly written.
+P2 | Harris | Its data is too old. | his figures are out of date
+P2 | Lindgren | Its method is worth following. | she describes her method so well
+P3 | The report by the alarm company | It may not be neutral. | They want to sell something
+P2 | Chandra | It studied too few people. | he asked only nine people
+P2 | Weber | Only a small part of it is useful. | and you need eleven of them
+@ s3-9 | After a work placement | 3
+f: Come in, Ravi. So you've survived six months in a firm of architects. Was it what you'd hoped for?
+m: Not really, and that turned out to be a good thing. I'd imagined that I'd be drawing houses. In fact I spent the first month building models out of cardboard.
+f: That's how most people begin.
+m: I know that now. At the time I was rather offended. But after a few weeks I noticed that I saw mistakes in the model that I'd never have seen on the screen.
+f: Did you get to meet any clients?
+m: Yes, and that was an eye-opener. I'd always thought that they come with a clear wish and that we find the form for it. But most of them don't know what they want. They know what their neighbours have. The real skill is to ask the right questions.
+f: I couldn't have put it better. Were there any conflicts?
+m: One. My boss told me to change a staircase on the plans, and I was convinced that it would be too steep for old people. I didn't dare to say anything for two days.
+f: And then?
+m: Then I showed her a photograph of my grandmother on a similar one. She laughed and changed it. She said that I should've spoken at once.
+f: A good boss. Would you like to go back there?
+m: They've offered me a job, but I'd rather finish my degree first. They said that they'd wait.
+f: Congratulations. For your report, I need your opinion on the five areas in the form. Let's start with computer skills.
+m: I was well prepared. There was nothing that I hadn't used here.
+f: I'm pleased to hear it. Knowledge of materials?
+m: That was embarrassing. I knew the names, but I'd never touched most of them.
+f: We hear that every year. Planning your time?
+m: I was terrible at first, and now I'm quite good. They were patient with me.
+f: Building law?
+m: I hated it here, and I loved it there. Suddenly it had a purpose.
+f: And teamwork?
+m: I thought that I was good at it. My colleagues told me that I don't listen enough. I'm still thinking about that.
+M2 | What did Ravi do at the beginning of his placement? | He made models. | He drew houses. | He met clients. | He studied the law. | I spent the first month building models
+M3 | What did he learn from this work? | It reveals errors that are invisible on a computer. | It is a waste of time. | It is work for beginners only. | It is more accurate than drawing. | that I'd never have seen on the screen
+M3 | What surprised Ravi about the clients? | They are often unsure what they need. | They know a lot about architecture. | They ask too many questions. | They never change their minds. | But most of them don't know what they want
+M2 | Why was Ravi worried about the staircase? | It was not suitable for old people. | It was too expensive. | It was too wide. | It looked old-fashioned. | too steep for old people
+M2 | What will Ravi do next? | Complete his studies | Start work at once | Look for another firm | Take a holiday | I'd rather finish my degree first
+O | What does Ravi say about each area? | The university prepared him well. | He had theory but no practical experience. | He improved a lot during the placement. | His attitude to it changed. | Others judged him differently from himself. | He had no opportunity to use it.
+P2 | Computer skills | The university prepared him well. | There was nothing that I hadn't used here
+P3 | Knowledge of materials | He had theory but no practical experience. | I knew the names, but I'd never touched
+P2 | Planning his time | He improved a lot during the placement. | I was terrible at first
+P3 | Building law | His attitude to it changed. | I hated it here, and I loved it there
+P3 | Teamwork | Others judged him differently from himself. | My colleagues told me that I don't listen enough
+@ s3-10 | Discussing an experiment on memory | 3
+m: Have you looked at the data yet, Elena? I've got a bad feeling.
+f: I've been looking at it all morning. Our idea was that people remember a list of words better if they walk while they're learning. And they don't.
+m: Not at all?
+f: There's a tiny difference, but it could easily be chance. I nearly cried. Then I thought about what Professor Lund always says.
+m: “A result that you don't like is still a result.”
+f: Exactly. And there's something odd. The walkers didn't remember more words, but they made different mistakes. They wrote down words that weren't on the list, but that had a similar meaning.
+m: Such as “boat” for “ship”? That's fascinating. So they remembered the sense and not the word.
+f: That's how I see it. The ones who were sitting made mistakes with the sound: “ship” became “shop”.
+m: We didn't expect that, so we mustn't pretend that we did. We have to say in the report that we noticed it afterwards.
+f: Of course. To be sure, we'd have to repeat the whole thing with new people.
+m: Would sixty be enough again?
+f: We'd better ask somebody in the statistics department. I don't trust my own calculation.
+m: Good. Before that, let's improve the experiment. Professor Lund wrote some comments in the margin. The first is about the room.
+f: She says that we tested the walkers in the corridor and the others in the classroom. Both groups should have been in the same place. That was stupid of us.
+m: Then there's the list of words.
+f: “Too easy”, she writes. Some people remembered all of them.
+m: And the instructions?
+f: She likes those. They were short and clear.
+m: What does she say about the time of day?
+f: We should write it down. Maybe people are better in the morning. We can't change it, but we should know it.
+m: And the participants? Here it just says “friends?” with a question mark.
+f: She means that they were all psychology students whom we know. They may have guessed what we wanted.
+m: She's right again. How annoying.
+M2 | What was the main result of the experiment? | Walking hardly made a difference. | Walking helped people to remember. | Sitting was much better. | The data was lost. | There's a tiny difference, but it could easily be chance
+M3 | What was special about the mistakes of the walkers? | They confused words with a similar meaning. | They confused words with a similar sound. | They forgot the longest words. | They wrote nothing down. | but that had a similar meaning
+M3 | How will they present the unexpected finding? | As something that they discovered later | As their original idea | As an error | As proof of a theory | We have to say in the report that we noticed it afterwards
+M2 | Whom will they ask about the number of participants? | An expert in statistics | Professor Lund | Other psychology students | Their friends | We'd better ask somebody in the statistics department
+M2 | What does Professor Lund often say? | Disappointing results count too. | Results should be published quickly. | Experiments must be simple. | Students should walk more. | A result that you don't like is still a result
+O | What is Professor Lund's comment on each point? | It should have been the same for both groups. | It was not difficult enough. | It was good. | It should be recorded. | They were not a neutral group. | It was too long.
+P2 | The room | It should have been the same for both groups. | Both groups should have been in the same place
+P2 | The list of words | It was not difficult enough. | “Too easy”, she writes
+P2 | The instructions | It was good. | They were short and clear
+P2 | The time of day | It should be recorded. | We should write it down
+P3 | The participants | They were not a neutral group. | They may have guessed what we wanted

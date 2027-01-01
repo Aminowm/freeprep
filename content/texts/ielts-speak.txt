@@ -1,0 +1,384 @@
+# part 1: theme / question | sample answer
+1 Home
+q Do you live in a house or a flat? | I live in a flat on the fourth floor. It isn't big, but there's a balcony where I have breakfast in the summer.
+q What do you like most about your home? | I like the light. My room faces south, so even in winter it's bright until the afternoon.
+q Is there anything that you would like to change about it? | Yes, I'd like a bigger kitchen. When two of us cook at the same time, we're always in each other's way.
+q Do you know your neighbours well? | Some of them. The lady next door waters our plants when we're away, and we bring her something from our trips.
+1 Studies
+q What are you studying at the moment? | I'm in my last year at school, and I'm concentrating on maths and physics, because I want to become an engineer.
+q Which subject do you find most difficult? | History, to be honest. I enjoy the stories, but I find it hard to remember the dates.
+q Do you prefer to study alone or with others? | It depends. I learn new things alone, but before a test I like to explain them to a friend.
+q What time of day do you study best? | In the morning. After lunch I become sleepy, and I read the same line three times.
+1 Free time
+q What do you usually do in your free time? | I play volleyball twice a week, and on quiet evenings I draw. It helps me to forget about school.
+q Do you have more free time now than a few years ago? | No, much less. When I was ten, I could play outside all afternoon. Now I have courses almost every day.
+q Is there a hobby that you would like to start? | I'd love to learn to play the cello. I heard one at a concert last year, and I can't forget the sound.
+q Do you prefer to spend free time at home or outside? | Outside, if the weather allows it. Even a short walk feels better than an hour on the sofa.
+1 Food
+q What is your favourite dish? | It's my grandmother's soup with noodles. I've tried to cook it myself, but it never tastes the same.
+q Can you cook? | A little. I can make pancakes and a few simple dishes, which is enough to survive.
+q Do you often eat in restaurants? | Not very often, perhaps once a month. We usually go when somebody in the family has something to celebrate.
+q Is there any food that you dislike? | Yes, I can't stand mushrooms. It isn't the taste but the way they feel in my mouth.
+1 Weather
+q What kind of weather do you like best? | I like cool, sunny days in autumn. You can do everything outside without getting too hot.
+q What is the weather like in your region in winter? | It's very cold and windy. Sometimes it's below minus thirty, and then the schools are closed.
+q Does the weather influence your mood? | It does. After a week without sun I become lazy and a bit sad.
+q Do you check the forecast every day? | Only before a trip or a match. On normal days I just look out of the window.
+1 Travel to school or work
+q How do you get to school or work? | I take the bus, which takes about twenty minutes. In May and June I go by bike.
+q What do you do on the way? | I usually listen to podcasts in English. That way I don't feel that I'm wasting time.
+q What would improve transport in your town? | More buses in the evening. After nine you have to wait for almost an hour.
+q Would you like to live closer to your school or work? | Not really. I like the time between two places, because I can think about nothing.
+1 Music
+q What kind of music do you listen to? | Mostly jazz and some pop. I choose it according to what I'm doing.
+q Do you play an instrument? | I played the piano for five years. I stopped, and now I regret it.
+q Have you ever been to a concert? | Yes, last summer in a park. It started to rain, but nobody went home.
+q Did you have music lessons at school? | We did, once a week. We mainly sang, and our teacher was so enthusiastic that even the boys joined in.
+1 Friends
+q How often do you meet your friends? | I see most of them every day at school. At weekends we try to do something together, usually at somebody's house.
+q What do you like doing with your friends? | We play board games. It sounds old-fashioned, but we laugh a lot.
+q Do you have friends in other countries? | I have one in Turkey. We met at a language camp, and we still write to each other.
+q Is it easy for you to make new friends? | It takes me some time. I'm rather quiet at first, but once I know people, I talk a lot.
+1 Mobile phones
+q How often do you use your phone? | Too often. I checked it last week, and it was almost four hours a day.
+q What do you use it for most? | For messages and maps, and for photographs of my homework, I must admit.
+q Could you live without a phone for a week? | I think so, if my friends did the same. Alone it would be hard, because all our plans are made there.
+q When did you get your first phone? | When I was nine. It could only call and send messages, and I was very proud of it.
+1 Reading
+q Do you enjoy reading? | Yes, especially before I go to sleep. I usually manage ten pages before my eyes close.
+q What did you like to read as a child? | Stories about animals. I had one about a lost dog, and I cried every time.
+q Do you prefer paper books or screens? | Paper. I like to see how much is left, and my eyes don't get tired.
+q Have you ever read a book twice? | Yes, a detective story. I already knew the murderer, so I could enjoy the details.
+1 Clothes
+q What kind of clothes do you like to wear? | Comfortable ones. I wear jeans and a pullover almost every day.
+q Do you enjoy shopping for clothes? | Not at all. After half an hour I get a headache, so I buy the same model in two colours.
+q Do you have to wear a uniform? | We do, a dark blue jacket. I used to hate it, but it saves time in the morning.
+q Has your style changed in the last few years? | Yes, I used to copy my older brother. Now I wear what I like.
+1 Sleep
+q How many hours do you sleep? | About seven. At weekends I try to sleep longer, but my little sister wakes me up.
+q Do you ever sleep during the day? | Only when I'm ill. If I lie down in the afternoon, I can't fall asleep at night.
+q What do you do if you can't sleep? | I read something boring. An old school book works best.
+q Do you remember your dreams? | Hardly ever. Sometimes I know that it was funny, but the story has gone.
+1 Plants and gardens
+q Do you have any plants at home? | We have about ten, and I look after the two cactuses. They forgive me when I forget them.
+q Is there a park near your home? | Yes, a small one with a pond. My grandfather feeds the ducks there every morning.
+q Did you ever grow something as a child? | I grew tomatoes on the balcony. I got exactly three, and they were delicious.
+q Do people in your country like gardening? | Very much. Many families have a small piece of land outside the city and spend every weekend there.
+1 Birthdays
+q How do you usually celebrate your birthday? | With my family at dinner, and then with friends at the weekend. There's always a chocolate cake.
+q Do you prefer giving presents or receiving them? | Giving them. I like to watch people's faces when they open something that I've chosen well.
+q What was the best present that you have ever received? | A bicycle when I was seven. I rode it in the flat, because it was raining outside.
+q Are birthdays important in your culture? | Yes, especially round numbers. When my grandmother turned seventy, sixty people came.
+1 Sport
+q Do you do any sport? | I swim twice a week. I'm not fast, but it clears my head.
+q Do you watch sport on television? | Only big events such as the Olympic Games. Then I watch things that I don't even understand.
+q Which sports are popular in your country? | Football and wrestling, I'd say. Almost every village has its own wrestlers.
+q Did you enjoy sport at school? | I enjoyed the team games but not running. I was always the last one to arrive.
+1 Photography
+q Do you like taking photographs? | I do, but I take too many. I have thousands and never look at them.
+q What do you usually photograph? | Mostly the sky and my cat. The cat doesn't like it.
+q Do you print your photographs? | A few every year, for my grandparents. They prefer something that they can hold.
+q Do you like being photographed? | Not really. I never know what to do with my hands.
+1 Languages
+q Which languages do you speak? | I speak Kazakh and Russian at home and English at school. I also know a few words of Korean from films.
+q When did you start to learn English? | In the first year of school. We sang songs, and I had no idea what they meant.
+q What is the best way to learn a language, in your opinion? | Using it every day, even badly. I learned more in two weeks with an English family than in a year at school.
+q Would you like to learn another language? | Yes, Spanish. I like the sound, and it's spoken in so many countries.
+1 Weekends
+q What did you do last weekend? | On Saturday I helped my father to repair the car. On Sunday I did nothing at all, and it was wonderful.
+q Do you prefer Saturday or Sunday? | Saturday, because the next day is free as well. On Sunday evening I already think about school.
+q Do you ever work or study at weekends? | I do my homework on Sunday afternoon. I plan to do it on Saturday, but I never manage.
+q What would be a perfect weekend for you? | Two days in the mountains without a phone, with good food and a few friends.
+1 Shops and shopping
+q Where do you usually buy food? | At a small market near our house. It's a little more expensive, but the tomatoes really taste of something.
+q Do you buy things on the internet? | Books and electronics, yes. I don't buy shoes there, because they never fit.
+q Do you compare prices before you buy? | For expensive things I do. For a bar of chocolate life is too short.
+q Have you ever bought something that you did not need? | Yes, a guitar. It's still in the corner, and it looks at me every day.
+1 Museums and history
+q Do you like going to museums? | I like small ones. After two hours in a big museum I can't look at anything any more.
+q Did you visit museums as a child? | With my school, once a year. I remember the dinosaur and the sandwiches.
+q Is there an interesting museum in your town? | There's one about the history of the region. They've got a real tent of nomads that you can enter.
+q Should museums have things to touch? | Definitely. I still know how heavy the old iron was, because I was allowed to lift it.
+1 Patience
+q Are you a patient person? | With children I am, but not with computers. If a page doesn't open in three seconds, I get nervous.
+q Were you more patient as a child? | No, I was terrible. I used to open my presents the night before.
+q What makes you impatient? | Waiting without knowing how long. Ten minutes are fine if somebody tells me that it's ten.
+q Is patience important in your studies? | Yes, above all in maths. The solution often comes when you've nearly given up.
+1 Water and the sea
+q Do you like being near water? | I do. There's a river in our town, and I walk along it when I have to think.
+q Can you swim? | Yes, my uncle taught me in a lake. I swallowed half of it before I could do it.
+q Have you ever been to the sea? | Once, when I was twelve. I was surprised that it really tasted of salt.
+q Do you prefer the sea or the mountains? | The mountains, because there's something new behind every corner. At the sea I get bored on the second day.
+1 Cafés and tea
+q Do you prefer tea or coffee? | Tea, with milk, as everybody does in my family. Coffee makes my hands shake.
+q Do you often go to cafés? | Once or twice a week, mainly to study. It's easier for me to concentrate when there's some noise.
+q Is tea important in your country? | Very. If you visit somebody, you'll get tea before anyone asks why you've come.
+q What do you usually eat for breakfast? | Bread with honey and an apple. I can't eat much before eight o'clock.
+1 Teachers
+q Do you have a favourite teacher? | Yes, our biology teacher. She brings things to class, last week it was a real heart of a cow.
+q What makes a good teacher, in your view? | Somebody who notices that you don't understand before you say so.
+q Would you like to be a teacher? | I don't think so. I like explaining, but I couldn't mark a hundred tests every week.
+q Do you remember your first teacher? | Very well. She had a loud voice and a soft heart, and we all wanted to sit near her.
+1 Noise and silence
+q Do you live in a noisy place? | Yes, there's a main road in front of our house. I only notice it when it becomes quiet at night.
+q Can you study when it is noisy? | Voices disturb me, but music without words doesn't.
+q Where do you go when you need silence? | To the library, or to the roof of our building, although that isn't really allowed.
+q Is the world noisier than it used to be? | I think so. My grandfather says that he could hear the neighbours' cows from his bed.
+# part 2: kind | card | you should say a ; b ; c | and explain
+2 person | Describe a teacher who has influenced you. | what subject he or she taught ; what the lessons were like ; what you learned | why you still remember this person
+2 person | Describe an older person whom you admire. | who this person is ; what he or she has done ; how often you see each other | why you admire this person
+2 person | Describe a friend who is very different from you. | how you met ; what the differences are ; what you do together | why you get on well in spite of the differences
+2 person | Describe a famous person whom you would like to meet. | who it is ; what he or she is known for ; what you would ask | why you would like to meet this person
+2 person | Describe somebody who is good at explaining things. | who it is ; what he or she explains ; how he or she does it | why it is easy to understand this person
+2 person | Describe a person who made you laugh. | who it was ; when it happened ; what he or she said or did | why you found it so funny
+2 person | Describe a child whom you know well. | who the child is ; what he or she likes doing ; how you spend time together | what you have learned from this child
+2 person | Describe somebody who helped you when you were in difficulty. | what the problem was ; who helped you ; what this person did | how you felt afterwards
+2 person | Describe a person who has an interesting job. | who it is ; what the job is ; what he or she does all day | why you find the job interesting
+2 person | Describe a neighbour whom you like. | who it is ; how long you have known each other ; what you talk about | why you like this person
+2 person | Describe an athlete whom you respect. | who it is ; what sport he or she does ; what he or she has achieved | why you respect this person
+2 person | Describe a member of your family who is a good cook. | who it is ; what he or she cooks ; when you eat together | why the food is special to you
+2 person | Describe a person who changed his or her life completely. | who it is ; what life was like before ; what changed | what you think about this decision
+2 person | Describe somebody who speaks a foreign language well. | who it is ; which language it is ; how he or she learned it | how this person's example helps you
+2 person | Describe a classmate from your first school. | what he or she was like ; what you did together ; whether you are still in contact | why you remember this person
+2 person | Describe a shop assistant or waiter who was very kind to you. | where it was ; what you needed ; what this person did | why you remember it
+2 person | Describe an artist or musician whose work you like. | who it is ; how you discovered the work ; what it is like | what it means to you
+2 place | Describe a place where you go to relax. | where it is ; how often you go there ; what you do there | why it helps you to relax
+2 place | Describe a city that you would like to visit. | where it is ; how you heard about it ; what you would do there | why you want to go there
+2 place | Describe a room in which you like to be. | where it is ; what is in it ; when you use it | why you like it
+2 place | Describe a beautiful place in nature in your country. | where it is ; what it looks like ; what people do there | why it should be protected
+2 place | Describe a library or bookshop that you know. | where it is ; what it looks like ; who goes there | how you feel when you are there
+2 place | Describe a market that you have visited. | where it is ; what is sold there ; what the atmosphere is like | whether you would go there again
+2 place | Describe a historical building in your town. | what it is ; how old it is ; what it is used for today | why it is important to people
+2 place | Describe a place that was different from what you had expected. | where it was ; what you had expected ; what it was really like | how you felt about the difference
+2 place | Describe a café or restaurant that you like. | where it is ; what you eat or drink there ; who goes with you | why you prefer it to others
+2 place | Describe the place where you grew up. | where it is ; what it looked like ; what you did there as a child | how it has changed since then
+2 place | Describe a noisy place that you know. | where it is ; what makes the noise ; why you go there | how you deal with the noise
+2 place | Describe a place near water. | where it is ; when you went there ; what you did | why you remember it
+2 place | Describe a school or university that impressed you. | where it is ; what you saw there ; what was special about it | whether you would like to study there
+2 place | Describe a museum that you enjoyed. | where it is ; what it shows ; who was with you | what you learned there
+2 place | Describe a street that you know very well. | where it is ; what you can see there ; how often you walk along it | why it means something to you
+2 place | Describe a place where you had to wait for a long time. | where it was ; what you were waiting for ; what you did in the meantime | how you felt at the end
+2 place | Describe a house in which you would like to live. | where it would be ; what it would look like ; who would live there with you | why it would suit you
+2 object | Describe an object that is important to your family. | what it is ; where it comes from ; where it is kept | why it is important
+2 object | Describe a present that you gave to somebody. | what it was ; whom you gave it to ; how you chose it | how this person reacted
+2 object | Describe something that you made yourself. | what it was ; how you made it ; how long it took | how you felt when it was finished
+2 object | Describe a piece of technology that you use every day. | what it is ; what you use it for ; how long you have had it | what life would be like without it
+2 object | Describe a toy that you had as a child. | what it was ; who gave it to you ; how you played with it | why you liked it
+2 object | Describe something that you lost. | what it was ; where you lost it ; what you did to find it | how you felt about it
+2 object | Describe a photograph that you like. | what it shows ; who took it ; where you keep it | why you like it
+2 object | Describe a piece of clothing that you often wear. | what it looks like ; where you got it ; when you wear it | why you like it
+2 object | Describe something that you bought and were not happy with. | what it was ; where you bought it ; what was wrong with it | what you did about it
+2 object | Describe a traditional dish from your country. | what it is made of ; when people eat it ; who cooks it in your family | why it is special
+2 object | Describe a work of art that you have seen. | what it is ; where you saw it ; what it shows | what you thought about it
+2 object | Describe something that you want to buy in the future. | what it is ; what you would use it for ; how much it costs | why you have not bought it yet
+2 object | Describe a letter or message that made you happy. | who sent it ; what it said ; when you received it | why it made you happy
+2 object | Describe a tool or machine that is useful at home. | what it is ; who uses it ; how it works | why it is useful
+2 object | Describe something old that you would like to keep. | what it is ; how old it is ; who had it before you | why you do not want to throw it away
+2 object | Describe a piece of furniture in your home. | what it is ; what it looks like ; who uses it | what you like about it
+2 object | Describe a vehicle that you would like to have. | what it is ; where you would go with it ; who would travel with you | why you would like to have it
+2 event | Describe a journey that you remember well. | where you went ; how you travelled ; what happened | why you remember it
+2 event | Describe a celebration in your family. | what you celebrated ; who was there ; what you did | why it was special
+2 event | Describe a time when you were late for something. | what it was ; why you were late ; what happened | what you learned from it
+2 event | Describe a time when you helped somebody. | who it was ; what the problem was ; what you did | how you felt about it
+2 event | Describe a competition in which you took part. | what it was ; how you prepared ; what the result was | what it meant to you
+2 event | Describe a day when everything went wrong. | when it was ; what went wrong ; how it ended | how you think about it today
+2 event | Describe a difficult decision that you made. | what the decision was ; what the choices were ; who gave you advice | whether it was the right decision
+2 event | Describe a time when you tried something for the first time. | what it was ; where you were ; how it went | whether you would do it again
+2 event | Describe a concert, play or show that you enjoyed. | what it was ; where it took place ; who was with you | what you liked about it
+2 event | Describe a time when the weather changed your plans. | what you had planned ; what the weather was like ; what you did instead | how you felt about the change
+2 event | Describe a lesson that you will never forget. | what it was about ; who taught it ; what happened | why it was so memorable
+2 event | Describe a time when you got lost. | where you were ; how it happened ; how you found the way | how you felt at the time
+2 event | Describe a surprise that you had. | what it was ; who was responsible for it ; how you reacted | why it was unexpected
+2 event | Describe an important day in the history of your country. | what happened ; when it was ; how people remember it today | why it is important
+2 event | Describe a time when you had to speak in front of many people. | what the occasion was ; what you spoke about ; how you prepared | how you felt before and after it
+2 event | Describe a wedding or party that you attended. | whose it was ; where it took place ; what people did | what you enjoyed most
+2 event | Describe a time when you taught something to somebody. | who it was ; what you taught ; how you did it | whether you were a good teacher
+2 event | Describe a mistake from which you learned something. | what the mistake was ; when you made it ; what happened afterwards | what you do differently now
+2 activity | Describe a sport that you would like to try. | what it is ; where people do it ; what you would need | why you would like to try it
+2 activity | Describe something healthy that you do. | what it is ; how often you do it ; when you began | how it has changed your life
+2 activity | Describe a habit that you would like to change. | what the habit is ; how long you have had it ; what you have tried | why you want to change it
+2 activity | Describe a game that you enjoy. | what it is ; how it is played ; whom you play with | why you enjoy it
+2 activity | Describe a job that you would like to have. | what it is ; what you would do every day ; what you need to learn | why it would suit you
+2 activity | Describe something that you do with your family. | what it is ; how often you do it ; who takes part | why it is important to you
+2 activity | Describe a subject that you enjoy studying. | what it is ; how long you have studied it ; what you do in the lessons | why you enjoy it
+2 activity | Describe a way in which you learn new words. | what you do ; when you do it ; how you discovered it | how well it works
+2 activity | Describe an activity that you do when you are alone. | what it is ; when you do it ; what you need for it | how you feel while you are doing it
+2 activity | Describe a plan that you have for the next year. | what it is ; what you have to do for it ; who can help you | why it is important to you
+2 activity | Describe something that you do to protect the environment. | what it is ; when you began ; whether others do it too | how useful you think it is
+2 activity | Describe a holiday activity that you enjoy. | what it is ; where you do it ; who is with you | why you look forward to it
+2 activity | Describe a traditional craft or activity in your country. | what it is ; who does it ; how people learn it | whether it will survive
+2 activity | Describe something that you are good at. | what it is ; how you learned it ; when you use it | how you feel when you do it
+2 activity | Describe the ideal morning. | when you would get up ; what you would do ; who would be with you | why it would be ideal
+2 media | Describe a book that you have read recently. | what it is about ; who wrote it ; why you chose it | whether you would recommend it
+2 media | Describe a film that made you think. | what it is about ; when you saw it ; who was with you | why it made you think
+2 media | Describe a website or app that you find useful. | what it is ; how you found it ; what you use it for | why you would recommend it
+2 media | Describe a song that is important to you. | what it is ; when you first heard it ; what it is about | why it is important to you
+2 media | Describe a news story that interested you. | what it was about ; where you heard it ; what happened in the end | why it interested you
+2 media | Describe a television programme that you liked as a child. | what it was about ; when you watched it ; who watched it with you | why you liked it
+2 media | Describe a story that somebody told you. | who told it ; when it was ; what it was about | why you have not forgotten it
+2 media | Describe a photograph or video that you saw on the internet. | what it showed ; where you saw it ; what other people said about it | how you felt about it
+2 media | Describe an advertisement that you remember. | what it was for ; where you saw it ; what happened in it | whether it was successful with you
+2 media | Describe a character from a book or film. | who it is ; where he or she appears ; what he or she does | why you like or dislike this character
+2 media | Describe a poem or saying that you know by heart. | what it is ; who wrote or said it ; when you learned it | what it means to you
+2 media | Describe a podcast, lecture or video from which you learned something. | what it was about ; who made it ; how long it was | what you learned from it
+2 media | Describe a speech or interview that impressed you. | who was speaking ; what it was about ; where you heard it | why it impressed you
+2 media | Describe a magazine, blog or channel that you follow. | what it is about ; how you discovered it ; how often you look at it | what you get from it
+2 object | Describe a map, plan or list that was useful to you. | what it showed ; where you got it ; what you used it for | what would have happened without it
+2 media | Describe a children's book that every child should read. | what it is about ; when you read it ; what the pictures are like | why every child should read it
+# part 3: theme / question | sample answer
+3 Education
+q Should schools concentrate on facts or on skills? | I'd say on both, because you can't think critically about nothing. But facts are quickly forgotten, whereas somebody who has learned how to find and check information can use this for ever.
+q Will teachers be replaced by computers one day? | I doubt it. A program can explain a rule a hundred times without losing patience, but it doesn't notice that a child is sad. In my opinion computers will take over the exercises and leave the teacher more time for people.
+q Why do some pupils lose interest in school? | Often because they don't see the purpose. If you study equations for years and nobody tells you what they're good for, you give up. Another reason may be that they're compared with others all the time.
+q Is it better to study in a large class or a small one? | In general a small one is better, since everybody has to speak. On the other hand, in a large class there are more different opinions. With a good teacher the number matters less than people think.
+3 Family and age
+q How has the role of grandparents changed? | In the past several generations lived under one roof, and grandparents brought up the children. Today they often live far away or still work. They see the children less, but the time that they have together may be more relaxed.
+q Should adult children look after their parents? | To some extent, yes. But caring for somebody who is very ill is a full-time job, and a family can't do it without help. I think that the state should support those who try.
+q What can young people learn from older ones? | Patience, above all. Older people have seen that most problems pass. They also remember things that aren't in any book, for example how people lived before electricity came to the village.
+q Do people become wiser with age? | Not automatically. Some people repeat the same mistake for fifty years. But those who are curious do learn to see a question from more than one side.
+3 Technology
+q Has technology made our lives easier? | In many ways it has. I can't imagine washing everything by hand. But it has also raised expectations. We answer messages at ten in the evening, which nobody demanded of my parents.
+q Should children use the internet without supervision? | Small children shouldn't, just as we wouldn't let them walk through a big city alone. From the age of about thirteen I'd give them more freedom, provided that they can talk about what they see.
+q Which invention has changed the world most? | I'd choose the vaccine, because hundreds of millions of people would not be alive without it. The internet is more visible, but it only changed how we live, not whether we live.
+q Will people work less in the future because of machines? | People have predicted this for a hundred years, and it hasn't happened. We seem to find new work as soon as the old one disappears. Perhaps we'll work differently, but hardly less.
+3 Travel and tourism
+q Why do people like to travel? | Partly to rest and partly to see that things can be done differently. When I visited another country, I was most surprised by small things, for example how people queue.
+q Does tourism always help a region? | It brings money, but not always to the people who live there. If the hotels belong to foreign companies and the staff come from outside, the village gets only the rubbish. It depends on the rules.
+q Will people travel more or less in the future? | I'd imagine that they'll travel more within their own region. Flying may become more expensive because of its effect on the climate. On the other hand, more people in the world can afford a holiday than ever before.
+q Can you learn about a country without visiting it? | You can learn a lot from books and films, but they show what somebody has chosen for you. What you can't get from them is the smell, the noise and the feeling of being the foreigner.
+3 Cities and housing
+q What makes a city pleasant to live in? | For me it's short distances. If you can reach school, a shop and a park on foot, you save time and meet people. Beautiful buildings are nice, but you get used to them.
+q Why do many young people leave the countryside? | Mainly because of work and education. There's also a lack of entertainment: in some villages the last café closed years ago. Fast internet could bring a few of them back.
+q Should old buildings be preserved at any price? | Not every old building is valuable. I'd keep those that tell us something about the past, and find a new use for them. An empty house that nobody can enter helps nobody.
+q How will cities change in the next fifty years? | I hope that there will be fewer parked cars and more trees, since summers are getting hotter. I also think that people will live and work in the same district again, as they did in the past.
+3 Environment
+q Whose responsibility is it to protect nature? | Everybody's, but not in equal parts. A company that pollutes a river can do more harm in a day than I can in my whole life. So governments have to make rules, and we have to vote for them.
+q Is recycling enough? | No. It's useful, but it comes at the very end. It would be better to produce things that last longer. My grandmother's refrigerator worked for thirty years, and mine broke after five.
+q Why don't people change their habits although they know the problems? | Because the effect is far away and the effort is here and now. If I take the bus today, I won't see a result tomorrow. People change more easily when the better choice is also the more comfortable one.
+q Should schools teach children about the climate? | Yes, as long as they aren't only frightened. They should learn what is happening and also what has already worked, for example how the ozone layer was saved.
+3 Work
+q What is more important in a job, the salary or the atmosphere? | Up to a certain point the salary, because you have to pay the rent. After that I'd choose the atmosphere. You spend more time with your colleagues than with your family.
+q Should people stay in the same job for life? | It used to be normal, and it gave people security. Today knowledge ages fast, so a change now and then is healthy. But someone who loves a job has no reason to leave it.
+q Is it a good idea for students to work during their studies? | A few hours a week, yes. You learn to manage time and money. If it becomes twenty hours or more, though, the studies suffer, and then it costs more than it brings.
+q What makes a good boss? | Somebody who listens before deciding and who takes the blame when something goes wrong. A good boss also knows more about people than about tables and figures.
+3 Food and health
+q Why do people eat less healthily than they know they should? | Because after a long day nobody wants to think. Unhealthy food is quick, cheap and everywhere. I don't believe that it's a question of knowledge. Everyone knows that an apple is better than a biscuit.
+q Should unhealthy food be taxed? | I'm in two minds about it. In some countries a tax on sweet drinks has made producers use less sugar, which is good. But poor families feel it most, so the money should be used to make healthy food cheaper.
+q Are people healthier today than a hundred years ago? | On average they are, because we have vaccines, clean water and better hospitals. But we have new problems that come from sitting too much and eating too much. Our great-grandparents hardly knew them.
+q Is cooking a skill that is being lost? | Perhaps the daily cooking is, but not the interest in it. Millions of people watch others cook on their phones. I only wonder how many of them get up and do it.
+3 Media and news
+q Can we trust the news? | We can trust some of it, but we have to compare. If three newspapers with different opinions report the same fact, it's probably true. A single post without a source isn't news for me.
+q Do people read less than they used to? | I'd say that they read more words but fewer books. We look at messages and headlines all day long. What's disappearing is the habit of staying with one text for an hour.
+q Should famous people have a right to privacy? | Yes. An actor sells films, not family life. It's a bit different for politicians, because their private decisions sometimes tell us whether we can trust them.
+q How does advertising influence us? | More than we like to admit. Hardly anybody says that they buy something because of a poster. But in the shop we take the name that we know, and that's exactly what the poster was for.
+3 Art and culture
+q Should governments pay for art? | I think so, to a certain extent. If only the market decided, we'd have plenty of pop concerts but no small theatres. However, artists must be free to criticise those who pay them.
+q Why do people still go to concerts when they can listen at home? | Because of the other people. At home the sound may be better, but you don't hold your breath together with a thousand others. A concert is something that happens only once.
+q Will local traditions survive globalisation? | Some of them will, because people become more interested in their roots when everything looks the same. In my country young designers use old patterns in modern clothes. The traditions change, but that isn't the same as dying.
+q Is it important to learn an instrument as a child? | It's useful, but I wouldn't force anybody. You learn that progress is slow and that you have to listen to others. A choir or a dance group can teach the same.
+3 Sport and competition
+q Does competition bring out the best in people? | In some people it does. A runner is faster with somebody beside him. But if winning is everything, people begin to cheat, or they stop as soon as they lose.
+q Are professional athletes paid too much? | Compared with nurses they certainly are. But nobody is forced to buy a ticket, so in a way we decide on it ourselves. What bothers me more is that women often get only a small part of it.
+q Should sport be compulsory at school? | Yes, but not with marks for speed. The aim should be that every child finds one activity that he or she enjoys. Somebody who hated sport at school won't do it as an adult.
+q Do big sports events unite people? | For a few weeks they do. Strangers hug each other in the street. I'm not sure that it lasts, but even a short experience of this kind is worth something.
+3 Communication
+q Are people losing the ability to talk face to face? | I don't think that we're losing it, but we practise it less. Many of my friends would rather write ten messages than make one call. For a difficult conversation, though, everybody still prefers to meet.
+q How important is it to speak foreign languages when machines can translate? | Machines are fine for a menu or a manual. But you don't want to fall in love or solve a quarrel through a telephone. A language also shows you how other people think.
+q What makes a person a good listener? | A good listener doesn't wait for his turn to speak. He asks questions and remembers the answers a week later. It's harder than it sounds, because most of us like our own stories best.
+q Is it ever right to tell a lie? | In small matters, yes, for example to protect somebody's feelings. But it's a slippery path. If I praise a bad cake every time, I'll have to eat it for the rest of my life.
+3 Children and play
+q Do children have enough time to play? | In my country many of them don't. After school there's music, sport and a tutor for English. Parents mean well, but children also need an hour in which nobody tells them what to do.
+q Should parents praise everything that a child does? | No, because children notice when praise is empty. It's better to say exactly what was good, for instance that they didn't give up. Then they know what to repeat.
+q Are computer games bad for children? | It depends on the game and on the time. Some of them train logic and teamwork. I'd worry only if a child stopped doing everything else.
+q Is it easier to be a child today than in the past? | In material terms it clearly is. Children have their own rooms and more rights. But they're also watched more closely, by parents and by cameras, and that must be tiring.
+3 Money and success
+q How would you define success? | For me it means being able to decide how I spend my day. Money helps, but I know people who have a lot of it and no time. A person who enjoys going to work on Monday is successful.
+q Should schools teach pupils how to deal with money? | Definitely. I can calculate the area of a circle, but nobody has ever told me how a loan works. A few lessons could save some people from years of debt.
+q Does money make people happy? | The lack of it makes people unhappy, that's for sure. Once the basic needs are covered, more money makes less and less difference. I've read that experiences make people happier than things.
+q Why do some people take great risks in business? | Partly because they believe in an idea, and partly because of their character. Some would be bored with a fixed salary. We hear about the winners, of course, and not about the many who lost everything.
+3 Science
+q Should scientists be free to study whatever they want? | In principle yes, because nobody can know in advance what will be useful. But there have to be limits when people or animals could suffer. That shouldn't be decided by the scientists alone.
+q Is it right to spend billions on space travel? | I used to think that it was a waste. Then I learned that satellites help farmers and warn us of storms. I'd support research with machines, but I'm not convinced that people have to fly to Mars.
+q Why do some people not trust science? | Perhaps because scientists change their minds, and that looks like weakness. In fact it's the strength of science. It would help if they explained more openly what they don't know yet.
+q How can more young people become interested in science? | By doing it instead of reading about it. Our teacher let us test the water of our own river, and suddenly everybody wanted to know more. A real question is better than a perfect textbook.
+3 Rules and society
+q Are there too many rules in modern life? | Sometimes it feels like that, especially when you fill in forms. But most rules were made because something had gone wrong before. I'd rather ask from time to time whether we still need the old ones.
+q Should people be forced to do voluntary work? | If you force them, it isn't voluntary any more. But a few weeks of service after school might be useful. Many people discover a side of life that they'd never have seen.
+q Why do people help strangers? | I think that it's natural. Small children do it before anybody has taught them. It also feels good, and we hope that someone would do the same for us.
+q Is society more divided than it used to be? | It seems so, but I'm careful with such statements. Perhaps we only hear the loud voices more often. In everyday life, at the bus stop or in the hospital, people still treat one another well.
+3 Time and stress
+q Why do so many people feel that they have no time? | Partly because there are so many possibilities. My grandfather had two television channels, and I've got thousands of films. Whatever I choose, I have the feeling that I'm missing something.
+q Is stress always bad? | No, a little of it makes us concentrate. Before a test I work twice as well as usual. It becomes dangerous when it doesn't stop and you can't sleep any more.
+q How can people relax after work? | That's different for everybody. Somebody who sits all day should move, and a builder might prefer a book. What doesn't help, in my experience, is looking at another screen.
+q Do people in the country live more slowly than in the city? | In a way they do. Nobody runs to catch a bus that comes twice a day. But farmers work extremely hard in summer, so we shouldn't romanticise it.
+3 Memory and history
+q Why is it important to remember the past? | Because otherwise we believe that things have always been as they are. When I learned that my grandmother wasn't allowed to study, I began to see my own school differently.
+q Should old objects be returned to the countries that they come from? | In many cases I think they should, especially if they were stolen. But each case has to be examined. Sometimes a copy for one side and the original for the other may be a fair solution.
+q Do young people know enough about history? | They know more about some topics than their parents did, because of films and games. But they often lack the connections between the events. I can describe a battle and have no idea why the war began.
+q How do families keep their memories? | In my family it's stories at dinner, always the same ones. Photographs help too, but nobody writes the names on the back. In fifty years our grandchildren won't know who these people were.
+3 Animals
+q Should people keep pets in cities? | If they have enough time, yes. A cat in a flat is fine, but a large dog that's alone for nine hours isn't. People should think about the animal and not only about their own wishes.
+q Why are some animals protected more than others? | Because we like those that look nice. A panda gets a great deal of money, while hardly anybody collects for a rare beetle. For nature the beetle may be just as important.
+q Is it acceptable to use animals in medical research? | It's a difficult question for me. I accept it if there's no other way and if people's lives can be saved. For cosmetics, on the other hand, I see no excuse.
+q What can people learn from animals? | To live in the present, perhaps. My dog doesn't worry about tomorrow. We can also learn how little one needs to be content: food, warmth and somebody who comes home.
+3 Clothes and fashion
+q Why do people follow fashion? | Mostly because they want to belong. When everybody in the class wears a certain jacket, it takes courage to be different. Some also enjoy it as a form of art.
+q Do clothes tell us something about a person? | Something, but not much. They tell us what a person wants to show. I've met people in expensive suits who were unreliable, and the other way round.
+q What are the problems of cheap clothes? | The low price is paid by somebody else, usually by the workers. Besides, such clothes don't last, so we buy more of them. In the end I've spent the same amount and have a full wardrobe with nothing to wear.
+q Will people wear traditional clothes in the future? | On special days they will. At weddings in my country you see more of them than twenty years ago. For everyday life they aren't practical enough.
+3 Public places
+q Should smoking be banned in all public places? | Inside, yes, because others have to breathe the same air. Outside I'd be more careful, perhaps with a ban near schools and playgrounds. A rule that nobody can control is useless.
+q Are parks important for a city? | They're essential. They cool the air, and they're the only place where you can sit down without buying something. In summer the rich and the poor meet there on the same grass.
+q Why do some people damage public property? | Often out of boredom, I suppose, or because they feel that the place doesn't belong to them. Where young people were allowed to paint the walls of an underpass themselves, nobody destroyed them any more.
+q Should there be more cameras in public places? | They help to solve crimes, but they don't prevent many of them. And I don't like the idea that somebody knows where I am all day. I'd put them only in places where something has really happened.
+3 Creativity
+q Can creativity be taught? | You can't teach ideas, but you can remove what prevents them. If a teacher accepts only one right answer, pupils stop trying. Time and a little boredom also help.
+q Are children more creative than adults? | They're less afraid, which looks the same. A child draws a green sun without thinking about what others will say. Adults have more knowledge, so if they lose their fear, they can do more with it.
+q Will machines produce art? | They already produce pictures that many people like. Whether it's art depends on what you look for. I want to feel that somebody had a reason to make it, and a machine has none.
+q Is creativity important outside art? | Of course. A nurse who finds a way to calm a frightened child is creative, and so is an engineer with too little money. I'd even say that everyday problems need more of it than paintings.
+3 Weather and climate
+q How does the climate influence the way people live? | It decides more than we notice. In my region the winters are long, so people meet indoors, and our food is heavy. In a warm country life takes place in the street, and that makes people seem more open.
+q Should cities prepare for hotter summers? | They have to, because it's already happening. Trees and fountains help more than air conditioning, which only moves the heat outside. I'd begin with schools and hospitals, where people can't simply leave.
+q Why do people talk about the weather so often? | Because it's safe. You can speak about it with anybody, and nobody will be offended. It's less about the rain than about being friendly.
+q Would you move to another country because of its weather? | For a few years, perhaps, but not for ever. I'd miss the snow, although I complain about it every January. People matter more to me than temperatures.
+3 Reading and libraries
+q Do we still need libraries? | Yes, but not only because of the books. A library is one of the few warm places where nobody expects you to buy anything. Students without a quiet room at home depend on it.
+q Why should parents read to small children? | Mainly because of the time that they spend together. Of course the children learn new words as well. But what they remember later is sitting next to somebody who wasn't in a hurry.
+q Is it a problem if people read only on screens? | Not necessarily. For news and short texts it makes no difference to me. With a long book I understand more on paper, because there are no messages on the page.
+q Should everybody read the classics of their own literature? | I think that everyone should at least try. Some of them only speak to you when you're older. I didn't like our great poet at the age of twelve, and now I know some of his lines by heart.
+3 Volunteering and charity
+q Why do some people give money to charity and others do not? | It isn't only a question of income. Many people give when they know somebody who has been in need. Others would like to give, but they don't trust the organisations.
+q Is it better to give time or money? | It depends on what is needed. After a flood, a hundred people with shovels are worth a lot. But a hospital in another country needs money for a doctor, not me.
+q Should large companies be expected to help society? | To a certain degree, since they use the roads and schools that everybody pays for. However, good projects shouldn't be an excuse for not paying taxes.
+q Can one person really make a difference? | In the life of another person, certainly. Our neighbour teaches two children to read every Tuesday. It doesn't change the world, but it changes theirs.
+# mock tests: M theme | four short questions ; card (kind | card | a ; b ; c | explain) ; four discussion questions
+M Your town | Where is your home town? ; What is it known for? ; What do visitors like there? ; Would you like to live there in ten years' time?
+m place | Describe a place in your town that you would show to a visitor. | what it is ; how to get there ; what one can do there | why you would choose this place
+d Why do some towns become popular with tourists and others do not? | Should local people decide how many visitors may come? | How can a town keep its character when it grows? | Is it better for children to grow up in a town or in a village?
+M Music lessons | Do you like singing? ; Did you learn an instrument at school? ; When do you usually listen to music? ; Has your taste changed in recent years?
+m event | Describe a time when you learned something difficult. | what it was ; who helped you ; how long it took | how you felt when you could do it
+d Why do some people give up quickly and others do not? | Is talent more important than practice? | Should parents decide which hobbies their children have? | What can adults gain from learning something new?
+M Morning habits | What time do you get up? ; What do you do first in the morning? ; Do you eat breakfast every day? ; Is your morning different at weekends?
+m activity | Describe something that you do regularly and enjoy. | what it is ; how often you do it ; when you started | why you enjoy it
+d Why is it so difficult to change a habit? | Are routines good for children? | Do people today have less structure in their day than in the past? | Should school begin later in the morning?
+M Gifts | When did you last give somebody a present? ; Do you find it easy to choose presents? ; What kind of presents do you like? ; Do you make presents yourself?
+m object | Describe something that somebody gave you and that you still use. | what it is ; who gave it to you ; how you use it | why it is valuable to you
+d Are expensive presents better than cheap ones? | Why do people exchange presents at all? | Should companies be allowed to give presents to politicians? | Has the way in which people celebrate become too commercial?
+M Maps and directions | Do you often use maps? ; Are you good at finding your way? ; Have you ever got lost? ; Do you ask people for directions?
+m event | Describe a trip on which something unexpected happened. | where you were going ; what happened ; what you did | what you think about it now
+d Do people plan their journeys too carefully today? | What are the advantages of travelling alone? | How has technology changed the way in which we travel? | Should schools organise more trips?
+M Helping at home | What do you do to help at home? ; Which household task do you dislike? ; Who cooks in your family? ; Did you have to help when you were younger?
+m person | Describe a person who works very hard. | who it is ; what this person does ; how you know him or her | what you think about this person's life
+d Should men and women share the housework equally? | Is hard work always rewarded? | What are the dangers of working too much? | Will machines do all the housework one day?
+M Colours | What is your favourite colour? ; What colour is your room? ; Do you wear bright colours? ; Did you like painting as a child?
+m media | Describe a picture or film scene that you remember clearly. | what it shows ; where you saw it ; what was special about it | why you still remember it
+d How do colours influence people? | Why do companies care so much about their design? | Should all children have art lessons? | Is beauty a matter of personal taste only?
+M Keeping in touch | How do you usually contact your friends? ; Do you prefer calling or writing? ; Have you ever written a letter by hand? ; How quickly do you answer messages?
+m person | Describe somebody with whom you would like to spend more time. | who it is ; how often you meet now ; what you would do together | why you do not see this person more often
+d Has modern communication made friendships stronger or weaker? | Is it possible to have too many friends? | Why do some people feel lonely in big cities? | What could be done to bring different generations together?
+M Science at school | Did you enjoy science lessons? ; Which experiment do you remember? ; Do you watch programmes about science? ; Would you like to work in a laboratory?
+m object | Describe an invention that you could not live without. | what it is ; how you use it ; how people lived before it | why it is so important to you
+d Who should own the results of research that is paid for with public money? | Are there inventions that the world would be better without? | How much should ordinary people know about science? | Should companies or governments decide what is studied?
+M Plans | Do you like to plan your day? ; What are you going to do after this test? ; Do you use a calendar? ; Do your plans often change?
+m event | Describe a decision that somebody else made and that affected you. | what the decision was ; who made it ; how it changed things | whether you agree with it today
+d How much influence should young people have on political decisions? | Is it better to decide quickly or to wait? | Why do people follow the decisions of others? | Can experience be a disadvantage when one has to decide?

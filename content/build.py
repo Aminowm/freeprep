@@ -88,7 +88,7 @@ def old_bank(cid, c):
 
 def practice(a):
     cid, t = a; c = plan.COURSES[cid]
-    return cid, t, core.fill(cid, t, c["plan"][t], PER_TOPIC, c["langs"], salt="p" + t if c.get("apart") else "p")
+    return cid, t, core.fill(cid, t, c["plan"][t], c.get("per", {}).get(t, PER_TOPIC), c["langs"], salt="p" + t if c.get("apart") else "p")
 
 def spread(weights, n, R):
     """n topics, as close to the weights as possible."""
@@ -164,7 +164,7 @@ def main():
         for lg in c["langs"]:
             tail = ".kk.json" if lg == 2 else ".json"
             for t in topics:
-                mine = [dict(q) for q in items if q["t"] == t] if lg != 2 else []
+                mine = [dict(q) for q in items if q["t"] == t and not (c.get("keepmock") and q.get("m"))] if lg != 2 else []
                 if c.get("plan"):
                     for q in mine: q.pop("m", None)
                     mine += [finish(it, lg, f"{cid}/{t}.", c.get("num", 0)) for k, tt, got in made if (k, tt) == (cid, t) for it in got]

@@ -1,0 +1,136 @@
+# practice: talks and discussions. V = multiple choice whose wrong answers are the other values of a slot
+@ pool | The reopening of the swimming pool | 1
+= why | the roof was leaking | the heating had broken down | the floor was unsafe | the changing rooms were too small
+= new | a café | a children's pool | a sauna | a fitness room
+& who who2 | the local council ; a sports charity | a sports charity ; the local council | a group of residents ; the local council | a supermarket chain ; a sports charity
+= rule | wear a swimming cap | take a shower first | leave your phone in the locker | bring a coin for the locker
+= off | students | pensioners | families | nurses
+= quiet | early in the morning | at lunchtime | on Sunday evening | on Friday afternoon
+m: Good evening, and welcome to this short tour. As you know, the swimming pool has been closed since last winter. Some of you thought that there was no money left, but the real reason was that {why}. I'm glad to say that this has been solved.
+m: The building has also become larger. Many people asked for more parking, but there is no space for that. What you will find behind this door is {new}, which we are particularly proud of.
+m: You may wonder who paid for it. We had hoped for help from {who2}, and we waited for a long time. In the end the money came from {who}.
+m: A few words about the rules. You don't have to book any more. But from now on everybody must {rule}. Please tell your friends, so that nobody is disappointed.
+m: Tickets cost the same as before. There is one new thing, though: {off} get a reduction of thirty per cent from Monday to Thursday.
+m: And a piece of advice from me personally. It can get very full after school and on Saturdays. If you like to swim in peace, come {quiet}. I do the same.
+V1 | Why was the swimming pool closed? | Because {why} | the real reason was that
+V1 | What is new in the building? | {new} | What you will find behind this door
+V2 | Who paid for the work? | {who} | In the end the money came from
+V2 | What must visitors do from now on? | They must {rule}. | from now on everybody must
+V1 | Who can get cheaper tickets on some days? | {off} | get a reduction of thirty per cent
+V2 | When does the speaker recommend coming? | {quiet} | If you like to swim in peace
+@ bees | A talk about bees in the city | 2
+= job | a dentist | a bus driver | a history teacher | a cook
+= start | a neighbour gave it to me^A neighbour gave him a hive | I had read a book about it^He had read a book about it | my daughter needed it for a school project^His daughter needed it for school | I won it in a competition^He won a hive in a competition
+= place | on the roof of a theatre | behind a hospital | in the garden of a museum | next to a railway line
+= surp | the honey tastes better than honey from the country | the bees are not afraid of noise | the neighbours never complained | the hives need so little space
+= hard | carrying the heavy boxes | protecting the bees from disease | finding time in summer | keeping the hives dry in winter
+= advice | take a course first | begin with two hives | join a club | ask the neighbours
+m: Thank you for inviting me. I should say at once that I'm not a scientist. I work as {job}, and bees are what I do in my free time.
+m: People often ask me how it all began. It wasn't my idea at all. I had never thought about insects until the day when I got my first hive. The story is simple: {start}. A month later I couldn't imagine life without them.
+m: I have twelve hives now. At first I kept them in my own garden, but it became too small. Since last year they have been {place}, and they seem to like it there.
+m: I expected problems with the traffic and the dirty air. But what surprised me most was that {surp}. I still find that hard to believe.
+m: I don't want to give you the idea that it's always easy. You get stung, of course, but you get used to that. For me the most difficult part is {hard}. Every beekeeper will tell you something different.
+m: If you would like to try it yourself, don't buy anything yet. My advice is this: {advice}. The equipment can wait, and so can the bees.
+V1 | What is the speaker's profession? | {job} | bees are what I do in my free time
+V2 | How did the speaker begin to keep bees? | {start} | The story is simple
+V1 | Where are the hives now? | {place} | Since last year they have been
+V2 | What surprised the speaker most? | {surp} | But what surprised me most
+V2 | What does the speaker find most difficult? | {hard} | For me the most difficult part
+V2 | What should beginners do before anything else? | {advice} | My advice is this
+@ trainride | A journey on an old railway | 1
+= built | wool | stone | coal | fish
+= saved | schoolchildren | retired engineers | a rich lady | a television programme
+= slow | there are sheep on the line | the bridge is very old | the hill is steep | the view is so beautiful
+= see | a ruined castle | a herd of deer | the sea | a wind farm
+= stop | buy a drink | visit the engine | take photographs | walk down to the river
+= back | by bus | on foot along the canal | by boat | on the next train
+f: Good morning, ladies and gentlemen. My name is Helen, and I'm your guide on the Valley Railway today.
+f: The line was opened in 1871. Most people think that it was built for tourists. In fact its job was to carry {built} to the harbour, and passengers were allowed on it only on Sundays.
+f: It was closed in the nineteen sixties, and everybody expected it to disappear. But it was rescued by {saved}. Without them the rails would have been sold as scrap metal.
+f: Our train isn't fast. In the second half of the journey the driver will go even more slowly than usual. Don't worry, nothing is broken. He does it because {slow}.
+f: After about ten minutes, please look out of the windows on the right. If the weather stays clear, you'll be able to see {see}.
+f: At Millbrook we'll stop for a quarter of an hour. You can get off and {stop}, but please come back when you hear the whistle.
+f: The train ends at Stonebridge. Your ticket is valid for one direction only. I suggest that you return {back}. It's what I would do on a day like this.
+V2 | What was the railway originally built to carry? | {built} | In fact its job was to carry
+V1 | Who or what saved the railway? | {saved} | But it was rescued by
+V2 | Why will the train go slowly? | Because {slow} | He does it because
+V1 | What may passengers see on the right? | {see} | If the weather stays clear
+V2 | What can passengers do at Millbrook? | They can {stop}. | You can get off and
+V2 | How does the guide suggest returning? | {back} | I suggest that you return
+@ essay | Two students plan a presentation | 2
+= topic | the history of coffee | tourism in the Arctic | noise in cities | children and advertising
+= prob | there are too many sources | the subject is too broad | the lecturer knows everything about it | another group has chosen something similar
+= first | a short film | a question to the audience | a surprising number | a personal story
+= avoid | reading from the paper | using too many slides | speaking too fast | going over the time
+= help | a librarian | a student from last year | my sister^his sister | our tutor^their tutor
+= meet | in the library | in the canteen | in the café next door | in the computer room
+f: Hi, Tom. Have you thought about our presentation?
+m: I have. We talked about three or four subjects, but I'd really like to do {topic}.
+f: I like that too, so let's take it. Is there anything that worries you?
+m: Well, yes. My main concern is that {prob}. But I think we can deal with that.
+f: I'm sure we can. How shall we begin? Last time everybody started with a definition, and it was so boring.
+m: I agree. Why don't we open with {first}? Then people will listen.
+f: Good idea. And what did the tutor say about our last talk? I've lost my notes.
+m: She liked the content. She only said that we should stop {avoid}.
+f: Yes, now I remember. That was mostly me, I'm afraid. Do you know anybody who could look at our draft before we present it?
+m: I've already spoken to {help}, and the answer was yes.
+f: Excellent. Then we should meet before the weekend. My flatmates are always at home, so it's hard to work there.
+m: What about the place where we met last time?
+f: It was closed for cleaning on Thursday. Let's meet {meet} this time.
+m: Fine. Shall we say at two?
+V1 | Which subject do the students choose? | {topic} | I'd really like to do
+V2 | What worries Tom? | {prob} | My main concern is that
+V2 | How will they begin their presentation? | With {first} | Why don't we open with
+V3 | What did the tutor criticise? | {avoid} | we should stop
+V2 | Who will look at their draft? | {help} | I've already spoken to
+V1 | Where will they meet? | {meet} | Let's meet
+@ field | After a field trip | 2
+= aim | to count the birds on the coast | to measure the movement of the sand | to interview people in the village | to collect water from the river
+= trouble | the instruments got wet | the weather changed | we had forgotten a key^they had forgotten a key | the boat was late
+= find | it was the opposite of what we had expected^it was the opposite of what they had expected | it changed from hour to hour | it was the same as thirty years ago | it was different in every place
+= reason | the new harbour | the warm winter | the tourists | the building of a dam
+= miss | photographs | a second measurement | a map | exact times
+= next | write to the local museum | draw a graph | repeat the trip in spring | look at older reports
+m: So, Anna, tell me about the field trip. I've read your notes, but I'd like to hear it from you.
+f: It was great, Professor Lane. Some people thought that we were there on holiday. But our task was {aim}, and we worked for nine hours a day.
+m: Did everything go according to plan?
+f: Not on the first day. We lost the whole morning because {trouble}. After that it went well.
+m: And what about the result?
+f: We discussed it for a long time. What struck us was that {find}. Nobody in the group had an explanation at first.
+m: And now you have one?
+f: We think so. At first we thought that it was a mistake in our method. Now we believe that the cause is {reason}.
+m: That's interesting, and it may well be true. There's one thing that I didn't find in your report, though. You should add {miss}, or readers won't be able to check your work.
+f: You're right. We'll do that.
+m: And what are you planning to do after that?
+f: There isn't much time before the exams. But we'd like to {next}. That would make our case much stronger.
+V2 | What was the purpose of the trip? | {aim} | But our task was
+V1 | Why did the group lose time on the first day? | Because {trouble} | We lost the whole morning
+V2 | What was unusual about the result? | {find} | What struck us was
+V2 | What does the group think is the cause? | {reason} | Now we believe that
+V3 | What is missing from the report? | {miss} | You should add
+V2 | What does the group want to do next? | {next} | But we'd like to
+@ museum | Choosing a work placement | 2
+= firm | a local newspaper | a museum | a travel company | a radio station
+= like | the people are friendly | I can work from home two days a week^she can work from home two days a week | I would have my own project^she would have her own project | it is close to my flat^it is close to her flat
+= fear | the work may be boring | the salary is very low | I would have to get up early^she would have to get up early | I know nobody there^she knows nobody there
+= skill | writing short texts | speaking on the telephone | working with numbers | dealing with difficult customers
+= cv | your language certificates^her language certificates | your work as a babysitter^her work as a babysitter | a better photograph | the names of two teachers
+= when | on Wednesday | before the end of the month | tomorrow | after the interview
+m: Come in, Lucy. You wanted to talk about your work placement.
+f: Yes. I've had two offers. The first one was from a bank, but I've decided against it. I'd prefer to go to {firm}.
+m: A good choice, I think. What do you like about it?
+f: Well, the work is what I want to do later. But the best thing is that {like}.
+m: That counts for a lot. Is there anything that you are not sure about?
+f: To be honest, I'm a bit worried that {fear}.
+m: You can ask about that at the interview. A placement is there to learn something. Which skill would you like to improve?
+f: My computer skills are all right. What I really need is practice in {skill}.
+m: Then tell them so. They like people who know what they want. I've looked at your CV, by the way. It's clear and not too long. I would only add {cv}.
+f: Oh, I didn't think that was important.
+m: It is. Send me the new version {when}, and I'll have another look at it.
+f: I will. Thank you very much.
+V1 | Where does Lucy want to do her placement? | At {firm} | I'd prefer to go to
+V2 | What does Lucy like best about the placement? | {like} | But the best thing is that
+V2 | What is Lucy worried about? | {fear} | I'm a bit worried that
+V2 | Which skill does Lucy want to improve? | {skill} | What I really need is practice in
+V3 | What should Lucy add to her CV? | {cv} | I would only add
+V1 | When should Lucy send the new CV? | {when} | Send me the new version

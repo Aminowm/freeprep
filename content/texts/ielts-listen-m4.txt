@@ -1,0 +1,184 @@
+# mock tests, section 4: lectures with ten gaps each
+@ s4-1 | A lecture on the bicycle | 1
+m: Good morning. In our series on transport we've reached a machine that most of you have used this week, perhaps even this morning: the bicycle.
+m: The story begins in Germany in 1817. Karl von Drais built a wooden machine with two wheels, but without pedals. The rider pushed himself along with his feet. It's often said that there was a practical reason. After a very cold summer the harvest was poor, oats were expensive, and many horses had died. People needed a vehicle that doesn't eat.
+m: Pedals came in the eighteen sixties, in France. They were fixed to the front wheel. To go faster, one needed a bigger wheel, and so the famous high bicycle was born. It was fast but dangerous. The rider sat more than a metre and a half above the road, and a small stone was enough to throw him over the front.
+m: The bicycle as we know it appeared in England in 1885. It had two wheels of the same size and a chain that drove the back wheel. It was sold under the name “safety bicycle”. Three years later a vet in Belfast, John Dunlop, put air-filled tyres on the tricycle of his son, who had complained of headaches after riding on rough streets.
+m: Now, what did the bicycle change? First, roads. It was cyclists, not car drivers, who first demanded better ones. Secondly, clothes. Women could not ride in long skirts, and shorter and wider clothes became acceptable. And thirdly, believe it or not, families. Researchers in England looked at the records of weddings and found that, once bicycles were common, young people in the villages married partners who lived much further away.
+m: After the Second World War the car pushed the bicycle aside. In the Netherlands too, by the way. The Dutch cycle paths are not an old tradition. They were built after large protests in the nineteen seventies, when hundreds of children had been killed in traffic in a single year.
+m: Today more than a hundred million bicycles are produced every year, far more than cars. And the fastest growth is in those with an electric motor.
+G1 | Drais's machine of 1817 was made of wood and had no ___ | pedals | but without pedals
+G2 | At that time many ___ had died after a bad harvest | horses | many horses had died
+G2 | On the high bicycle, even a small ___ could cause a fall | stone | a small stone was enough
+G1 | The bicycle of 1885 had a ___ that drove the back wheel | chain | a chain that drove the back wheel
+G2 | It was called the “___ bicycle” | safety | It was sold under the name
+G2 | John Dunlop was a ___ by profession | vet | a vet in Belfast
+G1 | Cyclists were the first to demand better ___ | roads | First, roads
+G2 | The bicycle also changed women's ___ | clothes | shorter and wider clothes became acceptable
+G2 | Records of ___ show that people found partners further away | weddings | the records of weddings
+G2 | Dutch cycle paths were built after ___ in the 1970s | protests/large protests | after large protests in the nineteen seventies
+@ s4-2 | A lecture on table manners | 1
+f: Hello, everyone. Today we'll talk about something that you do three times a day without thinking: eating with a knife, a fork and a spoon.
+f: The knife is by far the oldest. For most of history everybody carried his own, and used it for hunting, for work and for dinner. The spoon is almost as old. The first ones were simply shells, which people fixed to a stick.
+f: The fork, as something to eat with, is a newcomer. In the eleventh century a princess from Constantinople married in Venice and brought some small golden forks with her. People were shocked. God had given us fingers, said the priests, and it was an insult to use metal instead. When she died young, some saw it as a punishment.
+f: The fork came back, and the reason was food. The Italians ate more and more pasta, and nothing is better for long, hot noodles. From Italy it travelled slowly to France and England. An English traveller who brought one home in 1608 was laughed at by his friends. Only in the eighteenth century did it become normal, and it got its curved form and its fourth point.
+f: The fork also changed the knife. As long as people picked up their meat with it, it had to be pointed. Once the fork did this job, the point was no longer needed. In 1669 the king of France forbade pointed knives at table, because he was afraid of violence. That's why your dinner knife is round at the end.
+f: Meanwhile, a large part of the world had found another solution. Chopsticks were used in China more than three thousand years ago, at first only for cooking. Later, when wood for fires became scarce, the cooks cut everything into small pieces, because these are ready sooner. And small pieces don't need a knife at the table.
+f: And hundreds of millions of people eat with the right hand, as the whole world once did. Those who do it well will tell you that it isn't primitive at all. You feel how hot the food is before it reaches your tongue. There are rules for this too, and children have to learn them.
+f: So, what we call good manners is mostly a mixture of history, food and fear.
+G1 | The first spoons were made of ___ | shells | The first ones were simply shells
+G2 | The princess's forks were made of ___ | gold | some small golden forks
+G2 | Critics said that God had given people ___ | fingers | God had given us fingers
+G1 | Forks became popular in Italy because of ___ | pasta | The Italians ate more and more pasta
+G2 | In 1608 an English traveller was ___ at because of his fork | laughed | was laughed at by his friends
+G2 | In 1669 the French king feared ___ at table | violence | because he was afraid of violence
+G1 | The modern dinner knife has a ___ end | round | your dinner knife is round at the end
+G2 | At first, chopsticks were used only for ___ | cooking | at first only for cooking
+G2 | Food was cut into small pieces because ___ was scarce | wood | when wood for fires became scarce
+G2 | People who eat with the hand can feel how ___ the food is | hot | how hot the food is
+@ s4-3 | A lecture on windmills | 1
+m: Good afternoon. Last time we spoke about water power. Today it's the turn of the wind.
+m: The oldest windmills that we know of stood in Persia, in what is now the east of Iran, more than a thousand years ago. They looked quite different from the ones on postcards. The sails were made of reed, and they turned round a vertical post, like a door. Some of them are still standing.
+m: In Europe windmills appear in the twelfth century. Here the wind comes from every direction, and so the whole mill had to be turned. It stood on a strong post, and the miller pushed it round with a long beam. Later somebody had a better idea: only the roof with the sails was made to turn, and the rest could be built of stone.
+m: Most mills made flour. But in the Netherlands they had a second job. Much of the country lies below the level of the sea, and the mills pumped the water out of the fields, day and night. At one time there were about nine thousand of them. They sawed wood as well, which made it possible to build ships faster than anywhere else.
+m: The miller's job was not an easy one. He had to watch the sky all the time. If a storm came and the sails couldn't be stopped, the stones turned so fast that they produced sparks, and the mill burned down. In quiet weather he had no income. Mills also had a language. The position of the sails told the neighbours whether there was a wedding or a death in the family.
+m: Steam engines ended this world within a few decades. But in Denmark a teacher, Poul la Cour, didn't want to give up. In 1891 he used a windmill to produce electricity for his school. He also discovered that a few narrow blades work better than many wide ones.
+m: That's the principle of the white giants that you see today. The largest of them have blades more than a hundred metres long. They stand in the sea, where the wind is stronger and where nobody complains about the view. A single turn can supply a household for more than a day. The old problem is the same, though: what do you do when the wind doesn't blow?
+G2 | The sails of Persian windmills were made of ___ | reed | The sails were made of reed
+G1 | Early European mills stood on a strong ___ | post | It stood on a strong post
+G2 | Later, only the ___ with the sails was turned | roof | only the roof with the sails
+G1 | Most mills produced ___ | flour | Most mills made flour
+G2 | Dutch mills also pumped ___ out of the fields | water/the water | pumped the water out of the fields
+G2 | Mills that sawed wood helped to build ___ | ships | build ships faster than anywhere else
+G2 | In a storm, ___ could set the mill on fire | sparks | they produced sparks
+G2 | The position of the sails could announce a death or a ___ | wedding | whether there was a wedding
+G1 | In 1891 Poul la Cour used the wind to make ___ | electricity | to produce electricity for his school
+G2 | Modern turbines often stand in the ___ | sea | They stand in the sea
+@ s4-4 | A lecture on toys | 2
+f: Good morning. People sometimes smile when I tell them that I do research on toys. But toys tell us a great deal about what adults expect of children.
+f: Let's begin with archaeology. Small animals on wheels have been found in graves in many parts of the world. The difficulty is to know whether they really were toys. A figure could also be an object for religious use. What helps us is damage. If the paint has been worn away in the places where a small hand would hold it, we can be fairly sure.
+f: Until the eighteenth century there were hardly any toy shops. Most children played with what they found: bones, stones and bits of cloth. In the area round Nuremberg in Germany, farmers carved wooden figures during the winter, when there was no work in the fields, and sold them at fairs.
+f: The idea that toys should teach something is connected with the English philosopher John Locke. He suggested putting letters on dice, so that children would learn to read without noticing it. About seventy years later a London map-maker glued a map onto wood and cut it into pieces along the borders. It was meant for geography lessons. We call it a jigsaw puzzle.
+f: In the nineteenth century factories began to produce toys of metal. They were cheaper, and for the first time they were different for boys and girls: trains for the one, kitchens for the other. Historians have looked at old catalogues and discovered that this division wasn't always equally strong. In the nineteen seventies it was much weaker than it is today.
+f: The best-known toy of the twentieth century comes from a Danish carpenter. He made wooden ducks. After the war he bought a machine for plastic, although his sons thought that it was a mistake. The bricks that it produced were first sold in 1949. The form that we know, with tubes on the inside, dates from 1958, and a brick from that year still fits one that was made this morning.
+f: And what makes a good toy? In one study, children were watched while they played with expensive electronic toys and with simple ones. With the electronic ones they, and above all their parents, spoke less. It seems that the best toy is one that leaves ninety per cent of the work to the child.
+G2 | Worn ___ shows that an object was really used as a toy | paint | If the paint has been worn away
+G1 | Poor children played with stones, cloth and ___ | bones | bones, stones and bits of cloth
+G2 | Farmers near Nuremberg made wooden figures in ___ | winter/the winter | during the winter, when there was no work
+G2 | John Locke wanted to put ___ on dice | letters | He suggested putting letters on dice
+G2 | The first jigsaw puzzle was a ___ on wood | map | glued a map onto wood
+G1 | In the 19th century toys were produced in ___ | factories | factories began to produce toys
+G2 | Old ___ show how toys for boys and girls differed | catalogues/catalogs | Historians have looked at old catalogues
+G1 | The Danish carpenter first made wooden ___ | ducks | He made wooden ducks
+G2 | In 1958 the bricks were given ___ on the inside | tubes | with tubes on the inside
+G3 | With electronic toys, parents ___ less | spoke/speak/talked/talk | above all their parents, spoke less
+@ s4-5 | A lecture on concrete | 2
+m: Welcome to today's lecture. We're going to talk about the most widely used building material in the world. You're probably sitting on it, and you may find it ugly: concrete.
+m: The Romans were masters of it. They mixed lime with water, stones and volcanic ash from the area near Naples. The dome of the Pantheon in Rome is almost nineteen hundred years old, and it's still the largest in the world that has no steel in it. To make it lighter towards the top, they used lighter stones there, and at the very top they left a round hole.
+m: What puzzles engineers is that Roman harbours have survived in salt water, which destroys modern concrete within decades. It seems that the sea water reacts with the ash and forms new crystals, which fill the cracks. In other words, this concrete became stronger with time.
+m: After the fall of Rome the knowledge was lost for more than a thousand years. It was only in 1824 that an English bricklayer, Joseph Aspdin, patented a cement which he had made in his kitchen. He called it Portland cement, because it looked like a famous stone from the island of Portland.
+m: Concrete is very strong when it's pressed, but weak when it's pulled. A French gardener found the answer. Joseph Monier was annoyed because his flowerpots kept breaking, so he put a net of iron wire into them. He showed them at the exhibition in Paris in 1867, and he soon realised that one could build bridges in the same way.
+m: The weakness of this method appeared later. When water gets into the concrete, the iron begins to rust. Rust takes up more space than iron, and it breaks the concrete from the inside. That's why so many bridges from the nineteen sixties have to be repaired now.
+m: There's another problem. To make cement, limestone is heated to about fourteen hundred degrees, and this process is responsible for around eight per cent of all the carbon dioxide that people produce. Researchers are trying out different ideas. Some add waste from steel factories. In the Netherlands a biologist has developed a concrete that contains bacteria. They sleep until water enters through a crack. Then they wake up and close it with lime.
+m: So perhaps, after two thousand years, we'll be as clever as the Romans.
+G1 | Roman concrete contained volcanic ___ | ash | stones and volcanic ash from the area near Naples
+G2 | At the top of the Pantheon there is a round ___ | hole | they left a round hole
+G2 | In sea water, new ___ form and fill the cracks | crystals | forms new crystals
+G2 | Aspdin made his first cement in his ___ | kitchen | which he had made in his kitchen
+G2 | Monier wanted to make better ___ | flowerpots/flower pots | because his flowerpots kept breaking
+G1 | He strengthened them with wire made of ___ | iron | a net of iron wire
+G2 | ___ takes up more space than iron and breaks the concrete | rust | Rust takes up more space than iron
+G2 | Cement is made by heating ___ | limestone | limestone is heated to about
+G2 | Some researchers add waste from ___ factories | steel | Some add waste from steel factories
+G2 | A new kind of concrete contains ___ that close cracks | bacteria | a concrete that contains bacteria
+@ s4-6 | A lecture on supermarkets | 2
+f: Good morning. In this lecture I'd like to take you for a walk through a place that you know well, and to show you why it looks as it does: the supermarket.
+f: The first one opened in Memphis, Tennessee, in 1916. Until then a customer stood at a counter and told the assistant what he wanted. Clarence Saunders let the customers take the goods themselves. He saved wages, and he discovered by chance that people buy more when they can touch things.
+f: Let's go in. What do you see first? In most shops it's fruit and vegetables. That's not practical, because they'll lie at the bottom of your trolley under the heavy bottles. But the colours create a feeling of freshness, and people who have put something healthy into their trolley are more willing to buy sweets later.
+f: You walk on, normally anticlockwise. Most of us prefer to turn left while pushing a trolley, perhaps because we push with the right hand. The things that everybody needs, such as milk and eggs, are at the very back. On the way you have to pass everything else.
+f: Look at the shelves. The most expensive products are at the level of your eyes. The cheap ones are near the floor, where you have to bend down. There's one exception: what children like is at the level of their eyes.
+f: The trolley itself is a story. When it was invented in 1937, nobody wanted to use it. Young men thought that it looked weak, and women said that they had pushed enough prams. The inventor, Sylvan Goldman, paid some actors to walk around with full trolleys, and after that everybody took one. Since then trolleys have become much larger. In an experiment in which their size was doubled, customers bought about forty per cent more.
+f: Then there's the nose. Many shops have a bakery near the entrance. Often the bread comes frozen from a factory and is only heated there, but the smell makes us hungry, and hungry people buy more.
+f: Is all this dishonest? I'd say that it's a game in which only one side knows the rules. Now you know some of them. My advice is the one that my grandmother gave me, long before there was any research. Write a list, and never go shopping before lunch.
+G1 | Before 1916, customers were served at a ___ | counter | a customer stood at a counter
+G2 | People buy more if they can ___ the goods | touch | when they can touch things
+G2 | The ___ of fruit and vegetables give a feeling of freshness | colours/colors | But the colours create
+G1 | Milk and ___ are found at the back of the shop | eggs | such as milk and eggs
+G2 | The cheapest products are near the ___ | floor | The cheap ones are near the floor
+G2 | In 1937 people refused to use the first ___ | trolleys/trolley | nobody wanted to use it
+G2 | Goldman paid ___ to use his invention | actors | paid some actors
+G2 | Much of the bread arrives ___ from a factory | frozen | the bread comes frozen from a factory
+G2 | The ___ of bread makes customers hungry | smell | but the smell makes us hungry
+G1 | The speaker recommends writing a ___ | list | Write a list
+@ s4-7 | A lecture on volcanoes | 2
+m: Good afternoon. Nearly one in ten people on Earth lives within a hundred kilometres of an active volcano. So the question of whether an eruption can be predicted is not only an academic one.
+m: Why do people live there at all? The first reason is the soil. Volcanic ash contains many minerals, and on the slopes of Vesuvius you can harvest several times a year. Others stay because of hot springs, tourists or simply because their grandparents lived there.
+m: How do scientists watch a volcano? The most important method is listening. When melted rock rises, it breaks the stone above it, and this causes hundreds of small earthquakes, most of them too weak to be felt. If they become more frequent and come closer to the surface, it's time to worry.
+m: The second method is measuring the shape. A volcano swells before an eruption, a little like bread in the oven. Satellites can notice a change of one centimetre. The third is the analysis of gas. If there's suddenly more sulphur dioxide in the air, fresh material has arrived from below. In the past somebody had to climb up with a bottle. Now it's done with drones.
+m: The great success of the method was Pinatubo in the Philippines in 1991. After more than four hundred years of silence the mountain woke up in the spring. The scientists gave a warning, and at least sixty thousand people left the area. Two days later came one of the largest eruptions of the century. To convince people, by the way, the scientists had shown them a video of what such an eruption does to a town. It was more useful than any graph.
+m: There have been failures too. In 1985 a small eruption in Colombia melted the ice on top of Nevado del Ruiz. Mud rolled down the valleys, and more than twenty thousand people died in the town of Armero. There had been a map that showed the danger exactly. But the authorities were afraid of a false alarm, which would have been expensive, and they waited.
+m: That's perhaps the most important lesson. The volcano is only half of the problem. The other half is trust. If people leave their homes three times for nothing, they'll stay at home the fourth time. So experts have learned to speak about probability, and to say openly what they don't know.
+G1 | People live near volcanoes because of the good ___ | soil | The first reason is the soil
+G2 | Rising melted rock causes small ___ | earthquakes | this causes hundreds of small earthquakes
+G2 | Before an eruption, the volcano swells like ___ | bread | a little like bread in the oven
+G2 | Changes of one centimetre can be seen by ___ | satellites | Satellites can notice a change
+G1 | Gas is now collected with ___ | drones | Now it's done with drones
+G2 | Pinatubo had been quiet for more than four hundred ___ | years | After more than four hundred years of silence
+G2 | People were convinced by a ___ | video | had shown them a video
+G2 | In Colombia in 1985, ___ on the mountain melted | ice/the ice | melted the ice on top
+G2 | The town was destroyed by ___ | mud | Mud rolled down the valleys
+G3 | The speaker says that half of the problem is ___ | trust | The other half is trust
+@ s4-8 | A lecture on left-handed people | 3
+f: Good morning. May I ask those of you who are left-handed to raise a hand? The left one, if you like. I can see about a dozen in a hall of a hundred and twenty, and that's exactly what one would expect, because in every country that has been studied the figure is close to ten per cent.
+f: It seems to have been like this for a very long time. We know this from an unexpected source, namely teeth. Early humans held meat between their teeth and cut it with a stone knife. Sometimes the knife slipped and scratched a tooth, and the direction of the scratch shows which hand was used. Cave paintings tell the same story.
+f: Is it inherited? Partly. Two right-handed parents have a left-handed child in about one case in ten, two left-handed parents in about one case in four. But identical twins, who have the same genes, often differ. Ultrasound pictures show that most babies prefer one thumb before they're born, and they usually keep this preference.
+f: In the past left-handed children had a hard time. Teachers tied their hand to the chair or hit it with a ruler. In many languages the word for “left” also means clumsy or dishonest. In Europe this began to change in the middle of the last century. In some countries, however, children are still made to write with the right hand.
+f: Why has evolution kept the minority? There's an interesting theory that has to do with fighting. A left-handed fighter has the advantage of surprise, because his opponents have seldom practised against somebody like him. But this works only as long as he's rare. If half of the population were left-handed, nobody would be surprised. The evidence comes from sport. Among the best boxers and fencers there are far more left-handers than among the best swimmers or gymnasts, who never touch an opponent.
+f: You may have read that left-handed people are more creative or that they die younger. Be careful. The second claim was based on a study from 1991, which compared the ages of people who had died. But older people in that study had often been forced to change their hand as children, and so they were counted as right-handed. When this was taken into account, the difference vanished.
+f: Everyday life still has small difficulties for them. Scissors, tin openers and the desks in this hall were designed for the majority. I apologise on behalf of the university.
+G1 | About ten ___ of people are left-handed | per cent/percent | the figure is close to ten per cent
+G2 | Scratches on ___ show which hand early humans used | teeth | namely teeth
+G2 | Left-handedness is found more often if both ___ are left-handed | parents | two left-handed parents in about one case in four
+G3 | Before birth, most babies prefer one ___ | thumb | most babies prefer one thumb
+G2 | Some teachers hit the left hand with a ___ | ruler | hit it with a ruler
+G3 | A left-handed fighter has the advantage of ___ | surprise | has the advantage of surprise
+G2 | There are many left-handers among top fencers and ___ | boxers | Among the best boxers and fencers
+G2 | A study of 1991 claimed that left-handers die ___ | younger | or that they die younger
+G3 | Many older people in the study had been forced to change as ___ | children | forced to change their hand as children
+G2 | Tin openers and ___ are difficult for left-handers | scissors/desks | Scissors, tin openers and the desks
+@ s4-9 | A lecture on bogs | 3
+m: Good afternoon. Today's landscape is not a popular one. It's wet, it's flat, it looks empty, and in old stories people who go there don't come back. I'm talking about bogs, or peatlands, as scientists call them.
+m: How does a bog form? You need a place where more rain falls than can run off. The most important plant is a moss called sphagnum. It has no roots, and it can hold up to twenty times its own weight in water. While it grows at the top, it dies at the bottom. Because the water contains hardly any oxygen and is acid, the dead plants don't decay. They turn into peat. The layer grows by about one millimetre a year, so a bog ten metres deep is ten thousand years old.
+m: This makes bogs a wonderful archive. Pollen from every century is preserved in them, and we can read from it when people cut down the forests and began to grow grain. More famous are the human bodies. The man from Tollund in Denmark died more than two thousand years ago, and you can still see the beard on his chin. The people who found him in 1950 called the police.
+m: For centuries peat was used as fuel. People cut it into blocks, dried it in the wind and burned it in their stoves. Large areas were also drained in order to grow crops. Today gardeners buy it in bags, usually without knowing where it comes from.
+m: And here we come to the heart of the matter. Peatlands cover only about three per cent of the land, but they store more carbon than all the forests of the world together. As long as they're wet, it stays there. When they're drained, air gets in, the peat begins to decay, and the carbon escapes. Drained bogs produce about five per cent of all the emissions caused by humans. They can also burn. In Indonesia in 2015 the fires were underground and went on for months.
+m: The cure is simple in theory: block the ditches and let the water come back. In practice you have to convince the farmers. In Germany some of them now grow reeds on wet land, which are used for roofs and for building boards. It's a new kind of farming, and the machines for it had to be developed first. They run on wide tracks, like those that are used to prepare ski slopes.
+m: If you want to do something yourself, it's very easy. Next time you buy soil for your plants, look for a bag on which it says “without peat”.
+G2 | The moss sphagnum has no ___ | roots | It has no roots
+G2 | The water in a bog contains very little ___ | oxygen | contains hardly any oxygen
+G2 | A bog grows by about one ___ a year | millimetre/millimeter | about one millimetre a year
+G3 | ___ in the peat shows when people began to grow grain | pollen | Pollen from every century is preserved
+G2 | The ___ of the man from Tollund can still be seen | beard | you can still see the beard
+G1 | Peat was cut into blocks and used as ___ | fuel | For centuries peat was used as fuel
+G3 | Bogs store more ___ than all forests | carbon | they store more carbon than all the forests
+G2 | In Indonesia in 2015 the fires burned ___ | underground | the fires were underground
+G2 | Some German farmers grow ___ on wet land | reeds | now grow reeds on wet land
+G2 | ___ can help by buying soil without peat | gardeners | Today gardeners buy it in bags
+@ s4-10 | A lecture on weather forecasting | 3
+f: Good morning. This morning at least half of you looked at a forecast. You probably complained about it, too. I'd like to show you what an extraordinary achievement it is.
+f: For thousands of years people relied on signs: the colour of the sky in the evening, the behaviour of swallows, pain in old bones. Some of these signs are not bad for the next few hours. But to know what will happen tomorrow, one has to know what the weather is like somewhere else today. And until the nineteenth century no news travelled faster than the storm itself.
+f: This changed with the telegraph. In 1859 a ship called the Royal Charter sank in a storm off Wales, and more than four hundred people drowned. Robert FitzRoy, a British naval officer who had once been Darwin's captain, was convinced that a warning would have been possible. He collected reports by telegraph from fifteen places on the coast and had signals raised in the harbours when a storm was coming. In 1861 he began to publish his predictions in a newspaper, and he invented a new word for them: forecast. He didn't want to call them prophecies.
+f: He was laughed at whenever he was wrong, and the fishing companies complained that their boats stayed in the harbour for nothing. After his death in 1865 the service was stopped. But the fishermen themselves protested, and two years later the warnings came back.
+f: The next step was an idea that came too early. During the First World War Lewis Fry Richardson, who was driving an ambulance in France, tried to calculate the weather. He needed six weeks to work out what would happen in six hours, and the result was completely wrong. His method, however, was right. He imagined a huge hall in which sixty-four thousand people would calculate together. Thirty years later this hall was built, in a manner of speaking. It was the computer.
+f: Today's forecast for five days ahead is about as good as the one for three days was twenty years ago. Progress has come from satellites, and from a clever trick. The computer doesn't calculate the future once but fifty times, each time with slightly different numbers at the beginning. If the results are similar, we can be confident. If they're very different, we should be modest. When you hear of a seventy per cent chance of rain, that's what stands behind it.
+f: There's a limit, though. The air is so sensitive that tiny differences grow quickly. Most researchers believe that the weather can't be predicted for more than about two weeks. In the last few years programs that have learned from old data have become as good as the traditional models, and they need only minutes. But even they haven't moved this limit.
+G1 | Old signs: evening sky, pain in bones, behaviour of ___ | swallows | the behaviour of swallows
+G2 | Forecasts became possible because of the ___ | telegraph | This changed with the telegraph
+G2 | FitzRoy had been the ___ of Darwin's ship | captain | who had once been Darwin's captain
+G2 | Warning ___ were raised in the harbours | signals | had signals raised in the harbours
+G2 | FitzRoy's predictions were printed in a ___ | newspaper | to publish his predictions in a newspaper
+G3 | After his death, the ___ demanded the warnings back | fishermen | But the fishermen themselves protested
+G2 | Richardson drove an ___ in the war | ambulance | who was driving an ambulance
+G2 | He needed six ___ to calculate six hours of weather | weeks | He needed six weeks
+G3 | Today the computer calculates the future ___ times | fifty/50 | but fifty times
+G2 | The limit for predictions is about two ___ | weeks | for more than about two weeks

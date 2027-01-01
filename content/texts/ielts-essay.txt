@@ -1,0 +1,196 @@
+# essay themes. t type (agree, both, problem, outweigh) | task ; v thesis ; w weak thesis x3 ; 1 first idea | support | bad support x3 ; 2 second idea | support ; c conclusion
+t agree | Some people think that all school pupils should wear a uniform. To what extent do you agree or disagree?
+v I agree that uniforms are useful, because they reduce social pressure and save families time and money.
+w School uniforms are a topic that many people discuss today. | In this essay I am going to write about school uniforms and clothes. | Some schools have uniforms and other schools do not have them.
+1 A uniform hides differences in income between pupils. | When everybody wears the same jacket, a child from a poor family is less likely to be laughed at because of cheap clothes. | Many people like wearing beautiful clothes at the weekend. | Uniforms have existed for hundreds of years in some countries. | Teachers usually do not wear a uniform at school.
+2 Uniforms also make everyday life easier. | Parents buy two or three sets a year instead of following every new fashion, and nobody has to decide each morning what to put on.
+c In conclusion, although pupils lose a little freedom, the benefits for equality and for family budgets are more important.
+t both | Some people believe that children should learn a foreign language at primary school. Others think that it is better to wait until secondary school. Discuss both views and give your own opinion.
+v While older pupils learn grammar faster, I believe that an early start is better, because young children are not afraid to speak.
+w Learning languages is very important in the modern world. | There are two views on this question, and both of them are interesting. | English is the most popular foreign language in many countries.
+1 Those who prefer a later start point out that older pupils learn more efficiently. | A twelve-year-old can understand a rule in one lesson that a seven-year-old would need weeks to discover. | Secondary schools are usually larger than primary schools. | Some pupils do not like languages at all. | Languages change over the centuries.
+2 Young children, however, imitate sounds easily and do not mind making mistakes. | In a playful lesson with songs and games they speak from the first day, and this confidence stays with them.
+c To sum up, both ages have advantages, but I am convinced that the courage to speak is best developed early.
+t problem | In many cities the traffic is becoming worse every year. What are the causes of this, and what can be done about it?
+v The main causes are the distance between homes and workplaces and weak public transport, and both can be improved by better planning.
+w Traffic is a big problem and everybody knows it. | I do not like traffic, because I often arrive late. | Cars were invented more than a hundred years ago.
+1 One reason is that many people live far from their work. | Since flats in the centre are expensive, families move to the suburbs and then need a car for every journey. | Cars today are safer than they used to be. | Some people enjoy driving at night. | There are many different types of car.
+2 The most effective solution is fast and frequent public transport. | When a city gives buses their own lanes, they overtake the cars, and some drivers begin to change their habits.
+c In short, traffic grows where people have no alternative, and it will become less only when they are given one.
+t outweigh | More and more people work from home. Do the advantages of this development outweigh the disadvantages?
+v In my opinion the advantages are greater, as long as employees meet their colleagues regularly.
+w Working from home has advantages and disadvantages. | Many companies allow their employees to work from home. | I would like to have a job like this in the future.
+1 The greatest benefit is the time that is saved. | A person who no longer travels for an hour each way gains ten hours a week for family, sport or sleep. | Offices are often in tall buildings. | Some jobs, such as nursing, cannot be done at home. | Computers have become cheaper in recent years.
+2 On the other hand, people who work alone may feel lonely and learn less from others. | A new employee, for example, cannot simply ask the person at the next desk, and small questions remain unanswered.
+c Overall, working from home improves most people's lives, provided that it does not replace personal contact completely.
+t agree | Some people say that advertising aimed at children should be banned. To what extent do you agree?
+v I completely agree, because small children cannot yet tell the difference between information and persuasion.
+w Advertising is everywhere: on television, on the internet and in the street. | Children like colourful advertisements with funny animals. | It is difficult to say whether this is right or wrong.
+1 Young children believe what they are told. | A six-year-old who sees a smiling tiger praising sweet cereals does not understand that somebody is paid for this message. | Companies spend a great deal of money on advertising. | Adults also buy things that they do not need. | Some advertisements are made by famous directors.
+2 Advertising of this kind also causes conflict in families. | Parents who have to refuse the same toy every day become tired and may buy it in the end, even if they cannot afford it.
+c For these reasons I believe that companies should speak to parents and not to their children.
+t both | Some people think that museums should be free for everybody. Others believe that visitors should pay. Discuss both views and give your own opinion.
+v Although museums need money, I think that permanent collections should be free and that only special exhibitions should cost something.
+w Museums show interesting objects from the past. | Some museums are free, and others are not. | I have visited many museums in my life and enjoyed most of them.
+1 Supporters of tickets argue that museums are expensive to run. | Old paintings need constant temperature, guards and insurance, and without income some collections would have to close. | Many museums are closed on Mondays. | Tourists often take photographs of paintings. | Some objects in museums are very small.
+2 Free entry, however, brings in people who would otherwise stay away. | A family with three children may not pay for a visit that could end after twenty minutes, but it will try a free one.
+c To conclude, a mixture of both systems allows museums to survive and still to be open to everybody.
+t problem | In many countries people eat more and more unhealthy food. Why is this happening, and how can people be encouraged to eat better?
+v People choose unhealthy food because it is quick and cheap, so healthy food must become just as easy to get.
+w Unhealthy food is bad for our health. | Everybody should eat more vegetables and less sugar. | There are many recipes for healthy food on the internet.
+1 The most important cause is lack of time. | Parents who come home at seven in the evening are more likely to heat a frozen pizza than to cook a soup. | Pizza was invented in Italy. | Some vegetables are difficult to grow in cold countries. | Restaurants are sometimes very expensive.
+2 Schools are a good place to begin. | If every pupil learns to cook ten simple dishes and gets a proper meal at midday, good habits can develop before bad ones do.
+c In conclusion, advice alone changes little, while small changes in everyday life can change a great deal.
+t outweigh | Many students study abroad for a part of their education. Do the advantages of this outweigh the disadvantages?
+v I am convinced that the benefits are greater than the difficulties, which are mostly temporary.
+w Studying abroad is popular with young people. | There are good universities in many countries. | My cousin studied abroad and came back last year.
+1 Students who live abroad become independent. | They have to open a bank account, solve problems with their landlord and make new friends, all in a foreign language. | Flights are cheaper if you book them early. | Some universities are several hundred years old. | Many students like to travel in the holidays.
+2 It is true that the first months can be hard. | Homesickness and high costs cause some students to give up, especially if nobody prepares them for these problems.
+c All in all, the difficulties pass, but the experience remains useful for a whole life.
+t agree | Some people believe that governments should spend more money on railways than on roads. To what extent do you agree or disagree?
+v I largely agree, since railways carry more people and cause less pollution, although remote areas will always need good roads.
+w Governments have to spend money on many different things. | Railways and roads are both used for transport. | I prefer to travel by train, because I can read a book.
+1 A railway line can move many more people than a motorway. | One full train takes several hundred drivers off the road and needs only a narrow strip of land. | The first railways were built in England. | Train stations often have a café. | Some people are afraid of flying.
+2 Nevertheless, roads cannot be neglected everywhere. | In a mountain village with two hundred inhabitants a railway would never pay, while an ambulance needs a safe road every day.
+c In conclusion, most of the money should go to railways, but not all of it.
+t both | Some people think that it is best to save money for the future. Others believe that it is better to enjoy it now. Discuss both views and give your own opinion.
+v Both attitudes are understandable, but I think that people should first save for emergencies and then spend the rest without guilt.
+w Money plays an important role in our lives. | Some people save money, whereas others spend it. | Nobody knows what will happen in the future.
+1 Saving gives people security. | Somebody who has put aside three months' salary can look for a good job after losing the old one, instead of taking the first offer. | Banks are usually closed on Sundays. | Coins are heavier than banknotes. | Some people win money in a lottery.
+2 On the other hand, a life that consists only of saving is a sad one. | A journey with one's grandparents cannot be postponed for twenty years, however sensible it may be to keep the money.
+c To sum up, the two ideas do not exclude each other if one begins with a reserve.
+t problem | In some countries young people read fewer and fewer books. What are the reasons, and what could be done to change this?
+v Young people read less because telephones offer quicker entertainment, and they will return to books only if reading becomes a pleasure again.
+w Books are important and everybody should read them. | Reading is the favourite hobby of many people. | Some books are boring, and others are interesting.
+1 The telephone competes with the book and usually wins. | It offers a new film every thirty seconds, while a novel may need fifty pages before it becomes exciting. | Novels are often longer than poems. | Libraries keep their books in alphabetical order. | Telephones are sold in different colours.
+2 Schools should give pupils more freedom in what they read. | A boy who loves football will read a whole book about it, even if he has never finished a classic.
+c In conclusion, pressure does not create readers, but choice and time can.
+t outweigh | In many countries people now live longer than ever before. Do the advantages of this outweigh the disadvantages for society?
+v Although longer lives are expensive for the state, I believe that society gains more than it loses.
+w People live longer today than they did in the past. | Old people need respect and help from their families. | Medicine has made great progress in the last hundred years.
+1 Older people contribute a great deal without being paid. | Grandparents who look after small children make it possible for both parents to work, and many charities could not exist without retired volunteers. | Many older people wear glasses. | In some countries people retire earlier than in others. | Hospitals are often built outside the city.
+2 It cannot be denied that the costs are high. | When there are fewer workers for each pensioner, taxes rise or pensions fall, and both lead to conflict.
+c Overall, an older society has to reorganise itself, but it is richer in experience and in help.
+t agree | Some people say that the internet has made people less social. To what extent do you agree or disagree?
+v I disagree, because the internet mostly supports friendships that already exist, even if some people use it to avoid others.
+w The internet is used by billions of people every day. | This question has been discussed for many years. | The internet has changed communication, and communication is important.
+1 For most users the internet is a way of staying in touch. | A student who lives a thousand kilometres from home can have breakfast with her parents on the screen every Sunday. | The internet was developed in the twentieth century. | Some websites are badly designed. | Fast connections are not available everywhere.
+2 There are, however, people who hide behind the screen. | A shy teenager who talks only to strangers in a game may never learn how to deal with a real quarrel.
+c In short, the internet is a tool, and whether it brings people together depends on how they use it.
+t both | Some people think that students should choose subjects that they enjoy. Others believe that they should choose subjects that lead to a good job. Discuss both views and give your own opinion.
+v Employment matters, but I believe that students who enjoy their subject are more likely to succeed in the end.
+w Choosing a subject is an important decision for every student. | There are many different subjects at university. | Some students do not know which subject they should choose.
+1 It is reasonable to think about the labour market. | Studying is expensive, and a graduate who cannot find work may need many years to pay back a loan. | Most universities have a library. | Some jobs are done at night. | Students often live in shared flats.
+2 Interest, on the other hand, leads to better results. | Somebody who is curious reads more than is required and does not give up after the first failure, and employers notice this.
+c To conclude, students should look at the job market but should not choose a subject that leaves them cold.
+t problem | Many people today have too little physical activity. What problems does this cause, and what solutions can you suggest?
+v Lack of movement damages both body and mind, and the best solution is to build activity into everyday life.
+w Sport is healthy and also a lot of fun. | Many people are lazy and do not want to do sport. | Football is the most popular sport in the world.
+1 People who sit all day become ill more often. | Doctors see more patients with back pain, heart disease and poor sleep, and the treatment costs society a great deal. | Chairs can be made of wood or plastic. | Professional athletes train twice a day. | Some illnesses are caused by bacteria.
+2 Activity must not depend on will power alone. | If cycling to school is safe and the stairs are easier to find than the lift, people move without having to decide to do so.
+c In conclusion, cities and schools can do more for our health than any gym.
+t outweigh | In many cities tall buildings are replacing small houses. Do the advantages of this outweigh the disadvantages?
+v In my view the advantages are greater only if enough green space is kept between the towers.
+w There are many tall buildings in modern cities. | Some people like tall buildings, but others do not. | Tall buildings are higher than small houses.
+1 Tall buildings save land. | A tower for three hundred families needs the same ground as ten houses, so the city does not have to grow into fields and forests. | Some towers have a restaurant on the top floor. | Lifts have to be checked once a year. | Small houses are often painted in bright colours.
+2 However, life in a tower can be anonymous. | People who meet only in the lift hardly know their neighbours and are less likely to help one another.
+c All in all, tall buildings are a good answer to growing cities, but they need parks and places to meet.
+t agree | Some people believe that zoos should be closed. To what extent do you agree or disagree?
+v I agree only in part: bad zoos should be closed, but good ones protect species that would otherwise disappear.
+w Zoos are places where you can see many animals. | I think that animals are beautiful and interesting. | Zoos are a controversial topic with many different aspects.
+1 Keeping large animals in small cages is cruel. | An elephant that walks thirty kilometres a day in nature cannot be healthy on the space of a tennis court. | Elephants are larger than lions. | Some visitors come by bus. | Zoos sell ice cream in the summer.
+2 Modern zoos, on the other hand, can save species. | Several animals that had died out in the wild were bred in zoos and later set free again.
+c In conclusion, we should ask not whether zoos should exist but how good they have to be.
+t both | Some people think that parents should decide how much time children spend in front of a screen. Others say that children should learn to decide for themselves. Discuss both views and give your own opinion.
+v Small children need clear rules, but in my opinion these should gradually be replaced by responsibility.
+w Children spend a lot of time in front of screens nowadays. | Screens can be found in every home and every school. | Parents love their children and want the best for them.
+1 Young children cannot stop by themselves. | Games are designed in such a way that there is always one more level, and even adults find it hard to put them down. | Screens have become thinner. | Many games are made in Asia. | Some parents grew up without a computer.
+2 Yet rules alone do not prepare teenagers for adult life. | A boy who was controlled until the day he left home may play all night in his first month at university.
+c To sum up, parents should begin with rules and end with trust.
+t problem | Large amounts of food are thrown away every day. What are the causes of this, and what can be done?
+v Food is wasted because it is cheap and because people buy without planning, so both shops and households have to change.
+w Wasting food is very bad, because some people are hungry. | Food is necessary for everybody. | A lot of food is produced in the world every year.
+1 Many people buy more than they need. | Offers such as “three for the price of two” lead them to take home food that spoils before anybody can eat it. | Supermarkets are open late in the evening. | Fruit contains many vitamins. | Some people prefer to eat in restaurants.
+2 Shops could pass on what they cannot sell. | In some countries supermarkets must give good food to charities instead of throwing it away, and this feeds thousands of people.
+c In conclusion, waste can be reduced if food is given its true value again.
+t outweigh | Some companies let their employees work four days a week for the same pay. Do the advantages outweigh the disadvantages?
+v I think that the advantages are greater for most office jobs, though not for every profession.
+w Most people work five days a week. | A four-day week is a new idea that some companies have tried. | People like to have free time, and so do I.
+1 Rested employees work better. | In several trials the same amount of work was done in less time, because meetings became shorter and people were ill less often. | Weekends are usually on Saturday and Sunday. | Some employees drink a lot of coffee. | Offices need heating in the winter.
+2 In other jobs the idea is difficult to realise. | A hospital cannot treat its patients faster, so it would have to find additional nurses, who are already scarce.
+c Overall, a shorter week is worth trying wherever results matter more than hours.
+t agree | Some people think that history is no longer a useful school subject. To what extent do you agree or disagree?
+v I strongly disagree, because history teaches pupils to question what they are told.
+w History is about events that happened in the past. | There are many useful subjects at school. | Some pupils are good at history, and others are good at mathematics.
+1 History trains critical thinking. | Pupils who compare two reports of the same battle learn that every text is written by somebody with an interest. | Some battles lasted only one day. | History books can be very heavy. | Kings usually lived in castles.
+2 It also helps us to understand the present. | Many borders, holidays and conflicts cannot be explained without the events that led to them.
+c For these reasons history remains useful, even if it does not teach pupils how to repair a computer.
+t both | Some people prefer to live in a big city. Others think that life in a small town is better. Discuss both views and give your own opinion.
+v Big cities offer more opportunities, but I believe that small towns are better for families with children.
+w People live in big cities, small towns and villages. | Life is different in different places. | I was born in a big city and have lived there ever since.
+1 Cities attract people with work and culture. | A young designer or musician will find more employers, concerts and like-minded people there than anywhere else. | Cities usually have several railway stations. | Some city streets are very old. | Rain falls in cities as well as in the country.
+2 Small towns, however, give people time and space. | Children can walk to school alone, and a family can afford a flat in which everybody has a room.
+c In the end the better place depends on one's stage of life.
+t problem | In some countries there are not enough teachers. What are the causes of this, and how can the situation be improved?
+v The profession has lost its attraction because of low pay and heavy workloads, and both have to be addressed.
+w Teachers are very important for our children. | I had a wonderful teacher at primary school. | There are teachers for many different subjects.
+1 Many young people choose better-paid jobs. | A graduate in physics can often earn twice as much in industry as in a school, without having to mark tests at the weekend. | Physics is a difficult subject. | Schools are closed in the summer. | Most classrooms have a board.
+2 Teachers need relief from tasks that others could do. | If assistants took over forms and supervision, teachers could concentrate on their lessons and would stay in the job longer.
+c To conclude, money helps to win teachers, but better working conditions are needed to keep them.
+t outweigh | Shopping on the internet is becoming more popular than shopping in town. Do the advantages of this development outweigh the disadvantages?
+v For individual customers the advantages are clear, but for towns as a whole I think that the disadvantages are greater.
+w You can buy almost everything on the internet today. | Shopping is something that everybody has to do. | Some people shop on the internet every day.
+1 Customers save time and can compare prices. | Somebody in a small village can choose between hundreds of products without leaving the house. | Parcels are often made of brown paper. | Some shops play music. | Prices usually end in ninety-nine.
+2 Town centres, however, lose their life. | When shops close, there are fewer jobs and fewer reasons to go into town, and the cafés soon follow.
+c In conclusion, we gain convenience, but we may lose the places where we used to meet.
+# the themes below are used only in mock tests
+t agree | Some people think that public transport should be free for everybody. To what extent do you agree or disagree?
+v I disagree, because the money would be better spent on more frequent services, with free tickets for those who really need them.
+1 Free tickets do not improve the service. | A bus that comes once an hour remains useless to most people, even if nobody has to pay for it.
+2 Help should go to those with low incomes. | Pupils, students and the unemployed can be given free passes at a small part of the cost.
+c In conclusion, quality attracts more passengers than a price of zero.
+t outweigh | In some schools pupils use tablets instead of printed books. Do the advantages of this outweigh the disadvantages?
+v In my opinion the disadvantages are greater for young pupils, while older ones can profit from tablets.
+1 Tablets are light and can be updated. | A single device replaces six heavy books and can show a film of an experiment that would be too dangerous in class.
+2 But they also distract. | Pupils who read on a screen are only one touch away from a game, and young children find it hard to resist.
+c All in all, tablets should supplement books and not replace them.
+t both | Some people think that prisons should punish criminals. Others believe that they should prepare them for a normal life. Discuss both views and give your own opinion.
+v Punishment is necessary, but I believe that society is safer if prisoners learn something while they are in prison.
+1 Victims expect justice. | If a serious crime had no consequences, people would lose their trust in the law and might take revenge themselves.
+2 Most prisoners will be released one day. | A man who has learned a trade in prison is more likely to find work and less likely to steal again.
+c To sum up, a prison sentence should take away freedom but not the future.
+t problem | In many countries fewer children are being born. What problems can this cause, and what measures could governments take?
+v An ageing population leads to a lack of workers and to high costs, and governments should make it easier to combine work and family.
+1 There will be too few people to do the work. | Hospitals and building companies already have difficulties in finding staff, and the situation will become worse when large age groups retire.
+2 Young couples need time and security. | Where kindergartens are cheap and both parents can share their leave, families tend to have as many children as they wish.
+c In conclusion, no government can order people to have children, but it can remove the obstacles.
+t agree | Some people believe that it is the responsibility of every individual to protect the environment, and not that of governments. To what extent do you agree?
+v I disagree, since individuals can do little unless governments set the rules.
+1 Individual decisions have limited effects. | Somebody who wants to travel by train cannot do so if there is no line.
+2 Laws change the behaviour of everybody at once. | When lead was forbidden in petrol, the air improved within a few years, although hardly any driver had asked for it.
+c In short, personal effort is valuable, but it cannot take the place of policy.
+t both | Some people think that competition at school is good for children. Others believe that children should learn to cooperate. Discuss both views and give your own opinion.
+v A little competition can motivate pupils, but I think that cooperation prepares them better for life.
+1 Competition can bring out the best in some children. | A pupil who wants to win a mathematics contest may practise for months with great pleasure.
+2 In most professions, however, people work in teams. | Engineers who hide their ideas from one another do not build good bridges.
+c To conclude, competition is the salt in the soup, but cooperation is the soup.
+t outweigh | Many people now get their news from social media instead of newspapers. Do the advantages of this outweigh the disadvantages?
+v I believe that the disadvantages are greater, because speed has become more important than accuracy.
+1 Social media are fast and open to everybody. | During a storm or an accident, witnesses can send pictures long before a journalist arrives.
+2 But nobody checks what is published. | A false report with a shocking picture reaches thousands of people before it is corrected, and few of them see the correction.
+c Overall, social media can tell us that something has happened, but not reliably what.
+t problem | In many cities there is a lack of affordable housing. What are the causes, and what solutions can you suggest?
+v Prices rise because cities grow faster than the number of flats, so more homes have to be built and empty ones used.
+1 More people move to the cities than there are homes for. | Young people follow the jobs, while new buildings take years to plan and are often designed for the rich.
+2 Cities can build themselves and make rules. | Vienna, for example, owns a large number of flats, and this keeps rents lower than in comparable cities.
+c In conclusion, housing cannot be left to the market alone.
+t agree | Some people say that success in life comes from hard work, and not from luck. To what extent do you agree or disagree?
+v I agree only partly, because hard work is necessary, but it is not enough.
+1 Without effort, talent is wasted. | Musicians practise for thousands of hours before anybody calls them gifted.
+2 Chance decides where we begin. | A child who is born in a country at war has fewer opportunities than one in a peaceful city, however hard both of them work.
+c To sum up, we should work as if everything depended on us and be modest if we succeed.
+t outweigh | Tourism brings large numbers of visitors to small and beautiful places. Do the advantages of this outweigh the disadvantages?
+v In my view the advantages are greater only where the number of visitors is limited.
+1 Tourism creates work. | In many mountain villages young people would have to leave if there were no hotels, guides and restaurants.
+2 Too many guests destroy what they came to see. | Where flats are rented only to tourists, the inhabitants move away, and the village becomes a stage.
+c In conclusion, tourism is like salt: a small amount improves life, and too much makes it impossible.

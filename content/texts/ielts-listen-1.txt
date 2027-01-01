@@ -1,0 +1,415 @@
+# section 1: everyday conversations, ten gaps each; the details change from variant to variant
+@ flat | Renting a room | 1
+& name sp | Kramer ; K-R-A-M-E-R | Nolan ; N-O-L-A-N | Becker ; B-E-C-K-E-R | Ellis ; E-L-L-I-S | Hayes ; H-A-Y-E-S | Jarvis ; J-A-R-V-I-S
+= street | Mill | Station | Garden | Bridge | Church | Harbour
+& rent wrong | 420 ; 450 | 385 ; 400 | 510 ; 530 | 465 ; 480 | 395 ; 415
+= incl | water | heating | internet | electricity
+= room | desk | wardrobe | bookcase | sofa
+& day day2 | Tuesday ; Thursday | Tuesday ; Friday | Tuesday ; Monday | Tuesday ; Saturday | Thursday ; Tuesday | Thursday ; Friday | Thursday ; Monday | Thursday ; Saturday | Friday ; Tuesday | Friday ; Thursday | Friday ; Monday | Friday ; Saturday | Monday ; Tuesday | Monday ; Thursday | Monday ; Friday | Monday ; Saturday | Saturday ; Tuesday | Saturday ; Thursday | Saturday ; Friday | Saturday ; Monday
+= time | 4.15 | 5.30 | 6.45 | 2.20 | 3.10
+= bus | 17 | 42 | 68 | 91 | 26
+= pet | smoke | have pets | have parties
+= doc | student card | passport | bank statement | driving licence
+f: Hello, City Rooms, how can I help you?
+m: Hi, I'm calling about the room that you advertised. Is it still free?
+f: It is. Can I take your surname first?
+m: Yes, it's {name}. That's {sp}.
+f: Thank you. The room is in {street} Street, on the second floor.
+m: And how much is the rent?
+f: The website says {wrong} pounds a month, but the owner has changed it. It's now {rent} pounds.
+m: Oh, good. Does that include the bills?
+f: It includes the {incl}. You pay for everything else yourself.
+m: I see. What furniture is there?
+f: A bed and two chairs, and we've just bought a new {room}.
+m: Great. And how would I get to the university from there?
+f: The number {bus} bus stops in front of the house. It takes about ten minutes.
+m: Are there any rules I should know about?
+f: Only one that matters. The owner doesn't allow tenants to {pet} in the house.
+m: That's fine with me. When could I see the room?
+f: How about {day2}? No, wait, I'm away then. Could you come on {day}?
+m: Yes, in the afternoon.
+f: Then let's say at {time}. Please bring your {doc}, because we need to make a copy.
+m: I will. Thank you very much.
+G1 | Surname: ___ | {name} | That's {sp}
+G1 | Address: ___ Street | {street} | The room is in
+G2 | Rent per month: £___ | {rent} | It's now {rent} pounds
+G1 | The rent includes ___ | {incl}/the {incl} | It includes the
+G1 | New piece of furniture: a ___ | {room} | we've just bought a new
+G1 | Bus to the university: number ___ | {bus} | The number {bus} bus
+G2 | Tenants must not ___ in the house | {pet} | doesn't allow tenants to
+G2 | Day of the visit: ___ | {day} | Could you come on
+G1 | Time of the visit: ___ p.m. | {time} | Then let's say at
+G2 | Bring: ___ | {doc}/your {doc}/a {doc} | Please bring your
+@ dentist | Registering at a clinic | 1
+& name sp | Pruett ; P-R-U-E-T-T | Lowell ; L-O-W-E-L-L | Dalby ; D-A-L-B-Y | Quinn ; Q-U-I-N-N | Vance ; V-A-N-C-E
+= bday | 14th March | 3rd June | 22nd August | 30th January | 19th November
+= code | LR4 7TB | SK9 2HD | BN3 5WE | CF8 6PG
+= phone | 0770 416 952 | 0770 638 217 | 0770 925 840 | 0770 381 476
+= job | nurse | waiter | lorry driver | music teacher | gardener
+= ill | asthma | bad headaches | back pain | insomnia
+= allergy | nuts | penicillin | milk | eggs | cats
+= sport | swimming | cycling | climbing | running
+= doc | Wong | Foster | Patel | Green
+& app app2 | Wednesday ; Monday | Wednesday ; Friday | Wednesday ; Thursday | Monday ; Wednesday | Monday ; Friday | Monday ; Thursday | Friday ; Wednesday | Friday ; Monday | Friday ; Thursday | Thursday ; Wednesday | Thursday ; Monday | Thursday ; Friday
+m: Good morning, Park Lane Clinic.
+f: Good morning. I've just moved here, and I'd like to register with a doctor.
+m: Of course. What's your family name?
+f: It's {name}, {sp}.
+m: And your date of birth?
+f: The {bday}, 1998.
+m: Thank you. I need your postcode.
+f: It's {code}.
+m: And a telephone number?
+f: My mobile is {phone}.
+m: Lovely. What do you do for a living?
+f: I work as a {job}.
+m: Do you have any health problems that we should know about?
+f: Not really. I had {ill} for some years, but that's under control now.
+m: I'll write it down anyway. Are you allergic to anything?
+f: Yes, to {allergy}.
+m: And do you do any sport?
+f: I go {sport} twice a week, if I can find the time.
+m: Very good. You'll be with Doctor {doc}. She's new here, and everybody likes her.
+f: When could I see her?
+m: She's free on {app2} morning.
+f: I'm afraid I'm at work then. Is there anything on {app}?
+m: Yes, at nine. I'll put you down for that.
+G1 | Family name: ___ | {name} | It's {name}
+G1 | Date of birth: ___ 1998 | {bday} | 1998
+G2 | Postcode: ___ | {code} | It's {code}
+G2 | Mobile number: ___ | {phone} | My mobile is
+G1 | Job: ___ | {job}/a {job} | I work as a
+G2 | Past health problem: ___ | {ill} | I had {ill}
+G1 | Allergic to: ___ | {allergy} | Yes, to
+G2 | Sport, twice a week: ___ | {sport} | I go {sport}
+G1 | Name of the doctor: Dr ___ | {doc} | You'll be with Doctor
+G2 | Day of the appointment: ___ | {app} | Is there anything on
+@ bike | Hiring bicycles | 1
+& name sp | Tobin ; T-O-B-I-N | Marsh ; M-A-R-S-H | Ingram ; I-N-G-R-A-M | Calder ; C-A-L-D-E-R | Woods ; W-O-O-D-S
+= n | two | three | four | five
+= days | three | four | six | ten
+& price wrong | 14 ; 18 | 16 ; 19 | 12 ; 15 | 22 ; 25 | 17 ; 20
+= dep | 50 | 80 | 120 | 60
+= free | helmet | map | lock | water bottle
+= extra | child seat | basket | rain jacket | phone holder
+= close | 6.30 | 7.15 | 5.45 | 8.00
+= place | harbour | castle | station | market
+= road | lighthouse | old mill | waterfall | beach
+= hotel | Seaview | Crown | Maple | Anchor
+f: Coastline Bikes, good afternoon.
+m: Hello. My family and I are coming next week, and we'd like to hire some bicycles.
+f: How many do you need?
+m: There are {n} of us, so {n} bicycles, please.
+f: No problem. And for how long?
+m: For {days} days.
+f: Then you get a reduction. Normally it's {wrong} pounds a day for each bike, but for you it's {price} pounds.
+m: That's very kind. Do we have to leave a deposit?
+f: Yes, {dep} pounds for each bike. You get it back when you return them.
+m: Is there anything else included?
+f: Everybody gets a {free} without paying extra.
+m: And could we also have a {extra}?
+f: We have one left. That's two pounds a day. I'll keep it for you.
+m: Where exactly is your shop?
+f: It's right next to the {place}. You can't miss it. But please remember that we close at {close} in the evening.
+m: All right. Is there a nice route for beginners?
+f: I'd suggest the path to the {road}. It's flat, and there are hardly any cars.
+m: Sounds perfect. My name is {name}, by the way. {sp}.
+f: And where will you be staying?
+m: At the {hotel} Hotel.
+f: I know it well. See you next week, then.
+G1 | Number of bicycles: ___ | {n} | There are {n} of us
+G1 | Length of hire: ___ days | {days} | For {days} days
+G2 | Price per bike per day: £___ | {price} | but for you it's
+G1 | Deposit for each bike: £___ | {dep} | Yes, {dep} pounds
+G1 | Included in the price: a ___ | {free} | Everybody gets a
+G2 | Extra equipment: a ___ | {extra} | And could we also have
+G1 | The shop is next to the ___ | {place} | It's right next to the
+G2 | The shop closes at ___ p.m. | {close} | please remember that we close at
+G2 | Easy route: path to the ___ | {road} | I'd suggest the path
+G2 | Name of customer: ___ | {name} | My name is
+@ lost | A lost bag | 1
+& name sp | Fenton ; F-E-N-T-O-N | Gould ; G-O-U-L-D | Hobbs ; H-O-B-B-S | Mercer ; M-E-R-C-E-R | Yates ; Y-A-T-E-S
+= line | Central | Northern | Victoria | Airport
+& time wrong | 8.40 ; 8.20 | 7.55 ; 7.35 | 9.25 ; 9.05 | 6.50 ; 6.30
+= col | green | brown | dark blue | red | grey
+= mat | leather | canvas | wool | plastic
+= in1 | camera | dictionary | umbrella | tablet
+= in2 | keys | glasses | gloves | tickets
+= mark | star | flower | bird | heart
+= dest | Oxford | Bristol | Leeds | York | Derby
+= phone | 0790 553 218 | 0790 274 681 | 0790 816 035 | 0790 462 397
+= fee | 5 | 6 | 8 | 12
+m: Lost property office, can I help you?
+f: I hope so. I left my bag on the train this morning.
+m: I'm sorry to hear that. Which line was it?
+f: The {line} Line. I was going to {dest}.
+m: And when did the train leave?
+f: At {wrong}. No, that's when I got to the station. It left at {time}.
+m: What does the bag look like?
+f: It's quite small and {col}, and it's made of {mat}.
+m: Is there anything special about it, so that we can recognise it?
+f: Yes, there's a small white {mark} on the front. My daughter painted it.
+m: That helps. And what was in it?
+f: My {in1}, which was quite expensive. And my {in2}, which I need every day.
+m: No money?
+f: No, luckily my purse was in my coat.
+m: Right. I need your name.
+f: {name}. {sp}.
+m: And a number where we can reach you?
+f: {phone}.
+m: If we find it, there's a charge of {fee} pounds when you collect it. Is that all right?
+f: Of course. Thank you for your help.
+G1 | Train line: ___ Line | {line} | The {line} Line
+G1 | Going to: ___ | {dest} | I was going to
+G2 | Train left at: ___ a.m. | {time} | It left at
+G1 | Colour of bag: ___ | {col} | It's quite small and
+G1 | Material: ___ | {mat} | it's made of
+G2 | There is a white ___ on the front | {mark} | there's a small white
+G2 | Most expensive thing in the bag: ___ | {in1} | My {in1}, which
+G1 | Name: ___ | {name} | {sp}
+G2 | Telephone: ___ | {phone} | {phone}
+G1 | Charge: £___ | {fee} | there's a charge of
+@ course | Booking an evening class | 2
+& name sp | Aldous ; A-L-D-O-U-S | Brandt ; B-R-A-N-D-T | Conway ; C-O-N-W-A-Y | Everitt ; E-V-E-R-I-T-T | Sutton ; S-U-T-T-O-N
+= subj | pottery | photography | Spanish | cooking | drawing
+& lev no | intermediate ; beginners' | beginners' ; advanced | advanced ; intermediate
+& day day2 | Monday ; Tuesday | Monday ; Wednesday | Monday ; Thursday | Tuesday ; Monday | Tuesday ; Wednesday | Tuesday ; Thursday | Wednesday ; Monday | Wednesday ; Tuesday | Wednesday ; Thursday | Thursday ; Monday | Thursday ; Tuesday | Thursday ; Wednesday
+= start | 12th September | 4th October | 21st January | 8th February
+= weeks | eight | ten | twelve | six
+= room | 14 | 23 | 31 | 7
+& fee full | 95 ; 130 | 110 ; 145 | 75 ; 105 | 84 ; 112
+= bring | apron | notebook | scissors | lunch box
+= park | cinema | library | supermarket | swimming pool
+= pay | bank transfer | credit card | cheque
+m: Hillside College, evening classes.
+f: Hello. I'd like to book a place on your {subj} course.
+m: Certainly. Is that the {no} group?
+f: No, I think the {lev} group would be right for me.
+m: Let me see. That group used to meet on {day2}, but this year it's on {day} evenings, from seven to nine.
+f: That's even better. When does it start?
+m: On {start}, and it runs for {weeks} weeks.
+f: And what does it cost?
+m: The full price is {full} pounds. Are you a student?
+f: Yes, I am.
+m: Then you pay only {fee} pounds.
+f: Wonderful. Where do we meet?
+m: In room {room}, on the ground floor.
+f: Do I have to bring anything?
+m: The college provides most things, but you'll need your own {bring}.
+f: All right. And is there somewhere to park?
+m: The college car park is closed in the evening, but you can use the one behind the {park}. It's free after six.
+f: Thanks. My name is {name}, that's {sp}.
+m: And how would you like to pay?
+f: By {pay}, if that's possible.
+m: Of course. I'll send you the details by email.
+G1 | Course: ___ | {subj} | book a place on your
+G2 | Level: ___ | {lev} | would be right for me
+G2 | Evening: ___ | {day} | but this year it's on
+G1 | First class: ___ | {start} | On {start}
+G1 | Number of weeks: ___ | {weeks} | it runs for
+G2 | Price for the student: £___ | {fee} | Then you pay only
+G1 | Room: ___ | {room} | In room
+G2 | Students need their own ___ | {bring} | you'll need your own
+G2 | Parking: behind the ___ | {park} | use the one behind the
+G2 | Payment by ___ | {pay} | By {pay}
+@ party | Planning a birthday dinner | 2
+& name sp | Osborne ; O-S-B-O-R-N-E | Radley ; R-A-D-L-E-Y | Hewitt ; H-E-W-I-T-T | Lyons ; L-Y-O-N-S | Pascoe ; P-A-S-C-O-E
+& n wrong | 24 ; 20 | 35 ; 30 | 18 ; 15 | 42 ; 40
+= date | 9th May | 16th July | 28th October | 2nd December
+= hall | garden | river | tower | library
+= food | fish | chicken | vegetable curry | mushroom pie
+= diet | wheat | sugar | cheese | shellfish
+& price low | 32 ; 28 | 27 ; 23 | 45 ; 39 | 38 ; 34
+= music | piano | guitar | violin | jazz band
+= age | sixtieth | eightieth | fiftieth | seventieth
+= cake | lemon | chocolate | carrot | coffee
+= until | 11.30 | 10.45 | midnight | 11.15
+f: The Old Mill Restaurant, Sophie speaking.
+m: Hello. I'm planning a dinner for my father's {age} birthday, and I'd like to ask about a private room.
+f: Lovely. What date are you thinking of?
+m: The {date}. It's a Saturday, I believe.
+f: Yes, we're free that evening. How many guests will there be?
+m: At first we said {wrong}, but the list has grown. It's {n} now.
+f: Then I'd recommend the {hall} room. It's the prettiest one we have.
+m: And the menus?
+f: There's one for {low} pounds a person and one for {price} pounds, which includes drinks.
+m: We'll take the one with drinks. What's the main course?
+f: There's beef, or you can have {food}.
+m: The second one, please. Oh, and my aunt can't eat {diet}.
+f: I'll tell the kitchen. Would you like a birthday cake?
+m: Yes, my father's favourite is {cake} cake.
+f: We can do that. And what about music?
+m: My sister plays the {music}, so she'll look after that. How long can we stay?
+f: Until {until}. After that the neighbours complain.
+m: That's late enough for us. My name is {name}, spelled {sp}.
+f: Thank you. I'll send you a confirmation today.
+G1 | Occasion: father's ___ birthday | {age} | I'm planning a dinner
+G1 | Date: ___ | {date} | It's a Saturday
+G2 | Number of guests: ___ | {n} | It's {n} now
+G1 | Name of room: the ___ room | {hall} | Then I'd recommend
+G2 | Price per person: £___ | {price} | which includes drinks
+G2 | Main course: ___ | {food} | or you can have
+G2 | One guest cannot eat ___ | {diet} | my aunt can't eat
+G1 | Cake: ___ | {cake} | my father's favourite is
+G2 | The party must end at ___ | {until} | Until {until}
+G1 | Customer's name: ___ | {name} | spelled {sp}
+@ job | A summer job | 2
+& name sp | Keating ; K-E-A-T-I-N-G | Ashby ; A-S-H-B-Y | Doyle ; D-O-Y-L-E | Franks ; F-R-A-N-K-S | Teale ; T-E-A-L-E
+= work | tickets | ice cream | souvenirs | sandwiches
+= zoo | Riverside | Woodland | Hilltop | Lakeside
+= age | 16 | 17 | 18
+& wage old | 11.20 ; 10.80 | 12.40 ; 11.90 | 10.95 ; 10.50 | 13.10 ; 12.60
+= hours | 25 | 30 | 20 | 35
+& dayoff dayoff2 | Monday ; Wednesday | Monday ; Thursday | Monday ; Tuesday | Wednesday ; Monday | Wednesday ; Thursday | Wednesday ; Tuesday | Thursday ; Monday | Thursday ; Wednesday | Thursday ; Tuesday | Tuesday ; Monday | Tuesday ; Wednesday | Tuesday ; Thursday
+= meal | lunch | breakfast | dinner
+= wear | black trousers | white shirt | dark shoes | green jacket
+= lang | French | German | Italian | Chinese
+= ref | teacher | former employer | sports coach | neighbour
+= begin | 1st July | 15th June | 22nd June | 6th July
+m: {zoo} Zoo, personnel office.
+f: Hello, I've seen that you're looking for students for the summer. What would the work be?
+m: Mainly selling {work} at the entrance.
+f: I'd like that. How old do I have to be?
+m: At least {age}.
+f: That's all right. And what do you pay?
+m: Last year it was {old} pounds an hour. This summer it'll be {wage}.
+f: Good. How many hours a week is it?
+m: About {hours}. We're open every day, so you'd work at weekends, but you'd have {dayoff2}, sorry, I mean {dayoff}, free.
+f: Do I have to bring my own food?
+m: No, you get {meal} in the staff canteen.
+f: Is there a uniform?
+m: We give you a T-shirt. We only ask you to wear {wear} with it.
+f: No problem. I speak {lang}, by the way.
+m: Excellent, we have a lot of visitors who'll be pleased about that. Could you send us a letter from somebody who knows you, a {ref}, for example?
+f: I'll ask for one. When would I start?
+m: On {begin}. May I have your name?
+f: {name}, that's {sp}.
+G1 | Place of work: ___ Zoo | {zoo} | personnel office
+G1 | The job: selling ___ | {work} | Mainly selling
+G1 | Minimum age: ___ | {age} | At least
+G2 | Pay per hour: £___ | {wage} | This summer it'll be
+G1 | Hours per week: about ___ | {hours} | About {hours}
+G2 | Free day: ___ | {dayoff} | I mean {dayoff}
+G2 | The zoo provides ___ for the staff | {meal} | you get {meal}
+G2 | The applicant speaks ___ | {lang} | I speak {lang}
+G2 | Letter from a ___ | {ref} | send us a letter from somebody
+G1 | First day: ___ | {begin} | On {begin}
+@ move | A removal company | 2
+& name sp | Whitlock ; W-H-I-T-L-O-C-K | Garner ; G-A-R-N-E-R | Selby ; S-E-L-B-Y | Morley ; M-O-R-L-E-Y | Ingham ; I-N-G-H-A-M
+= from | Elm | Park | Castle | Victoria
+= town | Preston | Lincoln | Dover | Norwich
+& date date2 | 11th April ; 18th April | 11th April ; 3rd May | 11th April ; 26th March | 18th April ; 11th April | 18th April ; 3rd May | 18th April ; 26th March | 3rd May ; 11th April | 3rd May ; 18th April | 3rd May ; 26th March | 26th March ; 11th April | 26th March ; 18th April | 26th March ; 3rd May
+= floor | third | fourth | fifth | sixth
+= big | piano | washing machine | fish tank | wardrobe
+= boxes | 30 | 45 | 50 | 60
+& price base | 640 ; 580 | 720 ; 650 | 510 ; 470 | 875 ; 800
+= careful | mirror | lamp | painting | clock
+= keep | garage | cellar | garden | office
+= hour | 7.30 | 8.15 | 8.45 | 9.20
+f: Swift Removals, good morning.
+m: Good morning. We're moving house next month and need some help.
+f: Where are you moving from?
+m: From {from} Road, here in the city, to {town}.
+f: And when would that be?
+m: We had planned the {date2}, but the new house isn't ready. So it's the {date}.
+f: Is it a house or a flat?
+m: A flat on the {floor} floor, and I'm afraid the lift is very small.
+f: I see. Is there anything particularly heavy?
+m: Only the {big}. It took four men to bring it in.
+f: I'll send four, then. How many boxes do you expect?
+m: I'd say about {boxes}.
+f: The basic price is {base} pounds. With insurance it comes to {price}.
+m: I'd prefer it with insurance. There's an old {careful} that belonged to my grandmother, and I'm worried about it.
+f: We'll wrap it in blankets and put it in the front of the lorry.
+m: Thank you. Some of the things can go straight into the {keep} of the new house.
+f: Just put a red label on them. We'd be with you at {hour} in the morning.
+m: That's fine. My name is {name}. I'll spell it: {sp}.
+G1 | Present address: ___ Road | {from} | From {from} Road
+G1 | Moving to: ___ | {town} | here in the city
+G2 | Date: ___ | {date} | So it's the
+G1 | The flat is on the ___ floor | {floor} | A flat on the
+G1 | Heaviest object: the ___ | {big} | Only the
+G1 | Number of boxes: about ___ | {boxes} | I'd say about
+G2 | Price with insurance: £___ | {price} | With insurance it comes to
+G2 | Special care needed for an old ___ | {careful} | There's an old
+G2 | Things with a red label go into the ___ | {keep} | Some of the things can go
+G1 | Arrival of the workers: ___ a.m. | {hour} | We'd be with you at
+@ tour | Joining a walking tour | 2
+& name sp | Lindqvist ; L-I-N-D-Q-V-I-S-T | Haddad ; H-A-D-D-A-D | Novak ; N-O-V-A-K | Ferrara ; F-E-R-R-A-R-A | Okafor ; O-K-A-F-O-R
+= theme | ghosts | street art | famous writers | old bridges
+= meet | fountain | statue | theatre | post office
+& time time2 | 10.15 ; 2.30 | 10.15 ; 6.45 | 10.15 ; 9.40 | 2.30 ; 10.15 | 2.30 ; 6.45 | 2.30 ; 9.40 | 6.45 ; 10.15 | 6.45 ; 2.30 | 6.45 ; 9.40 | 9.40 ; 10.15 | 9.40 ; 2.30 | 9.40 ; 6.45
+= long | two | three | five | four
+& adult child | 14 ; 8 | 16 ; 9 | 12 ; 5 | 18 ; 11
+= guide | historian | journalist | retired teacher | history student
+= stop | bakery | tea room | chocolate shop | cheese market
+= shoes | comfortable shoes | warm clothes | a hat | an umbrella
+= cancel | 24 | 12 | 48 | 36
+= mail | tours | walks | info | booking
+m: City Walks, hello.
+f: Hello. I've read about your tour on {theme}. Are there any places left for tomorrow?
+m: Yes, a few. Where did you hear about us?
+f: At the hotel. How long does the walk take?
+m: About {long} hours, with a break in the middle.
+f: And where does it start?
+m: We meet in front of the {meet} on the main square. The tour at {time2} is full, I'm afraid, but there's another one at {time}.
+f: That's fine. What does it cost?
+m: {adult} pounds for adults and {child} for children under twelve.
+f: There'll be one adult and one child. Who's the guide?
+m: Her name's Clare. She's a {guide}, and she tells wonderful stories.
+f: You mentioned a break.
+m: Yes, we stop at a {stop}, and everybody can try something. That's included in the price.
+f: My son will like that. Do we need anything special?
+m: Just {shoes}. Oh, and if you can't come, please tell us at least {cancel} hours before, or we have to charge you.
+f: I understand. My name's {name}. {sp}.
+m: Could you confirm by email? It's {mail} at citywalks dot com.
+G1 | Subject of the tour: ___ | {theme} | I've read about your tour
+G1 | Length: about ___ hours | {long} | with a break in the middle
+G1 | Meeting point: in front of the ___ | {meet} | We meet in front of
+G2 | Starting time: ___ | {time} | there's another one at
+G2 | Price for a child: £___ | {child} | for children under twelve
+G2 | The guide is a ___ | {guide} | She's a
+G2 | Break at a ___ | {stop} | we stop at a
+G2 | Cancel at least ___ hours before | {cancel} | please tell us at least
+G1 | Name: ___ | {name} | My name's
+G2 | Email: ___@citywalks.com | {mail} | at citywalks dot com
+@ gym | Insurance for a trip | 2
+& name sp | Beaumont ; B-E-A-U-M-O-N-T | Cheng ; C-H-E-N-G | Dresner ; D-R-E-S-N-E-R | Falk ; F-A-L-K | Zimmer ; Z-I-M-M-E-R
+= land | Iceland | Peru | Vietnam | Morocco | Norway
+= weeks | three | five | six | two
+= why | wedding | language course | conference | research project
+= act | climbing | diving | skiing | horse riding
+= item | laptop | camera | violin | telescope
+& val wrong | 900 ; 700 | 1,200 ; 1,000 | 650 ; 500 | 1,500 ; 1,300
+= comp | brother | cousin | uncle | colleague
+= price | 47 | 63 | 58 | 86
+= age | 29 | 34 | 41 | 52
+= paper | photo | receipt | ticket copy | doctor's letter
+f: Safe Journey Insurance, how can I help?
+m: I need insurance for a trip abroad.
+f: Where are you going?
+m: To {land}, for {weeks} weeks.
+f: Is it a holiday?
+m: Not only. I'm going there for a {why}, and then I'll travel around a little.
+f: Are you going alone?
+m: No, with my {comp}, but he has his own insurance.
+f: How old are you, if I may ask?
+m: I'm {age}.
+f: Are you planning any dangerous sports?
+m: Well, I'd like to go {act}, if that counts.
+f: It does, so I'll add it. Are you taking anything valuable with you?
+m: Yes, my {item}. It cost about {wrong} pounds, no, sorry, it was {val}.
+f: Then we should include it. Please send us a {paper}, so that there are no questions later.
+m: I'll do that tonight. And what will it all cost?
+f: Altogether that's {price} pounds.
+m: That's less than I expected. My name's {name}, {sp}.
+G1 | Destination: ___ | {land} | To {land}
+G1 | Length of trip: ___ weeks | {weeks} | To {land}
+G2 | Main reason: a ___ | {why} | I'm going there for
+G1 | Travelling with: his ___ | {comp} | No, with my
+G1 | Age: ___ | {age} | I'm {age}
+G2 | Dangerous sport: ___ | {act} | I'd like to go
+G2 | Valuable object: ___ | {item} | Yes, my
+G2 | Its value: £___ | {val} | sorry, it was
+G2 | Customer must send a ___ | {paper} | Please send us a
+G1 | Price: £___ | {price} | Altogether that's

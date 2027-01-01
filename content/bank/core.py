@@ -88,6 +88,8 @@ def tpl(name, level):
 def mc(stem, right, wrong, why, unit="", **kw): return dict(k="mc", s=stem, r=right, w=wrong, e=why, u=unit, **kw)
 def multi(stem, right, wrong, why, **kw): return dict(k="multi", s=stem, r=right, w=wrong, e=why, u="", **kw)
 def match(stem, pairs, extra, why, **kw): return dict(k="match", s=stem, pairs=pairs, x=extra, e=why, u="", **kw)
+def gap(stem, answers, why, **kw): return dict(k="text", s=stem, a=answers, e=why, **kw)
+def fixed(stem, choices, i, why, **kw): return dict(k="mc", s=stem, c=choices, a=i, e=why, **kw)
 def openq(stem, model, points, **kw): return dict(k="open", s=stem, e=model, a=points, **kw)
 
 def fix(s, lang):
@@ -122,6 +124,8 @@ def build(raw, lang, R, n=4):
     if raw.get("key"): q["_k"] = raw["key"]
     if raw.get("g"): q["g"] = {a: w(b) if a in ("xl", "yl") else b for a, b in raw["g"].items()}
     if k == "open": return {**q, "a": [w(x) for x in raw["a"]]}
+    if k == "text": return {**q, "a": raw["a"]}
+    if raw.get("c"): return {**q, "c": [w(x) for x in raw["c"]], "a": raw["a"]}   # choices in a fixed order
     if k == "match":
         rights = [r for _, r in raw["pairs"]]; opts = [w(x) for x in rights + raw["x"]]
         if len(set(opts)) != len(opts): return None

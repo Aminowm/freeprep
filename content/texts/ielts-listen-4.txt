@@ -1,0 +1,160 @@
+# practice lectures, notes with gaps
+@ rubber | A lecture on rubber | 2
+f: Good morning. Last week we looked at cotton. Today I'd like to turn to a material without which there would be no cars, no boots and no operating gloves: rubber.
+f: Natural rubber comes from a tree that grew originally in the rainforest of Brazil. When the bark is cut, a white liquid runs out, which is called latex. The people of the Amazon knew it long before the Europeans came. They used it to make waterproof shoes, and they also made balls for a game that was part of their religion.
+f: When rubber reached Europe in the eighteenth century, nobody was quite sure what to do with it. An English scientist noticed that it could remove the marks of a pencil, and that is where the English name comes from: you rub with it.
+f: There was one great problem. In summer, rubber became soft and sticky, and in winter it was as hard as stone. The solution was found in 1839 by an American, Charles Goodyear. According to the story, he dropped a mixture of rubber and sulphur on a hot stove by accident. The material stayed elastic in heat and in cold. Goodyear, by the way, died poor. The famous company only took his name.
+f: With the invention of the bicycle tyre the demand exploded, and for some decades Brazil grew rich. The city of Manaus, in the middle of the forest, even built an opera house. This ended because of seventy thousand seeds. An Englishman took them to London in 1876, and the young trees were sent to Asia. There they were planted in straight rows, which made the harvest much cheaper, and there was another advantage: the leaf disease that attacks the trees in Brazil did not exist there.
+f: During the Second World War, when the supply from Asia was cut off, American chemists developed rubber made from oil. Today more than half of all rubber is artificial. But aircraft tyres still contain mainly the natural kind, because it can stand sudden heat better.
+G1 | Natural rubber originally came from ___ | Brazil | grew originally in the rainforest
+G1 | The white liquid under the bark is called ___ | latex | which is called latex
+G2 | Early use in the Amazon: waterproof ___ | shoes | They used it to make waterproof shoes
+G2 | Balls for a game that was part of their ___ | religion | and they also made balls
+G1 | First use in Europe: removing the marks of a ___ | pencil | remove the marks of a pencil
+G1 | Problem: in summer, rubber became soft and ___ | sticky | In summer, rubber became soft
+G2 | Goodyear mixed rubber with ___ | sulphur/sulfur | a mixture of rubber and sulphur
+G2 | The rich city of Manaus built an ___ | opera house | even built an opera house
+G2 | In 1876, 70,000 ___ were taken to London | seeds | because of seventy thousand seeds
+G2 | In Asia the trees were planted in straight ___ | rows | planted in straight rows
+G3 | In Asia there was no leaf ___ | disease | the leaf disease that attacks the trees
+G2 | Artificial rubber is made from ___ | oil | developed rubber made from oil
+G2 | Natural rubber is still important for the tyres of ___ | aircraft | But aircraft tyres still contain
+@ crows | A lecture on clever birds | 2
+m: In today's lecture we'll look at intelligence in birds, and I'll concentrate on one family: the crows.
+m: For a long time people believed that a small brain could not do very much. The expression “bird brain” shows what they thought. We know today that the brain of a crow is small, but it contains a very large number of nerve cells, packed closely together. In relation to its body it is as large as that of an ape.
+m: Let's begin with tools. On the islands of New Caledonia in the Pacific lives a crow that makes hooks out of twigs. It uses them to pull insects out of holes in the wood. Young birds need about a year until they can do this well, and they watch their parents while they are learning.
+m: The second point is memory. In an experiment in Seattle, scientists caught a few crows while they were wearing a rubber mask. The birds were set free again at once. But for years afterwards, whenever somebody walked across the university with this mask on, the crows shouted at him. Even birds that had never been caught joined in. They had obviously learned from the others that this face meant danger.
+m: Thirdly, crows use what they find in the city. In Japan they have been filmed dropping nuts onto the road, so that cars would break them open. Some do it at traffic lights. They wait until the light turns red and then pick up their food in safety.
+m: How should we explain all this? Crows live a long time, they stay with their families for several years, and they eat almost anything. An animal that depends on one kind of fruit needs no imagination. One that has to find something new every day does.
+m: Finally, a word of warning. It's easy to see human qualities in animals. In one famous test, a crow pulled up a piece of meat on a string, and everybody was impressed. Later it turned out that many birds fail if they cannot see the meat coming closer. They may simply repeat what works.
+G2 | A crow's brain is small but has many nerve ___ | cells | a very large number of nerve cells
+G2 | In relation to its body, a crow's brain is as large as that of an ___ | ape | as large as that of an ape
+G1 | New Caledonian crows make ___ out of twigs | hooks | makes hooks out of twigs
+G1 | They use them to catch ___ | insects | pull insects out of holes
+G2 | Young birds learn by watching their ___ | parents | they watch their parents
+G1 | In Seattle, scientists wore a rubber ___ | mask | wearing a rubber mask
+G2 | The crows learned that the face meant ___ | danger | that this face meant danger
+G1 | In Japan, crows use cars to break ___ | nuts | dropping nuts onto the road
+G2 | Some crows wait for a red light at ___ | traffic lights | Some do it at traffic lights
+G2 | Crows stay with their ___ for several years | families/family | they stay with their families
+G3 | An animal with only one kind of food needs no ___ | imagination | needs no imagination
+G2 | In one test, a crow pulled up meat on a ___ | string | a piece of meat on a string
+@ clocks | A lecture on time zones | 2
+f: Welcome back. Our subject today is something that we use every day without thinking about it: standard time.
+f: Until the nineteenth century every town had its own time. It was noon when the sun stood highest, and since the sun reaches the east before the west, noon in Bristol came ten minutes later than in London. This didn't trouble anybody, because a journey between the two cities took the whole day.
+f: What changed everything was the railway. A timetable makes no sense if every station has a different clock, and when two trains used the same track, a mistake of a few minutes could cause an accident. In 1840 an English railway company introduced London time at all its stations. Some towns protested. In Bristol the public clock had two minute hands for years, one for local time and one for railway time.
+f: In North America the situation was even worse, with more than fifty railway times. In 1883 the companies divided the continent into zones, and on one Sunday in November people had to change their watches. Some newspapers complained that now even the sun would have to obey the railway.
+f: The following year, delegates from twenty-five countries met in Washington. They agreed that the day should begin at Greenwich, near London. There was a practical reason for this: about seventy per cent of all ships already used British maps. France did not agree, and went on using Paris time until 1911.
+f: Since then politics has had more influence on the map than geography. China is as wide as the United States, but it has only one time zone. In the far west of the country the sun may rise at ten o'clock in winter. India chose a compromise and is half an hour away from its neighbours. And in 2011 the island state of Samoa jumped over a whole day, because it wanted to have the same working week as Australia, its most important trading partner.
+f: Next week we'll talk about summer time, and about the question whether it really saves energy.
+G1 | In the past it was noon when the ___ was highest | sun | It was noon when the sun stood highest
+G2 | Noon in Bristol came ten ___ later than in London | minutes | came ten minutes later than in London
+G1 | The need for a common time came from the ___ | railway/railways | What changed everything was the railway
+G2 | Different times on the same track could cause an ___ | accident | could cause an accident
+G2 | The clock in Bristol had two minute ___ | hands | had two minute hands for years
+G2 | In 1883 North America was divided into ___ | zones | divided the continent into zones
+G2 | People changed their watches on a ___ in November | Sunday | on one Sunday in November
+G1 | The conference of 1884 was held in ___ | Washington | twenty-five countries met in Washington
+G2 | Most ships already used British ___ | maps | already used British maps
+G2 | France used ___ time until 1911 | Paris | went on using Paris time
+G1 | The whole of ___ has one time zone | China | China is as wide as the United States
+G3 | Samoa wanted the same working ___ as Australia | week | the same working week as Australia
+@ paper | A lecture on the history of paper | 1
+m: Good afternoon. In this lecture I'd like to follow the journey of paper from China to our desks.
+m: Before paper there were other materials. In Egypt people wrote on papyrus, which is made from a plant that grows beside the Nile. In Europe they used the skin of animals, above all of sheep and goats. It was strong, but for one large Bible you needed the skins of about three hundred animals, so books were terribly expensive.
+m: Paper was invented in China about two thousand years ago. It was made from the bark of trees, old fishing nets and cloth. These were mixed with water and beaten until nothing but thin threads was left. The mixture was then spread on a screen of bamboo and dried in the sun.
+m: The Chinese used the new material for many things, not only for writing. There are early reports of paper hats and umbrellas and even of toilet paper. From the ninth century they also printed money on it, because coins were too heavy to carry over long distances.
+m: In the eighth century the knowledge reached the Islamic world. Baghdad had a whole street of paper shops. From there it came to Spain and Italy. The Italians had two important ideas. They used the power of water to beat the cloth, and they covered the sheets with glue made from animals, so that the ink did not spread.
+m: For centuries European paper was made from old clothes. When printing became popular, there were not enough of them. In the early eighteenth century a French scientist noticed that wasps build their nests from chewed wood, and suggested that we should do the same. But it was not until the eighteen forties that a machine was built that could turn wood into paper.
+m: This made paper cheap, but it had a disadvantage. The acid in the wood slowly destroys the paper, and many books from that time are falling to pieces. Libraries now treat them with chemicals or keep them as digital copies.
+G1 | In Egypt people wrote on ___ | papyrus | wrote on papyrus
+G1 | In Europe the skins of sheep and ___ were used | goats | above all of sheep and goats
+G2 | Chinese paper was made from bark, cloth and old fishing ___ | nets | old fishing nets and cloth
+G2 | The mixture was spread on a screen of ___ | bamboo | on a screen of bamboo
+G2 | Paper money was useful because ___ were too heavy | coins | because coins were too heavy
+G1 | In ___ there was a street full of paper shops | Baghdad | Baghdad had a whole street
+G2 | The Italians used the power of ___ | water | the power of water to beat the cloth
+G2 | They covered the sheets with ___ to stop the ink from spreading | glue | with glue made from animals
+G1 | European paper was made from old ___ | clothes | was made from old clothes
+G2 | The idea of using wood came from watching ___ | wasps | wasps build their nests
+G2 | Paper made of wood is damaged by ___ | acid/the acid | The acid in the wood slowly destroys
+G1 | Libraries keep some old books as ___ copies | digital | keep them as digital copies
+@ coral | A lecture on coral reefs | 3
+f: In the last session we spoke about the open sea. Today we're going to look at coral reefs, which cover less than one per cent of the sea floor but are home to about a quarter of all the species that live in the sea.
+f: First of all, what is a coral? It looks like a plant, but it's an animal, or rather a colony of thousands of tiny animals called polyps. Each of them builds a small cup of limestone around itself. When it dies, the next one builds on top. In this way a reef grows, in many cases by only about one centimetre a year.
+f: How do corals live in water that contains hardly any food? They have a partner. Inside their skin live tiny algae, which produce sugar with the help of sunlight. The coral gets most of its energy from them, and in return it offers them shelter. The algae are also responsible for the colour.
+f: This partnership is easily upset. If the water is only one or two degrees warmer than usual for several weeks, the corals throw out their algae and turn white. This is what we call bleaching. A white coral isn't dead, but it's hungry. If the water cools down in time, it can recover. If not, it dies.
+f: Why should people who live far from the sea care about this? Reefs protect the coast, because they break the waves before these reach the beach. They feed hundreds of millions of people. And substances from reef animals are used in medicine, for example against cancer.
+f: What can be done? Some scientists grow pieces of coral on metal frames and plant them out after a year. Others look for corals that tolerate heat better, for example in the Red Sea. An unusual project uses loudspeakers. A healthy reef is a noisy place, and when its sounds were played on a dead reef, young fish came and settled there.
+f: But I have to be honest with you. All these methods work on a small scale. In the long run only one thing will help, and that is to stop the sea from becoming warmer.
+G2 | Reefs are home to about a ___ of the species in the sea | quarter | about a quarter of all the species
+G1 | A coral is not a plant but an ___ | animal | but it's an animal, or rather
+G2 | Each polyp builds a cup of ___ | limestone | a small cup of limestone
+G2 | Algae in the coral's skin produce ___ | sugar | which produce sugar with the help
+G3 | The coral gives the algae ___ | shelter | it offers them shelter
+G2 | The algae also give the coral its ___ | colour/color | responsible for the colour
+G1 | Corals without algae become ___ | white | turn white
+G2 | This process is called ___ | bleaching | what we call bleaching
+G2 | Reefs protect the coast by breaking the ___ | waves | because they break the waves
+G2 | Pieces of coral are grown on metal ___ | frames | on metal frames
+G2 | Corals in the ___ tolerate heat better | Red Sea | for example in the Red Sea
+G2 | The sounds of a healthy reef were played through ___ | loudspeakers | An unusual project uses loudspeakers
+@ sleepwork | A lecture on working at night | 2
+m: Hello, everyone. Today's topic in our series on health at work is the night shift. About one in five employees in industrial countries works at night at least sometimes: nurses, drivers, bakers, people in factories.
+m: The basic difficulty is simple. We all have an inner clock, which tells the body when to be active. At about four in the morning our temperature is lowest, and our reactions are slowest. That's why most mistakes happen in the second half of the night. Several famous accidents in industry began between midnight and five o'clock.
+m: Can we get used to it? Only partly. The inner clock is set by light, and when a night worker goes home in the morning, the sun tells his body that the day is beginning. He goes to bed, but he sleeps on average two hours less than other people, and the sleep is not as deep.
+m: What are the consequences? People who have worked at night for many years have more problems with the stomach and a higher risk of heart disease. There's also a social price. They miss family meals, sports clubs and the birthday parties of their children. In surveys many of them say that loneliness troubles them more than tiredness.
+m: Now, what can an employer do? First, the order of the shifts matters. It's easier to change from early to late to night than the other way round, because our clock finds it easier to wait than to hurry. Secondly, there shouldn't be more than three nights in a row. And thirdly, bright lamps at the beginning of the shift help people to stay awake.
+m: And the workers themselves? They should wear sunglasses on the way home, believe it or not, so that the morning light doesn't wake them up. The bedroom should be cool and dark. A short sleep of twenty minutes before work has been shown to help more than coffee. And they should talk to their family about quiet hours. A sign on the door is a good idea.
+G1 | About one in ___ employees works at night sometimes | five/5 | About one in five employees
+G2 | At 4 a.m. the body's ___ is lowest | temperature | our temperature is lowest
+G2 | Most ___ happen in the second half of the night | mistakes | most mistakes happen
+G1 | The inner clock is set by ___ | light | The inner clock is set by light
+G2 | Night workers sleep two ___ less than others | hours | he sleeps on average two hours less
+G2 | Health risks: problems with the ___ and the heart | stomach | more problems with the stomach
+G3 | Many workers suffer more from ___ than from tiredness | loneliness | loneliness troubles them more
+G2 | No more than three ___ in a row | nights | three nights in a row
+G2 | At the start of a shift, bright ___ are useful | lamps | bright lamps at the beginning
+G1 | On the way home, workers should wear ___ | sunglasses | They should wear sunglasses
+G2 | A short sleep helps more than ___ | coffee | to help more than coffee
+G2 | It is a good idea to put a ___ on the door | sign | A sign on the door
+@ ice | A lecture on the ice trade | 2
+f: Today I want to tell you about a business that has disappeared completely, although it was once one of the most important in New England: the trade in natural ice.
+f: The story begins with a young man from Boston, Frederic Tudor. In 1806 he sent a ship with a hundred and thirty tons of ice to Martinique, an island in the Caribbean. His friends laughed at him, and no captain wanted to carry such a cargo, so he had to buy a ship of his own. Much of the ice arrived, but the people there did not know what to do with it, and he lost a lot of money.
+f: Tudor didn't give up. He learned that ice needs insulation, and after many experiments he discovered the best material. It was sawdust, which the sawmills of Maine were throwing into the rivers. It cost him nothing. He also taught his customers what ice was good for. He gave it to barmen free of charge for a year, and after that nobody wanted to drink warm drinks any more.
+f: The ice was cut from lakes and ponds in winter. At first this was done by hand. Then an employee of his, Nathaniel Wyeth, invented a kind of plough with two blades, which was pulled by a horse and cut blocks of equal size. Equal blocks could be packed without gaps and melted more slowly.
+f: In 1833 Tudor did something that seemed impossible. He sent a ship to Calcutta. The voyage took four months and crossed the equator twice, and still more than half of the cargo arrived. The ice was sold within days, and on the way home the ship carried spices and cotton.
+f: By the middle of the century the trade gave work to tens of thousands of people. It changed the way in which Americans ate. Fresh meat and fish could be sent by train, and every household had a wooden box with ice in the kitchen.
+f: Why did it come to an end? There were two reasons. The lakes near the cities became dirty, and several outbreaks of disease were blamed on the ice. And then there were machines. By the First World War most ice was made in factories, and after that came the electric refrigerator.
+G1 | In 1806 Tudor sent ice to an island in the ___ | Caribbean | an island in the Caribbean
+G2 | He had to buy his own ___ | ship | he had to buy a ship of his own
+G2 | The best material to protect the ice was ___ | sawdust | It was sawdust
+G2 | For a year he gave free ice to ___ | barmen | He gave it to barmen
+G2 | Wyeth's machine was pulled by a ___ | horse | which was pulled by a horse
+G2 | Blocks of equal size melted more ___ | slowly | melted more slowly
+G1 | The voyage to Calcutta took four ___ | months | The voyage took four months
+G2 | On the way back the ship carried cotton and ___ | spices | the ship carried spices and cotton
+G2 | Fresh meat and ___ could be sent by train | fish | Fresh meat and fish could be sent
+G1 | Ice was kept in the kitchen in a wooden ___ | box | had a wooden box with ice
+G3 | Ice from dirty lakes was blamed for ___ | disease | outbreaks of disease were blamed
+G2 | During the First World War most ice came from ___ | factories | most ice was made in factories
+@ names | A lecture on street names | 2
+m: Good morning. We've been talking about what maps can tell us, and today I'd like to speak about street names. They look like something purely practical, but they're full of history.
+m: The oldest names are descriptions. A street was called after what you could find there: the church, the bridge, the market. Or it was named after the people who worked in it. In many European towns there's still a Baker Street or a Street of the Shoemakers, because in the Middle Ages men of the same trade lived side by side.
+m: The idea of honouring somebody with a street is surprisingly young. It became common only in the seventeenth century, when kings wanted to see their names everywhere. Since then every change of government has produced new signs. There are streets in Berlin that have had five different names within a hundred years.
+m: Numbers are even younger. House numbers were introduced in the eighteenth century, and not in order to help the postman. Governments wanted to know where they could find young men for the army, and whom they could tax. In some places people were so angry that they threw dirt at the numbers.
+m: In America, where new towns were planned on paper, streets themselves were given numbers. It's easy to find your way in New York, even if it isn't very romantic. In Japan, by contrast, most streets have no names at all. The blocks between them are numbered, and the houses often carry numbers in the order in which they were built. People there are used to sending each other little maps.
+m: What do researchers do with all this? One group looked at the streets of seven large cities and counted whom they were named after. Fewer than a third of them, where a person was honoured, carried the name of a woman. The same study found out which professions were popular. In Vienna it was musicians, in Paris it was soldiers.
+m: And the future? Hundreds of millions of people still live in streets without a name. That sounds charming, but without an address you can hardly open a bank account, and an ambulance will not find you. Several companies therefore divide the whole world into small squares and give each of them a code.
+G1 | The oldest street names are ___ of what was there | descriptions | The oldest names are descriptions
+G2 | In the Middle Ages, people of the same ___ lived together | trade | men of the same trade
+G1 | Streets in honour of people became common when ___ wanted it | kings | when kings wanted to see
+G2 | One street in Berlin may have had five ___ in a century | names | have had five different names
+G2 | House numbers helped to find men for the ___ | army | young men for the army
+G2 | Some people threw ___ at the numbers | dirt | they threw dirt at the numbers
+G2 | In Japan, the ___ between the streets have numbers | blocks | The blocks between them
+G2 | Japanese people often send each other ___ | maps/little maps | sending each other little maps
+G2 | Less than a third of the streets were named after a ___ | woman | carried the name of a woman
+G2 | Popular in Vienna: ___ | musicians | In Vienna it was musicians
+G2 | Without an address, an ___ cannot find you | ambulance | an ambulance will not find you
+G2 | Companies divide the world into small ___ | squares | into small squares

@@ -1,0 +1,556 @@
+# practice passages
+@ umbrella | A small roof on a stick | 1
+A | An object with a royal past | *The umbrella began its life as a sign of power. In ancient Egypt, Assyria and China, servants held large sunshades over kings and officials, and ordinary people were not allowed to use them. These early umbrellas were heavy, they did not fold, and their purpose was to give shade. Nobody expected them to keep off the rain.
+B | Protection from water at last | *It was probably the Chinese who first made umbrellas waterproof. They covered the paper with oil or wax so that the rain ran off it. The frame was made of bamboo, which is both light and strong. Oiled paper umbrellas are still produced by hand in several Asian towns today, although most of them are bought by tourists.
+C | Laughter in the streets of London | In Europe the umbrella was long seen as something for women. *The man who changed this opinion in England was the traveller Jonas Hanway. From about 1750 he carried an umbrella in London whenever it rained, and people stared and laughed. The drivers of hired carriages disliked him most of all. Wet weather brought them customers, and a dry man does not need a carriage. Hanway carried on for some thirty years, and by the time he died, umbrellas for men had become normal.
+D | A lighter skeleton | Eighteenth-century umbrellas had ribs of wood or whalebone. They were heavy and easily broken when wet. *In 1852 Samuel Fox, an English manufacturer, introduced ribs made of steel in the shape of the letter U. They were thin, strong and cheap. His company had been making steel wire for other products, and it is said that he first thought of umbrellas because he had material left over.
+E | Made to fit in a bag | *The next important step was to make the umbrella shorter when it was not in use. Hans Haupt, a German engineer who walked with a stick because of an injury, found it awkward to carry a long umbrella as well. In the late 1920s he designed one that folded into a small package. Pocket umbrellas soon became popular with office workers, who could keep one in a drawer.
+F | Cheap, useful and quickly thrown away | *Today the umbrella has become so cheap that few people bother to repair it. More than a billion are sold every year, and most are made in China. Many last only one season. The mixture of metal, plastic and cloth is difficult to recycle, so broken umbrellas usually end up in ordinary rubbish. A few cities are testing schemes that allow people to borrow an umbrella at one station and return it at another.
+x | Why rain is bad for business | How to choose a good umbrella | The first umbrella factory in Asia
+T1 | The first umbrellas were used against the sun. | their purpose was to give shade
+F1 | Anyone in ancient Egypt could use a sunshade. | ordinary people were not allowed to use them
+T2 | Carriage drivers had a financial reason for disliking Hanway. | Wet weather brought them customers
+N2 | Hanway bought his umbrella in China. | he carried an umbrella in London whenever it rained
+T1 | Umbrellas with wooden ribs did not work well in the rain. | They were heavy and easily broken when wet
+N3 | Fox's steel umbrellas were more popular abroad than in England. | They were thin, strong and cheap
+F2 | Haupt had always wanted to become a maker of umbrellas. | who walked with a stick because of an injury
+F1 | Old umbrellas are usually recycled. | broken umbrellas usually end up in ordinary rubbish
+I1 | a material that came from an animal | had ribs of wood or whalebone
+I2 | a product that is now made mainly for visitors | most of them are bought by tourists
+I2 | a health problem that led to an invention | because of an injury
+I1 | an example of sharing instead of owning | allow people to borrow an umbrella
+I2 | a social rule about who could use the object | ordinary people were not allowed to use them
+I3 | a suggestion that an idea came from unused material | because he had material left over
+I2 | people who lost money because of a new habit | The drivers of hired carriages disliked him
+M1 | Why were people amused by Jonas Hanway? | He used something that men did not normally carry. | He was afraid of carriages. | His umbrella was made of paper. | He wore unusual clothes. | the umbrella was long seen as something for women
+M2 | What was the advantage of bamboo? | It was strong without being heavy. | It was cheaper than paper. | It did not need oil. | It could be folded. | which is both light and strong
+M2 | What happened by the end of Hanway's life? | Men could carry umbrellas without surprising anyone. | Carriages had disappeared from London. | Umbrellas were given to carriage drivers. | Umbrellas were used only by women again. | umbrellas for men had become normal
+M1 | What did Haupt want to avoid? | Carrying two long objects | Walking in the rain | Repairing his umbrella | Paying for a stick | found it awkward to carry a long umbrella as well
+M2 | According to the last paragraph, why are umbrellas hard to recycle? | They are made of several different materials. | They are too small. | They contain oil and wax. | Nobody collects them. | The mixture of metal, plastic and cloth
+M2 | Which umbrella part did Fox improve? | The ribs | The handle | The cloth | The point | introduced ribs made of steel
+M3 | What is the main aim of the text? | To follow the development of an everyday object | To advise readers on buying umbrellas | To explain how rain forms | To compare Asian and European fashion | The umbrella began its life as a sign of power
+G1 | In China, paper was covered with oil or ___ to make it waterproof. | wax | covered the paper with oil or wax
+G1 | The frames of Chinese umbrellas were made of ___. | bamboo | The frame was made of bamboo
+G2 | Hanway used his umbrella in London for about ___ years. | thirty/30 | carried on for some thirty years
+G1 | Fox made ribs of ___ in the shape of a U. | steel | introduced ribs made of steel
+G2 | Before umbrellas, Fox's company produced steel ___. | wire | had been making steel wire
+G2 | Workers kept pocket umbrellas in a ___ at the office. | drawer | could keep one in a drawer
+G2 | Many modern umbrellas last for only one ___. | season | Many last only one season
+G3 | In some cities people can borrow an umbrella at one ___ and leave it at another. | station | allow people to borrow an umbrella
+@ elephants | Voices under the ground | 2
+A | A feeling in the air | In 1984 Katy Payne, an American researcher who had spent years studying the songs of whales, was standing near the elephants in a zoo in Oregon. *She noticed a strange throbbing in the air, although she could hear nothing. It reminded her of the lowest notes of a church organ, which are felt in the chest more than they are heard. She suspected that the elephants were making sounds too low for human ears.
+B | Proof from a machine | *Recordings showed that she was right. When the tape was played at a higher speed, calls that had been silent became audible. Sounds below about 20 hertz, the lower limit of human hearing, are called infrasound. Two of the elephants had been “talking” through a concrete wall while the people beside them noticed nothing but the vibration.
+C | Why low notes travel far | *Low sounds have a great advantage in the wild: they lose little strength on the way. Trees and grass absorb high notes quickly, while long sound waves pass around such obstacles. Under good conditions an elephant can hear another from several kilometres away. The best time is the evening, when cool air near the ground keeps the sound from escaping upwards, and it is then that elephants call most often.
+D | An old mystery solved | *The discovery explained something that had puzzled observers in Africa for a long time. Family groups that were kilometres apart often moved in the same direction for days, turning at the same moment, as if they had agreed on a plan. They were too far away to see each other, and the wind was often wrong for smell. Now it was clear that they had been in contact all the time.
+E | Listening with the feet | *Later research suggested that the ears are not the only organs involved. A loud call also sends a weak wave through the soil. Caitlin O'Connell, who worked in Namibia, noticed that elephants sometimes stood still, leaned forward and pressed their front feet to the ground before other elephants arrived. The feet contain thick pads of fat and special nerve endings that respond to vibration. In experiments, animals reacted to alarm calls that were sent only through the earth.
+F | A tool for protecting the herd | *What began as curiosity is now used in conservation. In the forests of Central Africa elephants are almost impossible to count from the air. Microphones in the trees record their calls day and night, and computers pick out the elephants from thousands of hours of sound. The same equipment records gunshots, so rangers can learn where hunters are active. The researchers admit that the method has a limit: silent elephants remain invisible.
+x | How elephants learn to sing | The dangers of living near people | Training animals in zoos
+T1 | Katy Payne had studied other animals before elephants. | who had spent years studying the songs of whales
+F1 | Payne could hear the elephants clearly at the zoo. | although she could hear nothing
+T2 | Changing the speed of the tape made the calls possible to hear. | calls that had been silent became audible
+N2 | The elephants in the zoo were members of one family. | had been “talking” through a concrete wall
+F2 | High notes travel further than low notes in the forest. | Trees and grass absorb high notes quickly
+T3 | The time of day influences how far the calls can be heard. | The best time is the evening
+N3 | O'Connell's work in Namibia was paid for by a zoo. | Caitlin O'Connell, who worked in Namibia
+F2 | Planes are the best way to count forest elephants. | almost impossible to count from the air
+I1 | a comparison with a musical instrument | It reminded her of the lowest notes of a church organ
+I2 | a description of an animal's behaviour before others came | pressed their front feet to the ground
+I2 | a weakness of a modern method | silent elephants remain invisible
+I1 | a definition of a scientific term | are called infrasound
+I2 | the part of the day when calls are most frequent | it is then that elephants call most often
+I3 | reasons why two senses could not explain what was observed | the wind was often wrong for smell
+I2 | a second, unplanned use of some equipment | The same equipment records gunshots
+M1 | What did Payne feel near the elephants? | A vibration in the air | A cold wind | Pain in her ears | Movement of the floor | She noticed a strange throbbing in the air
+M2 | Why can low sounds be heard far away? | Plants do not stop them easily. | They are louder than other sounds. | They move faster at night. | Elephants repeat them many times. | long sound waves pass around such obstacles
+M2 | What had surprised observers in Africa? | Separate groups changed direction at the same time. | Elephants walked only at night. | Families avoided one another. | Elephants followed the wind. | turning at the same moment
+M2 | What did the experiments mentioned in paragraph E show? | Elephants respond to signals that come through the ground. | Elephants cannot hear alarm calls. | The front feet are weaker than the back feet. | Elephants dislike soft soil. | reacted to alarm calls that were sent only through the earth
+M1 | Where are the microphones placed? | In trees | On elephants | In planes | Under the ground | Microphones in the trees record their calls
+M2 | How do rangers benefit from the recordings? | They find out where hunting takes place. | They can call the elephants. | They know the age of each animal. | They need fewer computers. | rangers can learn where hunters are active
+M3 | What does the writer suggest about Payne's discovery? | It grew out of her experience with another kind of sound. | It was made by accident during a concert. | It was not accepted by other scientists. | It was useful only in zoos. | who had spent years studying the songs of whales
+G1 | Sounds lower than about 20 hertz are called ___. | infrasound | are called infrasound
+G1 | The two elephants in the zoo were separated by a wall made of ___. | concrete | through a concrete wall
+G2 | In the evening, cool ___ near the ground stops the sound from escaping. | air | when cool air near the ground
+G2 | Groups that were far apart often moved in the same ___ for days. | direction | often moved in the same direction
+G2 | Pads of ___ in the feet help elephants to feel vibration. | fat | thick pads of fat
+G2 | A loud call also sends a weak ___ through the soil. | wave | sends a weak wave through the soil
+G1 | In Central Africa, ___ in the trees record the elephants. | microphones | Microphones in the trees record
+G3 | Elephants that are ___ cannot be counted with this method. | silent | silent elephants remain invisible
+@ farms | Lettuce on the tenth floor | 2
+A | Crops without a field | *In a windowless building on the edge of the city, lettuce grows on shelves that reach almost to the ceiling. There is no soil. The roots hang in the air or stand in water that contains minerals, and pink lamps take the place of the sun. Supporters of vertical farming believe that buildings like this one could feed the growing cities of the world.
+B | The case in favour | *The advantages are easy to list. A vertical farm uses up to 95 per cent less water than an open field, because the water that plants do not take up is collected and used again. There are no insects, so there is no need to spray chemicals. Storms, droughts and frosts have no effect. And because the farm can stand next to the supermarket, the salad is on sale a few hours after it is cut.
+C | Farming by numbers | *Everything inside is measured and controlled. Sensors check the temperature, the humidity and the level of carbon dioxide, and a computer adjusts them every few minutes. Growers can change the flavour of basil by changing the colour of the light in the last days before harvest. They work with tablets rather than tractors, and many of them have a degree in engineering, not in agriculture.
+D | The price of artificial sunshine | *The weak point is energy. The sun shines on a field for nothing, but lamps, pumps and cooling machines need electricity around the clock. When power prices in Europe rose sharply in 2022, several well-known companies lost money and closed. Unless the electricity comes from wind or sun, a vertical farm may also be responsible for more carbon dioxide than a lorry that brings vegetables from a distant field.
+E | Salad, but not bread | *There is also a limit to what can be grown in this way. Leafy vegetables and herbs are ideal: they are small, they grow in a few weeks, and almost the whole plant can be sold. Wheat is a different story. It needs months of strong light, and most of the plant is straw. One study estimated that bread made from indoor wheat would cost many times more than an ordinary loaf. Since most of our calories come from grain, fields will not disappear.
+F | A place beside the field, not instead of it | *Most experts now expect a modest future for the vertical farm. It makes sense in places where land or water is scarce, such as desert countries and crowded islands, and for young plants that are later moved outdoors. Some of the knowledge is already being used in ordinary greenhouses, which get their light for free. The tenth floor will not replace the farm, in other words, but it may teach the farm some useful tricks.
+x | Why farmers are leaving the land | The history of the greenhouse | A new kind of supermarket
+T1 | Plants in the building receive no natural light. | pink lamps take the place of the sun
+T2 | Water can be used more than once in a vertical farm. | is collected and used again
+F2 | Vertical farms have to be far from shops. | the farm can stand next to the supermarket
+N2 | Basil is the most profitable plant in vertical farms. | Growers can change the flavour of basil
+F1 | Most growers have studied agriculture. | many of them have a degree in engineering, not in agriculture
+T2 | Some companies did not survive the rise in energy prices. | several well-known companies lost money and closed
+N3 | Customers can taste the difference between indoor and outdoor lettuce. | lettuce grows on shelves that reach almost to the ceiling
+F2 | Experts think that vertical farms will take the place of traditional farms. | The tenth floor will not replace the farm
+I1 | a figure showing how much water is saved | uses up to 95 per cent less water
+I2 | a way of influencing the taste of a plant | by changing the colour of the light
+I2 | an economic event that damaged the industry | When power prices in Europe rose sharply in 2022
+I2 | places where the method is especially suitable | such as desert countries and crowded islands
+I3 | a plant that contains a large part nobody would buy | most of the plant is straw
+I1 | a description of what the inside of a farm looks like | lettuce grows on shelves that reach almost to the ceiling
+I3 | a comparison of the effect on the climate | than a lorry that brings vegetables from a distant field
+M1 | Why are chemicals unnecessary in a vertical farm? | There are no insects. | The plants are too young. | The lamps kill weeds. | The water is too clean. | There are no insects
+M2 | What is said about the people who work there? | They often have technical training. | They used to be farmers. | They drive tractors at weekends. | They work only in the evening. | many of them have a degree in engineering
+M2 | Why are leafy vegetables suitable? | Nearly all of each plant can be sold. | They need several months of light. | They do not need any water. | They are cheaper than grain. | almost the whole plant can be sold
+M2 | What does the writer say about bread from indoor wheat? | It would be extremely expensive. | It would taste better. | It is already sold in some cities. | It would contain fewer calories. | would cost many times more than an ordinary loaf
+M2 | Under what condition could a vertical farm be better for the climate? | If it used electricity from wind or sun | If it stood outside the city | If it grew only herbs | If it had more lamps | Unless the electricity comes from wind or sun
+M3 | What is the writer's view of vertical farming? | It is useful in some situations but has clear limits. | It will solve the problem of hunger. | It is a complete waste of money. | It should be banned in Europe. | Most experts now expect a modest future
+M2 | What advantage do ordinary greenhouses have? | Their light costs nothing. | They need no workers. | They are always near shops. | They use pink lamps. | which get their light for free
+G1 | In the building, plants grow without ___. | soil | There is no soil
+G1 | The water for the roots contains ___. | minerals | stand in water that contains minerals
+G2 | Sensors measure temperature, humidity and ___. | carbon dioxide | the level of carbon dioxide
+G1 | Growers use ___ in their work instead of tractors. | tablets | They work with tablets rather than tractors
+G1 | The main weakness of vertical farms is their use of ___. | energy/electricity | The weak point is energy
+G2 | Leafy vegetables and ___ are the best crops for these farms. | herbs | Leafy vegetables and herbs are ideal
+G3 | People get most of their ___ from grain. | calories | most of our calories come from grain
+G3 | Young plants can be started indoors and later moved ___. | outdoors | for young plants that are later moved outdoors
+@ writing | The pen or the keyboard? | 3
+A | A skill under threat | *In many schools the keyboard is pushing handwriting out of the classroom. Some American states no longer demand that children learn to join their letters, and Finland has made typing a regular part of lessons. The argument is practical: adults hardly ever write long texts by hand, so why should children spend hundreds of hours practising it?
+B | What the hand teaches the eye | *There is evidence, however, that forming letters helps children to recognise them. In one experiment, five-year-olds who could not yet read were asked to copy letters by hand, trace them or type them. Later they looked at the same letters while their brains were scanned. Only in the group that had written freely did the areas used in reading become active. The researchers think that the untidy results are an advantage: a child who has drawn twenty different versions of the letter *a* learns what all of them have in common.
+C | Notes that are too good | Students seem to face a different problem. *Those who type their lecture notes write down more, but they may understand less. A well-known American study compared the two methods. Both groups remembered facts equally well, but on questions about ideas the students who had used a pen did better. The typists had recorded the lecture almost word for word. The writers, who were slower, had been forced to choose and to put things in their own words.
+D | Reasons for caution | *Not everybody is convinced by these results. When other scientists repeated the lecture study with more students, the difference was much smaller, and in some cases it disappeared. They also point out that a laptop brings distractions such as messages and games, which have nothing to do with typing itself. And for children who find it physically painful to hold a pen, a keyboard may be the key to taking part in lessons at all.
+E | More than one way to remember | Psychologists offer a simple explanation for the strength of handwriting. *Each letter requires a different movement, so the memory of a word is stored not only as a picture and a sound but also as an action of the hand. On a keyboard all keys feel the same. New devices try to combine both worlds: a digital pen on a screen keeps the movement and allows the text to be searched and corrected.
+F | Finding the right tool | *The sensible conclusion may be that the question is wrongly put. Beginners appear to gain from writing by hand, and so do students who want to think about what they hear. For long essays that will be changed many times, the keyboard is hard to beat. A good school, several experts argue, should teach pupils to do both, and to know when to use which.
+x | How keyboards were invented | Teachers who cannot type | The cost of computers in schools
+T1 | Typing is taught in Finnish schools. | Finland has made typing a regular part of lessons
+N2 | Finnish children write more slowly than American children. | Finland has made typing a regular part of lessons
+F2 | The children in the experiment were already good readers. | five-year-olds who could not yet read
+T3 | According to the researchers, imperfect letters can be helpful. | the untidy results are an advantage
+F2 | Students who typed remembered fewer facts than the others. | Both groups remembered facts equally well
+T2 | Repeating the lecture study with more people gave weaker results. | the difference was much smaller
+N3 | Most students in the lecture study preferred using a pen. | the students who had used a pen did better
+F1 | Every key on a keyboard feels different to the hand. | On a keyboard all keys feel the same
+I2 | a group of pupils for whom typing is necessary | who find it physically painful to hold a pen
+I1 | a tool that joins two methods | a digital pen on a screen
+I2 | a reason why slow note-taking can be useful | had been forced to choose
+I2 | an argument against spending time on handwriting | adults hardly ever write long texts by hand
+I3 | a task for which one method is clearly better | For long essays that will be changed many times
+I2 | a study that looked inside the brain | while their brains were scanned
+I3 | a factor that may have affected comparisons of laptops and pens | a laptop brings distractions
+M2 | What did the brain scans show? | Writing by hand prepared children for reading. | Tracing was the best method. | Typing made children tired. | All three methods had the same effect. | Only in the group that had written freely
+M2 | Why did the typists do worse on questions about ideas? | They copied the lecture without processing it. | They missed part of the lecture. | They could not read their notes. | They had less time for the test. | The typists had recorded the lecture almost word for word
+M1 | What do games and messages show, according to some scientists? | The problem may be the laptop, not the typing. | Students do not like lectures. | Paper notes are always better. | Typing should start earlier. | which have nothing to do with typing itself
+M2 | How does handwriting support memory? | It adds a movement to the picture and the sound. | It takes less time. | It makes words look beautiful. | It needs no teacher. | but also as an action of the hand
+M2 | What is an advantage of a digital pen? | Texts can be searched later. | It is cheaper than a keyboard. | It corrects mistakes by itself. | It has different keys. | allows the text to be searched and corrected
+M3 | What is the writer's conclusion? | Pupils should learn both skills. | Keyboards should be removed from schools. | Handwriting is no longer needed. | More studies with five-year-olds are needed. | should teach pupils to do both
+M3 | What is the purpose of paragraph D? | To show that the evidence is not final | To describe how to use a laptop | To explain why pens are painful | To support the typists' method of study | Not everybody is convinced by these results
+G1 | Some American ___ do not require children to learn joined letters. | states | Some American states no longer demand
+G2 | In the experiment children copied, traced or ___ letters. | typed/type | copy letters by hand, trace them or type them
+G2 | Students with a pen had to put ideas in their own ___. | words | to put things in their own words
+G2 | Laptops also bring ___ such as games. | distractions | a laptop brings distractions
+G1 | Each letter needs a different ___ of the hand. | movement | Each letter requires a different movement
+G2 | With a digital pen, text can be searched and ___. | corrected | allows the text to be searched and corrected
+G1 | Children who are ___ seem to benefit from writing by hand. | beginners | Beginners appear to gain from writing by hand
+G3 | The keyboard is best for long ___. | essays | For long essays that will be changed many times
+@ caravan | Hotels of the Silk Road | 1
+A | A chain of safe stops | *For more than a thousand years, traders who crossed the deserts of Asia depended on roadside inns called caravanserais. They stood about thirty to forty kilometres apart, which was as far as a loaded camel could walk in one day. A merchant who left one in the morning could be fairly sure of reaching the next before dark.
+B | Built like a fortress | *From outside, a caravanserai looked like a castle. It was usually square, with thick walls and no windows at ground level. There was only one gate, high enough for a camel carrying goods, and it was locked at night with heavy doors. Robbers were a real danger on these roads, and a caravan could be worth a fortune.
+C | Life round the courtyard | *Inside, everything was arranged around an open yard with a well in the middle. Animals and goods were kept on the ground floor, and travellers slept in small rooms above them. The rooms were bare. Guests brought their own carpets, cooking pots and often their own food, and lit fires in the yard.
+D | Who paid for it all? | Strangely, many caravanserais cost nothing. *Kings and rich families built them as an act of charity, or because they knew that trade would bring taxes later. In parts of Anatolia, travellers of any religion could stay for three days without paying. They were given bread and soup, and even their shoes were repaired.
+E | A market for news | *The guests exchanged more than silk and spices. In the evening, people from a dozen countries sat around the same fires, and stories, songs, recipes and ideas passed from one to another. Paper-making and new kinds of mathematics travelled along the same roads. So, unfortunately, did diseases.
+F | The road falls silent | *From the sixteenth century, more and more goods between Asia and Europe went by sea. A single ship could carry as much as several thousand camels. Later came railways and lorries, and the inns lost their last customers. Villagers took the stones to build houses, and sand covered what was left.
+G | New guests in old rooms | *Some of the buildings have found a second life. In Iran, Turkey and Uzbekistan, a number of them have been repaired and turned into hotels, restaurants or craft workshops. Travellers again sleep behind the old walls, although they now arrive by bus and expect a shower.
+x | How camels survive in the desert | The most valuable goods of the time | Kings who loved to travel
+T1 | The distance between two inns was about one day's journey. | which was as far as a loaded camel could walk in one day
+F1 | A caravanserai had several gates. | There was only one gate
+F2 | Guests slept next to their animals on the ground floor. | travellers slept in small rooms above them
+N2 | Guests from Anatolia paid less than other travellers. | could stay for three days without paying
+T2 | Illnesses spread along the trade routes. | So, unfortunately, did diseases
+T2 | Stones from old inns were used again. | Villagers took the stones to build houses
+N3 | The hotels in old caravanserais are more expensive than modern ones. | turned into hotels, restaurants or craft workshops
+I1 | things that guests had to bring with them | Guests brought their own carpets
+I2 | a comparison of two ways of carrying goods | as much as several thousand camels
+I1 | a list of countries where old inns have been restored | In Iran, Turkey and Uzbekistan
+I2 | a hope of future income | because they knew that trade would bring taxes later
+I2 | protection against criminals | Robbers were a real danger on these roads
+I2 | the spread of knowledge | Paper-making and new kinds of mathematics
+I2 | free repairs for travellers | even their shoes were repaired
+M1 | Why was the gate very high? | Camels with goods had to pass through it. | It made the building look rich. | It let in more light. | Soldiers stood above it. | high enough for a camel carrying goods
+M1 | What was in the middle of the yard? | A well | A kitchen | A market | A tower | with a well in the middle
+M2 | What was unusual about some inns in Anatolia? | They were open to people of every religion. | They had shops for shoes. | They were only for rich families. | They had no walls. | travellers of any religion could stay
+M2 | Why did the caravanserais lose their importance? | Goods were moved in other ways. | The wells became dry. | Robbers destroyed them. | Kings closed the roads. | more and more goods between Asia and Europe went by sea
+M2 | How have modern guests changed? | They expect more comfort. | They stay for several weeks. | They bring their own food. | They come with animals. | they now arrive by bus and expect a shower
+M2 | What does paragraph E mainly describe? | The exchange of culture between travellers | The best recipes of the time | The danger of evening fires | The price of silk and spices | The guests exchanged more than silk and spices
+M3 | What was true of the rooms? | They offered little more than a place to sleep. | They were decorated with carpets by the owner. | They had large windows. | They were more comfortable than a castle. | The rooms were bare
+G1 | Caravanserais were built thirty to forty ___ apart. | kilometres | about thirty to forty kilometres apart
+G1 | There were no ___ at ground level. | windows | no windows at ground level
+G2 | Rich families built inns as an act of ___. | charity | built them as an act of charity
+G1 | In the evening people sat around ___. | fires/the fires | sat around the same fires
+G2 | From the sixteenth century much of the trade went by ___. | sea | went by sea
+G2 | Abandoned buildings were covered by ___. | sand | sand covered what was left
+@ tide | Power from the moon | 2
+A | An old idea | *People were using the tides to do their work long before anyone had heard of electricity. In the Middle Ages, mills stood on many coasts of Europe. A pond filled with sea water when the tide was high. A gate was then closed, and when the sea had gone down, the water ran out over a wheel and turned the millstone. The miller had to start work at a different hour every day, because the tides do not follow the clock.
+B | The dam on the Rance | *The first large power station to use the same principle was opened in 1966 at the mouth of the river Rance in northern France. A wall 750 metres long crosses the river, and 24 turbines inside it turn when the tide comes in and when it goes out. The difference between high and low water there can be more than thirteen metres, which is one of the largest in the world.
+C | A machine that lasts | *After more than half a century the station is still running. Building it was very expensive, but the cost was paid back long ago, and its electricity is now cheaper than that of most other power stations in France. The road along the top of the wall is useful as well: it shortens the journey between two towns by about thirty kilometres.
+D | Energy with a timetable | *The greatest strength of tidal power is that it can be predicted. Nobody knows whether the wind will blow next Thursday, but the height of the tide on that day can be calculated years in advance. For the engineers who have to keep a national network in balance, such certainty is worth a great deal.
+E | What happened to the river | *The dam changed the life of the river. While it was being built, the mouth of the Rance was closed for three years, and many plants and animals died out. Most of them have returned, and the number of species is high again, but the mixture is not the same as before. Mud is a continuing problem. It settles behind the wall and has to be removed.
+F | Why there are so few | *If tidal power is so reliable, why is it so rare? Few coasts have the right shape and a big enough tide, and a dam costs billions before it produces anything. Only one larger station exists: Sihwa Lake in South Korea, opened in 2011. It had the advantage of using a sea wall that had already been built for another purpose.
+G | Windmills under water | *Engineers are now placing their hopes in a different design. Separate turbines stand on the sea bed like windmills and turn in the natural current. No wall is needed, so ships and fish can pass. The machines are costly to repair, however, because salt water attacks metal and divers can work only for the short time when the current is weak.
+x | The moon and the weather | How a dam changed a city | Why electricity prices are rising
+T2 | Medieval millers worked at different times from day to day. | The miller had to start work at a different hour every day
+F1 | The turbines on the Rance work only when the tide comes in. | turn when the tide comes in and when it goes out
+T1 | The dam on the Rance is also used by traffic. | The road along the top of the wall is useful as well
+N2 | The engineers of the Rance station had studied medieval mills. | to use the same principle
+F2 | All the species that lived in the Rance before the dam have come back. | the mixture is not the same as before
+T2 | The sea wall at Sihwa Lake was older than the power station. | that had already been built for another purpose
+N3 | Underwater turbines produce more electricity than a dam. | turn in the natural current
+I1 | a comparison with another source of energy | Nobody knows whether the wind will blow next Thursday
+I2 | the time when repairs are possible | for the short time when the current is weak
+I2 | an unplanned benefit for travellers | it shortens the journey between two towns
+I1 | an early use of the tides | mills stood on many coasts of Europe
+I2 | conditions that make a place suitable | Few coasts have the right shape
+I2 | damage to nature during building work | many plants and animals died out
+I1 | the number of machines in a power station | 24 turbines inside it
+M1 | How did a tide mill get its water? | The sea filled a pond at high tide. | Workers carried it from the river. | It collected rain. | A pump brought it from the sea. | A pond filled with sea water when the tide was high
+M2 | What makes the mouth of the Rance suitable? | The tide there is unusually high. | The river is very long. | The water is free of salt. | The coast is completely straight. | can be more than thirteen metres
+M2 | What is said about the cost of the Rance station? | The money spent on it has been earned back. | It was cheap to build. | Its electricity is the most expensive in France. | The towns still pay for it. | the cost was paid back long ago
+M2 | Why do network engineers like tidal power? | They know in advance how much there will be. | It is stronger at night. | It can be stored easily. | It works best in winter. | can be calculated years in advance
+M2 | Which problem in the Rance has not been solved? | Mud collects behind the wall. | Ships damage the turbines. | Fish have disappeared. | The water is too warm. | Mud is a continuing problem
+M2 | What is the advantage of turbines on the sea bed? | They do not block the way of ships and fish. | They never need repairs. | They are cheaper than windmills. | They work without a current. | No wall is needed, so ships and fish can pass
+M3 | What is the writer's attitude to tidal power? | It is reliable, but difficult to use in most places. | It is too dangerous for the sea. | It will soon replace wind power. | It was a mistake of the 1960s. | If tidal power is so reliable, why is it so rare
+M3 | What does “such certainty” in paragraph D refer to? | Knowing the height of future tides | Knowing the speed of the wind | Having enough engineers | Having a strong network | such certainty is worth a great deal
+G1 | In the Middle Ages the power of the tide turned a ___. | millstone/wheel | turned the millstone
+G1 | The wall across the Rance is 750 ___ long. | metres | A wall 750 metres long
+G2 | The mouth of the river was closed for three ___ during building. | years | was closed for three years
+G1 | The ___ that settles behind the wall must be taken away. | mud | Mud is a continuing problem
+G2 | Sihwa Lake power station is in ___. | South Korea | Sihwa Lake in South Korea
+G2 | New turbines stand on the ___ and turn in the current. | sea bed | stand on the sea bed like windmills
+@ pigeon | The post that flew | 1
+A | A bird that always comes back | *A homing pigeon has one remarkable talent: wherever it is released, it flies home. It may be carried hundreds of kilometres in a closed basket to a place it has never seen, and a few hours later it is back on its own roof. People noticed this thousands of years ago and began to tie messages to its legs.
+B | Faster than the train | *In 1850 pigeons helped to build a famous business. Paul Julius Reuter wanted to sell financial news, but there was a gap in the telegraph line between Aachen and Brussels. He filled it with forty-five birds. They covered the distance in about two hours, while the train needed more than six. When the telegraph line was completed the following year, the birds were no longer needed, and Reuter moved to London.
+C | The city that could not be reached | *During the winter of 1870 Paris was surrounded by an enemy army, and ordinary letters could not get in. Balloons rose from the city carrying post and baskets of pigeons. The birds were then taken to the city of Tours, loaded with messages and set free to fly home to Paris. Only a small number arrived, but they carried more than a million messages.
+D | A library on a feather | How can one bird carry thousands of letters? *The answer was photography. A Paris photographer, René Dagron, reduced whole pages to tiny pictures on thin film. One pigeon could carry several rolls in a small tube tied to its tail. In Paris the film was placed in a projector, the text appeared on a wall, and clerks copied the letters out by hand.
+E | Soldiers with wings | *Armies took the lesson seriously. In the First World War both sides used pigeons, because telephone wires were often cut by shells. The most famous bird, Cher Ami, is said to have saved almost two hundred American soldiers in 1918 by bringing a message although it was badly wounded. It can still be seen in a museum in Washington.
+F | How do they do it? | *Scientists still argue about how pigeons find their way. The birds can use the position of the sun, but they also fly home under clouds. They seem to feel the magnetic field of the Earth, and smells may play a part near home. Recent studies with small transmitters show that, on familiar routes, they simply follow roads and railway lines as a driver would.
+G | The last postman | *The service survived longer than one might expect. The police of the Indian state of Odisha used pigeons until 2002, because storms often destroyed the telephone lines there. Today the birds are kept mainly for races. In some countries a champion is sold for more than a sports car.
+x | Why pigeons live in cities | How to train a young bird | The end of the telegraph
+T1 | A homing pigeon can find its way from an unknown place. | to a place it has never seen
+F2 | Reuter used pigeons for more than ten years. | When the telegraph line was completed the following year
+T2 | The birds were faster than the train between Aachen and Brussels. | while the train needed more than six
+F1 | Most of the pigeons sent to Paris reached the city. | Only a small number arrived
+N2 | Dagron earned a lot of money from his invention. | reduced whole pages to tiny pictures
+F2 | Pigeons cannot find their way when the sun is hidden. | they also fly home under clouds
+N3 | The police of Odisha had more pigeons than any other police force. | used pigeons until 2002
+I1 | an object in a museum | It can still be seen in a museum in Washington
+I2 | the use of pictures to save space | reduced whole pages to tiny pictures
+I2 | the effect of bad weather on communication | because storms often destroyed the telephone lines there
+I1 | an example of pigeons being used in business | wanted to sell financial news
+I2 | a similarity between birds and people who drive | as a driver would
+I2 | a different way of leaving a city | Balloons rose from the city
+I2 | the high price of some birds | is sold for more than a sports car
+M1 | Why did Reuter need pigeons? | Part of the telegraph line was missing. | The trains had stopped. | His office was in the mountains. | The post was too expensive. | there was a gap in the telegraph line
+M2 | How did the pigeons leave Paris in 1870? | In balloons | By train | On ships | In letters | carrying post and baskets of pigeons
+M1 | Where was the film fixed? | To the bird's tail | To the bird's leg | Under its wing | Around its neck | in a small tube tied to its tail
+M2 | What did the clerks in Paris do? | They wrote down the messages shown on a wall. | They trained the birds. | They photographed the letters. | They sent the film to Tours. | clerks copied the letters out by hand
+M2 | Why were pigeons useful in the First World War? | Telephone lines were often damaged. | Soldiers could not write. | There were no telephones. | Birds were cheaper than balloons. | telephone wires were often cut by shells
+M2 | What did studies with transmitters show? | Pigeons follow roads on routes that they know. | Pigeons fly only at night. | Pigeons avoid railway lines. | Pigeons get lost near home. | they simply follow roads and railway lines
+M2 | What are pigeons mostly used for now? | Racing | Police work | Carrying film | Research | Today the birds are kept mainly for races
+G1 | Messages were first tied to the ___ of pigeons. | legs | tie messages to its legs
+G1 | Reuter used forty-five ___ between two cities. | birds/pigeons | He filled it with forty-five birds
+G1 | Birds were taken to ___ and sent back to Paris from there. | Tours/the city of Tours | The birds were then taken to the city of Tours
+G2 | In Paris the film was put into a ___. | projector | the film was placed in a projector
+G2 | Pigeons seem to feel the Earth's ___ field. | magnetic | They seem to feel the magnetic field
+G2 | Near home, ___ may help the birds. | smells | smells may play a part near home
+@ carfree | The city that sent its cars away | 2
+A | A centre full of traffic | *At the end of the 1990s Pontevedra, a city of about 83,000 people in north-west Spain, was slowly being destroyed by its own traffic. Every day more cars drove through the old centre than there were inhabitants in the whole city. The air was bad, older people were afraid to cross the road, and families were moving away.
+B | One month after the election | *In 1999 the city elected a new mayor, a doctor who had promised to return the streets to people who walk. Within a month, about 300,000 square metres of the centre were closed to cars. He argued that a person who owns a car has no natural right to leave it in a public square, just as nobody would leave a wardrobe there.
+C | Not forbidden, only unnecessary | *Cars have not disappeared completely. Residents may drive to their garages, and shops receive their goods at fixed hours. What was removed was traffic that had no business in the centre: people crossing it to get somewhere else, or driving in circles to look for a parking space. Free car parks were built at the edge of the city, ten to fifteen minutes away on foot.
+D | A map for walkers | To change habits, the city needed more than signs. *It printed a map that looks like the plan of an underground railway, but the lines are streets and the numbers between the stops are minutes of walking. Many people were surprised to discover how short the distances were. The idea has since been copied by dozens of other towns.
+E | What the numbers say | *The results can be measured. Emissions of carbon dioxide in the city have fallen by about 70 per cent. In the ten years before the change, around thirty people died on the roads of the city; in the following ten years it was three. Most children now walk to school, many of them without their parents.
+F | The shopkeepers change their minds | *The loudest protests came from the owners of shops, who were afraid of losing their customers. The opposite happened. People who walk look into more windows than people who drive, and small businesses in the centre have survived better than in neighbouring cities. No large shopping centre has been permitted on the edge of the town.
+G | Can everybody do it? | *Visitors from all over the world come to study the model, but not all of them can copy it. Pontevedra is compact, and nearly everything lies within two kilometres. In a huge city that depends on long journeys, good buses and trains would have to come first. The mayor's answer is that even the largest city is made up of small neighbourhoods.
+x | The search for cheaper petrol | How tourists damaged a city | A new road round the city
+T2 | The mayor had worked in medicine. | a doctor who had promised
+F1 | Residents are not allowed to drive in the centre at all. | Residents may drive to their garages
+T1 | Drivers can park at the edge of the city without paying. | Free car parks were built
+N2 | The walking map was designed by schoolchildren. | It printed a map that looks like the plan
+F2 | Shops in the centre lost most of their customers. | small businesses in the centre have survived better
+T2 | Fewer people died in traffic after the change. | in the following ten years it was three
+N3 | The mayor sold his own car. | a person who owns a car has no natural right
+I1 | a comparison with a piece of furniture | just as nobody would leave a wardrobe there
+I2 | something that other towns have imitated | has since been copied by dozens of other towns
+I2 | a group that was against the plan at first | The loudest protests came from the owners of shops
+I2 | reasons why the plan might not work elsewhere | In a huge city that depends on long journeys
+I1 | the population of the city | a city of about 83,000 people
+I2 | the kind of traffic that is still permitted | shops receive their goods at fixed hours
+I2 | a change in the behaviour of children | Most children now walk to school
+M1 | What was the situation before 1999? | The centre had too many cars. | The city had no roads. | The mayor was unpopular. | Shops were closing because of rain. | Every day more cars drove through the old centre
+M2 | How quickly did the mayor act? | In the first month | After ten years | After building a railway | One year before the election | Within a month
+M2 | Which drivers did the city want to remove? | Those who were only passing through | Those who lived in the centre | Those who delivered goods | Those who were older | people crossing it to get somewhere else
+M2 | What does the map show between the stops? | Walking times | Bus numbers | Prices | Street names | the numbers between the stops are minutes of walking
+M2 | Why did shops do well? | People on foot notice more shops. | Prices were reduced. | Tourists came by car. | A shopping centre was opened. | People who walk look into more windows
+M3 | How does the mayor answer people from large cities? | They can begin with single neighbourhoods. | They should move to Pontevedra. | They need more car parks. | They should build longer roads. | even the largest city is made up of small neighbourhoods
+M2 | What makes Pontevedra easy to change? | It is small and dense. | It is near the sea. | It has an underground railway. | Its people are young. | nearly everything lies within two kilometres
+M3 | What is the best description of the text? | An account of a successful experiment and its limits | A complaint about drivers | A guide for tourists in Spain | A history of the motor car | Visitors from all over the world come to study the model
+G1 | Before the change, older people were afraid to cross the ___. | road | older people were afraid to cross the road
+G2 | Shops in the centre receive ___ at fixed hours. | goods/their goods | shops receive their goods at fixed hours
+G1 | The city printed a ___ for walkers. | map | It printed a map
+G2 | Emissions of ___ fell by about 70 per cent. | carbon dioxide | Emissions of carbon dioxide
+G2 | No large ___ may be built at the edge of the town. | shopping centre | No large shopping centre has been permitted
+G2 | In very large cities, better ___ and trains would be needed first. | buses | good buses and trains would have to come first
+@ chocolate | From bitter drink to sweet bar | 1
+A | Drunk, not eaten | *For most of its history chocolate was something to drink. The peoples of Central America ground the beans of the cacao tree, mixed them with water, maize and hot spices and poured the liquid from one pot to another until it had a thick foam. It contained no sugar, and it was bitter.
+B | Money that grew on trees | *Cacao was so valuable that the beans were used as money. Among the Aztecs a tomato cost one bean, and a good turkey cost a hundred or more. People even made false beans out of clay. Only the rich could afford to drink their money, and soldiers were given cacao before a battle.
+C | A secret of the Spanish court | *When the Spanish brought cacao to Europe in the sixteenth century, they changed the recipe. They replaced the spices with sugar and cinnamon and served the drink hot. It became the fashion at court. For almost a hundred years few people outside Spain knew about it. English pirates who captured a Spanish ship are said to have burned its cargo of beans because they did not know what it was.
+D | The Dutchman's press | *The great change came in 1828. In Amsterdam a machine made by the Van Houten family pressed half of the fat, the cocoa butter, out of the beans. What remained could be ground into a fine powder that mixed easily with water. Cocoa became cheap enough for ordinary families. But what should be done with all the butter?
+E | The first bar | *An English company found the answer. In 1847 Fry and Sons in Bristol mixed cocoa powder and sugar with melted cocoa butter and poured the mass into a mould. It became hard when it cooled. For the first time people could carry chocolate in their pocket and bite into it, although it was still rough and rather dry.
+F | Milk from a neighbour | *In Switzerland a candle maker, Daniel Peter, tried for years to add milk. Fresh milk contains too much water, and his chocolate went bad. His neighbour Henri Nestlé had developed a dry milk product for babies, and with concentrated milk the problem was solved in the 1870s. Milk chocolate soon sold better than the dark kind.
+G | A lucky mistake | *The smooth chocolate of today may be the result of an accident. According to the story, Rodolphe Lindt forgot to switch off a mixing machine in 1879 and left it running over the weekend. On Monday the mass was silky and had lost its bitter smell. Whether the story is true or not, every factory now mixes its chocolate for many hours.
+x | Why chocolate is good for you | The life of a cacao farmer | How sweets are advertised
+T1 | The first chocolate drinks were not sweet. | It contained no sugar
+T2 | Some people produced imitation beans. | People even made false beans out of clay
+F2 | The news of chocolate spread quickly through Europe. | few people outside Spain knew about it
+N2 | Van Houten's machine was driven by horses. | pressed half of the fat
+F1 | The first chocolate bar was made in Switzerland. | In 1847 Fry and Sons in Bristol
+N3 | Peter and Nestlé quarrelled about money. | His neighbour Henri Nestlé had developed
+F3 | The writer is sure that the story about Lindt is true. | Whether the story is true or not
+I1 | the price of an animal | a good turkey cost a hundred or more
+I2 | the destruction of something valuable | burned its cargo of beans
+I2 | a product made for very young children | had developed a dry milk product for babies
+I2 | a way of making a drink thicker | until it had a thick foam
+I2 | a question about a by-product | But what should be done with all the butter
+I1 | chocolate that could be taken anywhere | carry chocolate in their pocket
+I2 | the effect of a very long process | On Monday the mass was silky
+M1 | What did Central American people add to the drink? | Hot spices | Sugar | Milk | Butter | mixed them with water, maize and hot spices
+M2 | Why did few people drink chocolate among the Aztecs? | It was made from something used as money. | It was too bitter. | It was only for children. | It was forbidden in war. | Only the rich could afford to drink their money
+M2 | What did the Spanish do to the recipe? | They made it sweet. | They made it cold. | They added maize. | They added milk. | They replaced the spices with sugar and cinnamon
+M2 | What was the result of the Dutch machine? | Cocoa became affordable. | Chocolate became bitter. | Butter became expensive. | Beans became smaller. | Cocoa became cheap enough for ordinary families
+M2 | Why did Peter's first attempts fail? | Milk contained too much water. | The sugar was too rough. | He had no cocoa powder. | He had no neighbours. | Fresh milk contains too much water
+M1 | What was Peter's original trade? | Making candles | Making machines | Selling milk | Baking bread | a candle maker, Daniel Peter
+M2 | What did Lindt forget to do? | To turn off a machine | To add sugar | To sell his chocolate | To close the window | forgot to switch off a mixing machine
+G1 | The Aztecs used cacao ___ to pay for things. | beans | the beans were used as money
+G1 | In Spain chocolate was served ___. | hot | served the drink hot
+G2 | The fat that is pressed out of the beans is called cocoa ___. | butter | the cocoa butter, out of the beans
+G2 | In Bristol the liquid mass was poured into a ___. | mould | poured the mass into a mould
+G1 | The first chocolate bars were rough and rather ___. | dry | it was still rough and rather dry
+G2 | Lindt's machine was running over the ___. | weekend | left it running over the weekend
+@ laughter | The serious business of laughing | 3
+A | Not about jokes | *When the psychologist Robert Provine began to study laughter in public places, he expected to collect jokes. He and his students listened to more than a thousand conversations in shops and streets and noted what had been said just before somebody laughed. Most of the remarks were not funny at all: “I have to go now” or “Here comes John.” Fewer than one in five was anything like a joke.
+B | Better together | *Laughter, he concluded, is a social signal before it is anything else. According to his figures, people are about thirty times more likely to laugh in company than alone. When they are on their own, they may smile or talk to themselves, but they seldom laugh unless a screen or a book provides some kind of company. He also found that speakers laugh more than the people who listen to them.
+C | Older than speech | *Laughter seems to be very old. Babies laugh at the age of three or four months, long before they can speak, and children who are born deaf and blind laugh as well, although they have never met it in others. Young chimpanzees make a breathy, panting sound when they are tickled or chased. It is easy to imagine that our own “ha-ha” developed from the hard breathing of play.
+D | The rats that chirped | *Surprising evidence came from a laboratory. In the 1990s Jaak Panksepp noticed that young rats made very high sounds while they were playing, far above the range of human hearing. When he tickled them, they did it even more, and they followed his hand to be tickled again. Some colleagues refused to call this laughter. Panksepp himself spoke carefully of “a kind of joy”.
+E | Real or polite? | *Not every laugh is the same. A spontaneous laugh is hard to start on purpose and hard to stop. It is higher, and the breath is pushed out with more force than in speech. A polite laugh is controlled by other parts of the brain and is closer to talking. Sophie Scott, who studies the voice in London, has shown that adults can usually hear the difference, and that this ability continues to improve until the age of about forty.
+F | The best medicine? | *Claims that laughter cures illness should be treated with care. It is true that a good laugh raises the heart rate and that people can bear pain slightly longer afterwards. But many of the studies were small, and it is difficult to separate the effect of laughing from the effect of being with friends. The safest conclusion is that laughter does no harm and that the company probably does some good.
+G | A glue for groups | *Why, then, did evolution keep such an odd noise? One theory is that it replaced something slower. Apes make friends by cleaning each other's fur, which takes hours and works with one partner at a time. A laugh reaches everybody in the circle at once. It tells them that there is no danger and that they belong together.
+x | How to tell a good joke | Why comedians are unhappy | Learning to laugh at school
+T2 | Provine was surprised by what he found. | he expected to collect jokes
+F2 | Listeners laugh more often than speakers. | speakers laugh more than the people who listen to them
+T2 | Laughing does not have to be learned from other people. | although they have never met it in others
+N3 | Panksepp tickled other animals besides rats. | When he tickled them, they did it even more
+F3 | All scientists agreed that the rats were laughing. | Some colleagues refused to call this laughter
+T3 | Young adults are less able than forty-year-olds to recognise a false laugh. | continues to improve until the age of about forty
+N2 | People who laugh often live longer. | Claims that laughter cures illness should be treated with care
+I1 | examples of ordinary sentences that made people laugh | “I have to go now” or “Here comes John.”
+I3 | a reason why medical results are hard to interpret | difficult to separate the effect of laughing
+I2 | an animal activity that serves the same purpose as laughter | Apes make friends by cleaning each other's fur
+I2 | a description of how two kinds of laugh sound | It is higher, and the breath is pushed out
+I2 | animals that wanted an experience to be repeated | they followed his hand to be tickled again
+I2 | how much more often people laugh with others | thirty times more likely to laugh in company
+I3 | a possible origin of the human laugh | developed from the hard breathing of play
+M2 | What did Provine's team record? | The words that came before a laugh | The best jokes in the city | The number of people in shops | The sound of babies laughing | noted what had been said just before somebody laughed
+M3 | According to Provine, when may a person who is alone laugh? | When a book or a screen takes the place of company | When they talk to themselves | When they are afraid | When they remember a remark | unless a screen or a book provides some kind of company
+M2 | Why could people not hear the rats? | The sounds were too high. | The sounds were too short. | The rats were too far away. | The laboratory was noisy. | far above the range of human hearing
+M3 | What does the phrase “a kind of joy” show about Panksepp? | He was cautious in his choice of words. | He did not believe his own results. | He was making a joke. | He disliked his colleagues. | Panksepp himself spoke carefully
+M2 | What is said about a polite laugh? | It resembles speech. | It is difficult to stop. | It is higher than a real laugh. | It is used only by adults. | is closer to talking
+M2 | What is the writer's opinion of laughter as medicine? | The evidence is weak. | It should replace some drugs. | It is dangerous for the heart. | It works only for pain. | But many of the studies were small
+M3 | What advantage does laughter have over cleaning fur? | It works with several partners at the same time. | It is quieter. | It is pleasant for apes. | It can be used only in danger. | A laugh reaches everybody in the circle at once
+M2 | What do deaf and blind children show? | Laughter is natural to humans. | Laughter depends on hearing. | Laughter begins after speech. | Laughter must be taught. | children who are born deaf and blind laugh as well
+G2 | Fewer than one in ___ of the remarks resembled a joke. | five | Fewer than one in five was anything like a joke
+G1 | Babies begin to laugh at three or four ___. | months | at the age of three or four months
+G2 | Young ___ make a panting sound when they are tickled. | chimpanzees | Young chimpanzees make a breathy, panting sound
+G2 | After laughing, people can stand ___ a little longer. | pain | people can bear pain slightly longer
+G2 | A real laugh pushes out the ___ with more force than speech. | breath | the breath is pushed out with more force
+G3 | Laughter tells a group that there is no ___. | danger | that there is no danger
+@ sleepers | Half asleep | 2
+A | A dangerous necessity | *From the outside, sleep looks like a mistake of nature. An animal that is asleep cannot feed, find a partner or notice an enemy. Yet every animal that has been studied carefully seems to do it. Even jellyfish, which have no brain, become less active at night and react more slowly, and if they are kept moving they make up for the lost rest the next day.
+B | One eye open | *Animals that live with danger have found clever solutions. Ducks often sleep in a row. Those in the middle close both eyes, but the birds at the two ends keep one eye open, the one that looks away from the group. Only half of their brain is asleep. After some time they turn round and give the other half its turn.
+C | Breathing under difficulties | *For dolphins, sleep with half the brain is not a choice but a condition of life. They are mammals and have to come to the surface to breathe, and they must decide to do it. A dolphin in deep sleep would drown. So one side of the brain always stays awake, and the animal swims slowly in circles or floats near the surface.
+D | Months in the air | *Some birds hardly ever come down. Researchers in Sweden fixed tiny instruments to common swifts and found that several of them did not land once in ten months. Whether the birds slept in the air could not be proved. In another study, however, the brains of frigatebirds were recorded over the Pacific. They did sleep in flight, but only for about forty minutes a day, in pieces of a few seconds.
+E | The short nights of the giant | *The largest animals often sleep least. An elephant in the wild rests for about two hours a day, while a small bat spends nearly twenty hours asleep. One reason is food. Grass and leaves contain little energy, and a body of several tons needs to eat for most of the day. A bat catches rich insects in a few hours and then saves its strength.
+F | Winter is something else | *It is a common error to think that a hibernating animal is asleep. In winter a hedgehog's temperature falls almost to that of its surroundings, and its heart beats only a few times a minute. Its brain shows little of the activity that is typical of sleep. From time to time it warms up, and then, strange as it sounds, it spends most of this time sleeping, as if it were tired from hibernation.
+G | What is it for? | *All these tricks suggest that sleep must do something very important, or evolution would have got rid of it. The brain seems to use the time to clear away waste and to put memories in order. But no single explanation fits both the jellyfish and the elephant, and many researchers suspect that sleep began with one purpose and gained others later.
+x | How people slept in the past | Why dogs dream | The perfect bed
+T1 | Jellyfish rest although they do not have a brain. | Even jellyfish, which have no brain
+F2 | All ducks in a row sleep with one eye open. | Those in the middle close both eyes
+F2 | Dolphins breathe automatically while they sleep. | they must decide to do it
+T3 | It is not certain that swifts sleep while flying. | Whether the birds slept in the air could not be proved
+N2 | Frigatebirds sleep longer on land than in the air. | They did sleep in flight
+T2 | The food of large animals gives them little energy. | Grass and leaves contain little energy
+N3 | Hedgehogs hibernate longer in cold countries. | In winter a hedgehog's temperature falls
+I1 | a comparison of a very large animal and a very small one | while a small bat spends nearly twenty hours asleep
+I2 | a common misunderstanding | It is a common error to think
+I2 | what happens when rest is prevented | if they are kept moving
+I2 | possible functions of sleep | to clear away waste and to put memories in order
+I2 | birds that change their position in order to rest equally | After some time they turn round
+I1 | a study carried out above an ocean | were recorded over the Pacific
+I2 | an animal that would die if it slept too deeply | A dolphin in deep sleep would drown
+M2 | Why does sleep look like a mistake? | A sleeping animal cannot protect or feed itself. | It happens only at night. | Some animals do not need it. | It damages the brain. | cannot feed, find a partner or notice an enemy
+M2 | Which eye do the ducks at the ends keep open? | The one on the outer side | The one nearest the group | The left one | The one that is stronger | the one that looks away from the group
+M1 | What was attached to the swifts? | Tiny instruments | Coloured rings | Small cameras | Letters | fixed tiny instruments to common swifts
+M2 | How did the frigatebirds sleep? | In very short periods | For two hours at a time | Only after landing | With both eyes closed all night | in pieces of a few seconds
+M2 | Why can a bat sleep so long? | It gets enough food in a short time. | It is not in danger. | It lives in dark places. | It eats leaves. | A bat catches rich insects in a few hours
+M3 | What is strange about hedgehogs in winter? | They need sleep after hibernating. | They eat more than in summer. | Their hearts beat faster. | They keep a high temperature. | it spends most of this time sleeping
+M3 | What does the writer say about the purpose of sleep? | It may have changed in the course of evolution. | It has been fully explained. | It is the same for all animals. | It is not important. | sleep began with one purpose and gained others later
+M2 | What do sleeping dolphins do? | They move slowly or float. | They sink to the bottom. | They hold on to each other. | They stop breathing for hours. | swims slowly in circles or floats near the surface
+G1 | Jellyfish react more ___ at night. | slowly | react more slowly
+G1 | Dolphins are ___, so they need air. | mammals | They are mammals
+G2 | Several swifts did not land for ten ___. | months | did not land once in ten months
+G2 | An elephant in the wild sleeps about two ___ a day. | hours | rests for about two hours a day
+G2 | In winter a hedgehog's ___ beats only a few times a minute. | heart | its heart beats only a few times a minute
+G2 | During sleep the brain seems to remove ___. | waste | to clear away waste
+@ murano | The island of glass | 2
+A | Fire in a wooden city | *In 1291 the government of Venice ordered all glassmakers to move their furnaces to the small island of Murano. The official reason was safety. Most houses in Venice were built of wood, and the furnaces burned day and night. But there was another advantage. On an island the craftsmen, and their secrets, were easier to watch.
+B | Golden chains | *The glassmakers of Murano were both honoured and imprisoned. Their daughters were allowed to marry into noble families, and they could not be arrested by the ordinary police. On the other hand, a master who left the republic without permission was treated as a criminal. Stories were told of men who were followed abroad by murderers.
+C | As clear as water | *The island's greatest success came in about 1450. Until then glass was slightly green or brown because of dirt in the sand. Angelo Barovier used pure white stones from the rivers and the ash of a plant that grows near the sea, and obtained a glass so clear that it was named after rock crystal. Everyone in Europe who could pay for it wanted to drink from it.
+D | The price of a mirror | *Mirrors brought in even more money. The Venetians covered flat glass with a thin layer of tin and mercury, and for about a century nobody else could do it as well. In France a large Venetian mirror in a silver frame could cost more than a painting by a famous artist. The work was dangerous: mercury poisoned many of the workers.
+E | The king's spies | *It was the French who broke the monopoly. Louis XIV wanted a hall full of mirrors at Versailles but did not want to pay Venice for them. In the 1660s his minister persuaded several craftsmen from Murano to come to Paris by offering them high wages and good houses. Two of them died suddenly, and some people spoke of poison. The French, however, had learned enough.
+F | Out of fashion | *Soon other countries developed glass of their own. In England a glass containing lead was heavy and bright and could be cut into patterns, and glass from Bohemia was hard enough to be engraved. Thin Venetian glass could be neither cut nor engraved. When Napoleon conquered Venice in 1797 and later closed the craftsmen's organisations, most of the furnaces went out.
+G | Souvenirs and signatures | *Glass is still made on Murano, by hand and with tools that would be familiar to a master of the fifteenth century. The difficulty today is cheap competition. Many “Murano” animals in the shop windows of Venice were made in factories far away. Since 1994 a law has protected the name, and genuine pieces carry a special label.
+x | How glass was discovered | The art of repairing old windows | A school for young painters
+T1 | Houses in Venice were mostly made of wood. | Most houses in Venice were built of wood
+F2 | Glassmakers were free to work in other countries. | was treated as a criminal
+T2 | Before 1450, glass was usually slightly coloured. | glass was slightly green or brown
+N2 | Barovier sold his glass only in Italy. | Everyone in Europe who could pay for it
+T2 | Making mirrors harmed the health of the workers. | mercury poisoned many of the workers
+F2 | The French minister forced the craftsmen to come to Paris. | by offering them high wages and good houses
+N3 | More tourists visit Murano than Venice. | in the shop windows of Venice
+I1 | materials that made a product clearer | used pure white stones from the rivers
+I2 | a hidden reason for a decision | were easier to watch
+I2 | a comparison with the value of a work of art | more than a painting by a famous artist
+I2 | a legal measure against imitations | Since 1994 a law has protected the name
+I2 | special rights given to workers | Their daughters were allowed to marry into noble families
+I2 | qualities that foreign glass had and local glass did not | could be neither cut nor engraved
+I3 | deaths that seemed suspicious | Two of them died suddenly
+M1 | What was the official reason for the move to Murano? | The danger of fire | The lack of sand | The cost of wood | The noise of the furnaces | The official reason was safety
+M2 | What did Barovier's glass look like? | It had no colour. | It was dark green. | It was covered with silver. | It was thick and heavy. | obtained a glass so clear
+M2 | Why were Venetian mirrors so expensive? | Nobody else could make them equally well. | They were made of gold. | They were painted by artists. | They were extremely old. | for about a century nobody else could do it as well
+M2 | What did Louis XIV want? | Mirrors without paying Venice | A palace in Venice | A painting of Murano | A law against spies | did not want to pay Venice for them
+M2 | What was special about English glass? | It contained lead. | It was thinner than Venetian glass. | It was made of river stones. | It was green. | a glass containing lead was heavy and bright
+M2 | What happened after 1797? | Most glassmakers in Murano stopped working. | Napoleon ordered new mirrors. | The furnaces were moved back to Venice. | Prices rose quickly. | most of the furnaces went out
+M2 | How can buyers recognise real Murano glass? | By a label | By its weight | By its colour | By the shape of the animal | genuine pieces carry a special label
+M3 | What does the heading “golden chains” suggest about the craftsmen? | They had privileges but no freedom. | They sold jewellery. | They were poor. | They were proud of their prison. | were both honoured and imprisoned
+G1 | Glassmakers had to move their ___ to the island. | furnaces | to move their furnaces to the small island
+G2 | Clear glass was made with the ___ of a plant from the coast. | ash | the ash of a plant that grows near the sea
+G2 | A thin layer of tin and ___ was put on flat glass. | mercury | a thin layer of tin and mercury
+G2 | Craftsmen in Paris were offered high ___. | wages | by offering them high wages
+G2 | Glass from ___ was hard enough to be engraved. | Bohemia | glass from Bohemia was hard enough
+G1 | Many glass ___ in the shops are not from Murano. | animals | Many “Murano” animals in the shop windows
+@ restaurant | A table for one | 2
+A | Eating out before restaurants | *A traveller in Europe in the year 1700 could find something to eat, but he could not choose it. At an inn, guests sat at one long table at a fixed hour and took what was put in front of them. Regular customers sat near the meat. A stranger who arrived late often went to bed hungry.
+B | China was earlier | *In China things had been different for centuries. In Kaifeng and Hangzhou, each of which had about a million inhabitants in the twelfth century, there were streets full of eating houses. Customers could order from dozens of dishes, and the waiters sang the orders to the kitchen. A mistake could cost a waiter his job.
+C | A soup that restores | *The word “restaurant” did not at first mean a place. In French it was the name of a strong meat soup that was supposed to restore people who felt weak. In the 1760s some shops in Paris began to sell such soups at all hours of the day to people with delicate health. They offered small separate tables, a quiet room and a list with prices.
+D | The list changes everything | *It was not the soup but the service that made these shops successful. A guest could arrive when he liked, sit alone, choose from a list and pay only for what he had eaten. He knew the price before he ordered. Soon the sellers added chicken, eggs and wine, and healthy people came too.
+E | Cooks without masters | *The Revolution of 1789 helped the new business in an unexpected way. When noble families lost their property or left the country, their cooks had to find other work. Some opened restaurants of their own. At the same time hundreds of politicians came to Paris from the provinces. They lived in rented rooms and needed somewhere to have dinner.
+F | The idea travels | *In the nineteenth century the restaurant became an export. In New York the Delmonico brothers opened an elegant house with a French menu, and railway companies built dining rooms at their stations. For women the change was slow. In many cities a lady could not enter a restaurant without a man until the end of the century, and tea rooms were opened partly to fill this gap.
+G | The next course | *Today the restaurant is changing again. In some so-called ghost kitchens there are no tables and no waiters: food is cooked only for delivery. The list with prices has moved to the telephone. Some historians smile at this. Selling cooked food to people who eat it at home, they point out, is the oldest form of the trade.
+x | The most expensive soup in Paris | How to become a waiter | Why people eat too much
+T1 | Guests at a European inn could not choose their meal. | he could not choose it
+F2 | European cities had eating houses with many dishes before China. | In China things had been different for centuries
+T2 | The first restaurants in Paris were meant for people who were not well. | to people with delicate health
+N2 | The soup sold in Paris was invented by a doctor. | the name of a strong meat soup
+T2 | Guests in the new shops could eat at different times. | A guest could arrive when he liked
+N3 | The Delmonico brothers had worked for a noble family. | the Delmonico brothers opened an elegant house
+F2 | Women could go to restaurants alone from the beginning. | a lady could not enter a restaurant without a man
+I1 | the musical way in which orders were passed on | the waiters sang the orders to the kitchen
+I2 | the original meaning of a word | did not at first mean a place
+I2 | people who lost their employers | their cooks had to find other work
+I2 | a place with food but no guests | there are no tables and no waiters
+I2 | the disadvantage of coming late | often went to bed hungry
+I2 | a business that served women in particular | tea rooms were opened partly to fill this gap
+I3 | the advantage of knowing the cost in advance | He knew the price before he ordered
+M1 | Where did the best seats at an inn go? | To regular customers | To strangers | To women | To cooks | Regular customers sat near the meat
+M2 | What could happen to a waiter in Kaifeng? | He could be dismissed for an error. | He could become a singer. | He could eat with the guests. | He could choose the dishes. | A mistake could cost a waiter his job
+M2 | What made the soup shops of Paris popular? | The way guests were served | The low price of meat | The size of the tables | The singing waiters | It was not the soup but the service
+M2 | How did the Revolution help restaurants? | Trained cooks needed a new income. | Food became cheaper. | Inns were closed by law. | Noble families opened shops. | Some opened restaurants of their own
+M2 | Why did politicians eat in restaurants? | They had no household in Paris. | They received free meals. | They wanted to meet cooks. | They disliked soup. | They lived in rented rooms
+M3 | Why do some historians smile at ghost kitchens? | The idea is not really new. | The food is not good. | They prefer to eat at home. | There are too many waiters. | is the oldest form of the trade
+M3 | What is the best title for the whole text? | How people learned to choose their dinner | The secret recipes of France | Why Chinese food became popular | The life of the Delmonico brothers | he could not choose it
+G1 | At an inn everybody sat at one long ___. | table | guests sat at one long table
+G2 | In the twelfth century Kaifeng had about a ___ inhabitants. | million | had about a million inhabitants
+G2 | The first “restaurant” was a strong meat ___. | soup | the name of a strong meat soup
+G2 | Guests chose from a list with ___. | prices | and a list with prices
+G2 | Railway companies built dining rooms at their ___. | stations | built dining rooms at their stations
+G2 | In ghost kitchens, food is prepared only for ___. | delivery | food is cooked only for delivery
+@ wheelbarrow | One wheel or two? | 2
+A | Such a simple thing | *Few machines are as easy to understand as the wheelbarrow: one wheel, two handles and something to hold the load. The wheel carries part of the weight, and the worker lifts only the rest. It is surprising, therefore, how long some parts of the world had to wait for it.
+B | The general's wooden ox | *The Chinese were using wheelbarrows about two thousand years ago. Pictures of them appear on the walls of tombs. A famous story connects them with a general of the third century, who needed to feed an army in the mountains, where the paths were too narrow for carts. His “wooden ox” is described as so useful that one man could carry enough food for a soldier for a whole year.
+C | A clever position | *The Chinese barrow differed from the one in our gardens in one important way: the wheel was large and stood in the middle, under the load. Almost the whole weight rested on it, and the worker only had to push and keep the balance. In this way a single person could move several heavy sacks or even six passengers. Some barrows had a sail to make use of the wind.
+D | Europe catches up | *In Europe the wheelbarrow is not seen in pictures until the thirteenth century. It first appears on building sites, where stones for castles and churches had to be moved over short distances. European builders put the wheel at the front. This is less comfortable for the arms, because they carry about half of the weight, but it makes the barrow easier to load and to empty.
+E | Two men and a board | *Before that, builders in Europe used a hand-barrow, a flat board with handles at both ends that was carried by two men. The new tool did the same job with one. It is hard to say why nobody had thought of it earlier. Some historians believe that wages had been too low for anyone to care about saving labour. The wheelbarrow spread quickly only after the great plague, when workers became scarce.
+F | Roads for one wheel | *In China the barrow was more than a tool for builders. When the great roads of the empire fell into ruin, trade continued on narrow paths, and a vehicle with a single wheel needed only a strip of stone as wide as a hand. Long lines of barrows carried goods and travellers between the towns. Visitors from Europe were still writing about them with surprise in the nineteenth century.
+G | A ball instead of a wheel | *The story is not over. In the 1970s the British inventor James Dyson replaced the wheel by a large plastic ball, which did not sink into soft ground. Others have built barrows with an electric motor or with two wheels for people who find it difficult to keep the balance. None of them has driven out the old model, which can be repaired by anybody with a hammer.
+x | Why stone was better than wood | Learning to ride a barrow | The first garden tools
+T1 | A worker with a wheelbarrow carries only part of the weight. | the worker lifts only the rest
+F2 | The Chinese general used barrows because carts were too slow. | where the paths were too narrow for carts
+T2 | Some Chinese barrows used the power of the wind. | Some barrows had a sail
+F2 | The European design puts less weight on the arms than the Chinese one. | because they carry about half of the weight
+N2 | European builders had heard about Chinese barrows from travellers. | It first appears on building sites
+T2 | A lack of workers helped the wheelbarrow to spread in Europe. | when workers became scarce
+N3 | Dyson's barrow was more expensive than an ordinary one. | replaced the wheel by a large plastic ball
+I2 | an advantage of the European design | easier to load and to empty
+I2 | art that proves how old the barrow is | Pictures of them appear on the walls of tombs
+I2 | a job that used to need two people | that was carried by two men
+I1 | the number of people a barrow could carry | even six passengers
+I2 | foreigners who were surprised by what they saw | Visitors from Europe were still writing about them
+I2 | a reason why the traditional model survives | can be repaired by anybody with a hammer
+I3 | an economic explanation for a late invention | wages had been too low
+M1 | Where was the wheel of the Chinese barrow? | Under the load | At the front | At the back | On the left side | stood in the middle, under the load
+M2 | What were wheelbarrows first used for in Europe? | Moving stones at building sites | Feeding armies | Carrying travellers | Working in gardens | where stones for castles and churches had to be moved
+M2 | Why was the barrow useful when Chinese roads were in ruins? | It needed only a very narrow track. | It could carry stones for repairs. | It was faster than a horse. | It could be carried by two men. | needed only a strip of stone as wide as a hand
+M2 | What was the advantage of Dyson's ball? | It stayed on top of soft ground. | It was lighter than a wheel. | It had a motor. | It could be repaired easily. | which did not sink into soft ground
+M3 | What surprises the writer most? | Such a simple tool was unknown in some places for so long. | So many people could sit on one barrow. | The Chinese did not invent the cart. | Modern barrows still have a wheel. | how long some parts of the world had to wait for it
+M2 | Which people are two-wheeled barrows made for? | Those who have trouble with balance | Those who carry stones | Those who travel far | Those who live in mountains | who find it difficult to keep the balance
+M3 | How does the writer describe the story of the general's “wooden ox”? | As a report that may be exaggerated | As a proven fact | As a joke | As a modern invention | is described as so useful
+G1 | The general needed to feed an ___ in the mountains. | army | needed to feed an army in the mountains
+G2 | The worker with a Chinese barrow had to push and keep the ___. | balance | only had to push and keep the balance
+G1 | In Europe the wheel was placed at the ___. | front | European builders put the wheel at the front
+G2 | A hand-barrow was a flat ___ with handles at both ends. | board | a flat board with handles at both ends
+G3 | Barrows became common in Europe after the great ___. | plague | only after the great plague
+G2 | Dyson used a large plastic ___ in place of the wheel. | ball | replaced the wheel by a large plastic ball
+G2 | Some modern barrows have an electric ___. | motor | with an electric motor or with two wheels
+@ honey | The jar that never spoils | 1
+A | Three thousand years old | *Honey can be kept almost for ever. Jars of it have been found in very old tombs, and the contents had changed colour but not gone bad. No other natural food can match this. Milk turns sour in days and bread grows mould in a week, while honey may stand in a cupboard for years.
+B | Too dry to live in | *The first reason is that honey contains very little water. Fresh nectar from a flower is mostly water, but bees remove it until less than a fifth is left. Honey is so dry that it takes water from everything around it, including bacteria. A bacterium that falls into honey dries out and dies.
+C | A hundred thousand small fans | *Bees work hard for this result. One bee passes the nectar to another, mouth to mouth, and each time a little water is lost. Then the liquid is placed in the open cells of the comb, and the bees beat their wings above it day and night until it is thick. Only then do they close the cell with wax.
+D | A little acid, a little poison | *The second reason is chemical. In their stomachs bees add an enzyme to the nectar. It produces an acid and a small amount of hydrogen peroxide, a substance that is also sold in chemists' shops for cleaning wounds. Few germs can live with both.
+E | From the kitchen to the hospital | *For this reason honey was a medicine long before it was understood. Doctors in ancient Egypt put it on cuts and burns. Today some hospitals use specially cleaned honey in bandages for wounds that refuse to heal. Ordinary honey from a shop should not be used in this way, because it has not been treated to remove every germ.
+F | When honey can be dangerous | *There is one important warning. Honey may contain the sleeping form of certain bacteria. They cannot grow in the jar, and they do no harm to adults. In the stomach of a baby, however, they can wake up and produce a strong poison. Doctors therefore say that children under one year should never be given honey.
+G | Keep the lid on | *Honey stays good only as long as it is closed. In damp air it draws water from the air, and after some time yeast begins to grow and turns the sugar into alcohol. People discovered this early and made a drink of it, mead, which may be older than wine. If honey becomes hard and white, on the other hand, nothing is wrong. The sugar has formed crystals, and a bath in warm water makes it liquid again.
+x | How to choose the best honey | Why bees are disappearing | Sugar from other plants
+T1 | Old honey found in tombs had a different colour. | the contents had changed colour
+F1 | Nectar contains less water than honey. | Fresh nectar from a flower is mostly water
+T2 | Cells are closed after the honey has become thick. | Only then do they close the cell
+F2 | Any honey from a shop can be used on wounds. | Ordinary honey from a shop should not be used
+N2 | Egyptian doctors gave honey to children. | put it on cuts and burns
+T2 | Hard honey can be made liquid again. | a bath in warm water makes it liquid again
+N3 | Mead was first made in Egypt. | which may be older than wine
+I1 | two foods that go bad quickly | Milk turns sour in days
+I2 | the danger for very young children | children under one year should never be given honey
+I2 | work that bees do with their wings | the bees beat their wings above it
+I2 | a modern medical use of honey | some hospitals use specially cleaned honey
+I2 | something in honey that can also be bought for wounds | is also sold in chemists' shops
+I2 | a drink made from honey | made a drink of it, mead
+I3 | the amount of water in finished honey | until less than a fifth is left
+M1 | What happens to a bacterium in honey? | It loses its water. | It grows quickly. | It changes colour. | It produces sugar. | dries out and dies
+M1 | How do bees move nectar inside the hive? | From mouth to mouth | On their legs | In drops of water | In pieces of wax | mouth to mouth
+M2 | What does the enzyme from the bees do? | It helps to make substances that kill germs. | It makes honey sweeter. | It adds water. | It produces wax. | It produces an acid and a small amount of hydrogen peroxide
+M2 | Why is honey dangerous for babies? | Bacteria can become active in their stomachs. | It contains alcohol. | It is too sweet. | It contains acid. | they can wake up and produce a strong poison
+M2 | What may happen to honey in damp air? | It takes in water. | It becomes white. | It loses its colour. | It dries out. | it draws water from the air
+M2 | What does it mean if honey becomes white? | The honey is still good. | The honey has gone bad. | Yeast has started to grow. | Bees have added wax. | nothing is wrong
+M3 | What is the main purpose of the text? | To explain why honey keeps so well | To warn parents | To describe the life of bees | To advertise a medicine | Honey can be kept almost for ever
+G1 | Honey has been found in old ___. | tombs | found in very old tombs
+G2 | Bees beat their ___ to dry the liquid. | wings | the bees beat their wings above it
+G1 | Cells full of honey are closed with ___. | wax | close the cell with wax
+G2 | Bees add an ___ to the nectar in their stomachs. | enzyme | bees add an enzyme to the nectar
+G2 | Hospitals use honey in ___ for some wounds. | bandages | specially cleaned honey in bandages
+G2 | When honey takes in water, ___ begins to grow. | yeast | yeast begins to grow
+G2 | Hard honey contains sugar in the form of ___. | crystals | The sugar has formed crystals
