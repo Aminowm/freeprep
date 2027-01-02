@@ -3,7 +3,7 @@ from .core import *
 from . import phys
 from .phys import ok
 from .bio_ap import lines, semi, up, deck1, facts1, terms1, sets1, labs1, pct1, whole
-import math
+import math, re
 def plain(f):
     """Tons, dollars, and liters are written out up to a hundred million."""
     def g(*a, **k):
@@ -55,6 +55,8 @@ def trend1(name, level, text):
         if abs(r) < 8 or abs(d - r) > .42: return None
         o = [x for x in dict.fromkeys([-r, round((z[q] - z[p]) / z[q] * 100), round(z[q] / z[p] * 100), round(r / 2), 2 * r, r + 25 if r > 0 else r - 12]) if x and abs(x - r) > max(3, abs(r) // 12) and x > -100]
         g = lambda j: f"{xs[j].strip()}{'' if xu == '%' else ' '}{xu}".strip() if xu != "-" else f"“{xs[j].strip()}”"
+        if xu == "-" and not any(re.match(r"\d|[A-Z][a-z]+ \d", x.strip()) for x in xs) and xn not in ("day", "time", "month", "year", "season"):   # groups are compared, nothing changes in time
+            return mc(tb + f"Compare the values in the row “{yn}”. By what percent is the value for {g(q)} {'higher' if r > 0 else 'lower'} than the value for {g(p)}?", f"About {abs(r)}%", [f"About {x}%" for x in dict.fromkeys(abs(x) for x in o if abs(x) != abs(r))][:3], f"$\\frac{{{f(z[q])} - {f(z[p])}}}{{{f(z[p])}}} \\cdot 100\\% \\approx {r}\\%$. The difference is compared with the value for {g(p)}.", key=f"{name}{i}{p}{q}") if len({abs(x) for x in o if abs(x) != abs(r)}) > 2 else None
         return mc(tb + f"By what percent did the value in the row “{yn}” change between {g(p)} and {g(q)}?", w0(r), [w0(x) for x in o[:3]], f"$\\frac{{{f(z[q])} - {f(z[p])}}}{{{f(z[p])}}} \\cdot 100\\% \\approx {r}\\%$.", key=f"{name}{i}{p}{q}") if len(o) > 2 else None
 def comp1(name, level, text):
     """story | quantity | unit | digits after the point | item : lo-hi ; item : lo-hi …   Questions: percent more, times as great, mean, share of the sum (only if the quantity can be added: a + before the name)."""

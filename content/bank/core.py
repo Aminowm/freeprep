@@ -186,7 +186,8 @@ def key(q):
     return q["s"] if re.search(r"\d", q["s"]) else q["s"] + "|" + "|".join(sorted(map(str, q.get("c", []))))
 
 def held(name, k):
-    """Every second card of a deck is kept for the mocks: there are few of them, and practice would take them all."""
+    """Every second card of a deck is kept for the mocks: there are few of them, and practice would take them all. Other cards say it themselves with "~" at the end."""
+    if k.endswith("~"): return True
     m = re.search(r"(\d+)$", k); return name.endswith("_deck") and bool(m) and int(m[1]) % 2 == 1
 def fill(course, topic, names, count, langs, salt="p", taken=None, n=4, hold=False):
     """`count` different questions for a topic, taking templates in turn."""

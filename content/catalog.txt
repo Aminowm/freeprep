@@ -167,11 +167,12 @@ Magnetic Fields and Electromagnetism: Magnetic force; Biot-Savart law; Ampere's 
 Electromagnetic Induction: Faraday's law; Inductance; LR and LC circuits
 
 = ap-psychology | AP | AP Psychology | AP Psychology | mind | en | 1-5-1
-Biological Bases of Behavior: Heredity and environment; Nervous system; The brain; Sleep; Sensation
-Cognition: Perception; Thinking; Memory; Intelligence
-Development and Learning: Lifespan development; Classical conditioning; Operant conditioning; Social learning
+Biological Bases of Behavior: Heredity and environment; Nervous system; Neurons and drugs; The brain; Sleep; Sensation
+Cognition: Perception; Thinking; Memory: kinds and encoding; Memory: storage and retrieval; Intelligence
+Development and Learning: Physical development; Cognitive development; Language; Social and emotional development; Classical conditioning; Operant conditioning; Social learning
 Social Psychology and Personality: Attribution; Attitudes; Group behavior; Personality theories; Motivation; Emotion
-Mental and Physical Health: Health psychology; Positive psychology; Psychological disorders; Treatment
+Mental and Physical Health: Health psychology; Positive psychology; Explaining disorders; Disorders of development, thinking, and mood; Anxiety, trauma, eating, and personality disorders; Treatment
+Science Practices: Research methods; Samples and ethics; Statistics
 
 = ap-human-geography | AP | AP Human Geography | AP Human Geography | globe | en | 1-5-1
 Thinking Geographically: Maps; Spatial concepts; Scale; Regions
