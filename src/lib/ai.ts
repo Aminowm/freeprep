@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react'
 import type { Lang } from '@/i18n'
 import { useStore } from './store'
+import { tidy } from './tidy'
 import { useUi } from './ui'
 
 export type AiMode = 'chat' | 'question' | 'review' | 'career'
@@ -32,7 +33,7 @@ export async function askAi(body: { mode: AiMode; lang: Lang; data: string; mess
   if (!r?.ok || !r.body) throw new AiError('error')
   const reader = r.body.pipeThrough(new TextDecoderStream()).getReader()
   let out = ''
-  try { for (;;) { const { done, value } = await reader.read(); if (done) break; out += value; onText(out) } } catch { if (!out) throw new AiError('error') }
+  try { for (;;) { const { done, value } = await reader.read(); if (done) break; out += value; onText(tidy(out)) } } catch { if (!out) throw new AiError('error') }
   if (!out.trim()) throw new AiError('error')
-  return out
+  return tidy(out)
 }

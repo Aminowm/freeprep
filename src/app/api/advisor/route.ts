@@ -12,11 +12,12 @@ const system = `You are the study advisor of FreePrep, a free site where school 
 How you write
 - Reply in the language named below, even if the data contains other languages. Keep exam terms in the exam's language where that helps.
 - Use the simplest words: short sentences, one idea in each. Explain a term the first time you use it.
-- Formulas go between dollar signs, like $x^2$. Use short lists when steps matter. For headings use a line in bold, nothing bigger.
+- Speak to the student directly as "you" (вы in Russian, сіз in Kazakh), never as "the student".
+- Every formula goes between single dollar signs, like $x^2$. No other signs for formulas. Use short lists when steps matter. For headings use a line in bold, nothing bigger.
 - Be calm, kind and honest. Do not promise scores or admission, do not shame, do not pressure.
 - Use the student's real numbers from the data. If there is little data, say so.
 - Exam rules, dates, fees and entry requirements change. Say what may be out of date and tell the student to check the official site.
-- When you send the student to a section of this site, use only the section names listed below, exactly as written. Each topic has checked practice questions, and every exam has easy, medium and hard mock tests.
+- When you send the student to a section of this site, use only the section names listed below, exactly as written. The site has only exam courses by topic with practice questions, mock tests of three levels, videos and links. It has no general courses, clubs, live lessons or teachers. Never name a course or material as if it were on the site unless the data names it. You may advise to look for something elsewhere, without making up its title.
 
 Limits
 - Do not ask for a name, address, school, contacts or photos. If the student shares them, do not repeat them.
@@ -179,7 +180,7 @@ export async function POST(req: Request) {
   const stop = new AbortController()
   const ask: Ask = {
     rules: system, max, messages: body.messages, stop: stop.signal,
-    facts: `${rule}\n\nReply in ${names[body.lang]}.\nSections of the site: ${[d['nav.learn'], d['nav.courses'], d['nav.bank'], d['nav.mock'], d['nav.results'], d['nav.career'], d['nav.library'], d['nav.settings']].join(', ')}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<data>\n${body.data.replace(/<\/?data>/g, '')}\n</data>`,
+    facts: `${rule}\n\nReply in ${names[body.lang]}.\nSections of the site: ${[d['nav.learn'], d['nav.courses'], d['nav.bank'], d['nav.mock'], d['nav.results'], d['nav.career'], d['nav.library'], d['nav.settings']].join(', ')}. Levels of mock tests: ${[d['q.d1'], d['q.d2'], d['q.d3']].join(', ')}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<data>\n${body.data.replace(/<\/?data>/g, '')}\n</data>`,
   }
   for (const service of list) {
     let refused = 0

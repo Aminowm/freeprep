@@ -473,7 +473,7 @@ a.item:hover { background: var(--sunk); }
 .choice label { cursor: pointer; }
 .choice label:has(:disabled) { cursor: default; color: var(--muted); }
 .choice input { width: 1.35rem; height: 1.35rem; margin: 0; accent-color: var(--good); }
-.input.code { width: 12rem; font-size: 1.7rem; font-weight: 750; letter-spacing: 0.35em; text-align: center; }
+.input.code { width: 15rem; max-width: 100%; font-size: 1.7rem; font-weight: 750; letter-spacing: 0.25em; text-align: center; }
 .tour-art { display: grid; place-items: center; height: 8.5rem; border-radius: 12px; background: linear-gradient(#8cc7ef, #dceffa); color: #10243a; font-size: 3rem; animation: land 0.35s ease-out; }
 @keyframes land { from { transform: translateY(8px) rotate(-1deg); opacity: 0.4; } }
 .pip { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--line-strong); opacity: 0.5; }

@@ -78,7 +78,7 @@ export const Rich = memo(function Rich({ text, className = '', labels }: { text:
           )
         }
         if (rows.every((r) => r.startsWith('- '))) return <ul key={i}>{rows.map((r, k) => <li key={k}>{inline(r.slice(2))}</li>)}</ul>
-        if (rows.length > 1 && rows.every((r) => /^\d+\. /.test(r))) return <ol key={i}>{rows.map((r, k) => <li key={k}>{inline(r.replace(/^\d+\. /, ''))}</li>)}</ol>
+        if (rows.length > 1 && rows.every((r) => /^\d+\. /.test(r))) return <ol key={i} start={parseInt(rows[0])}>{rows.map((r, k) => <li key={k}>{inline(r.replace(/^\d+\. /, ''))}</li>)}</ol>
         if (labels && b.startsWith('? ')) return <div key={i} className="aside"><b className="tag">{labels.example}</b>{lines(b.slice(2))}</div>
         if (labels && b.startsWith('! ')) return <div key={i} className="aside warn"><b className="tag">{labels.careful}</b>{lines(b.slice(2))}</div>
         return <p key={i}>{lines(b)}</p>
