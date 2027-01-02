@@ -25,6 +25,7 @@ RU = {k: (a, b, c) for k, a, b, c in (x.split() for x in """
 ламп лампа лампу лампы
 чисел число число числа
 долларов доллар доллар доллара
+миль миля милю мили
 шаров шар шар шара
 билетов билет билет билета
 друзей друг друга друга
@@ -87,7 +88,7 @@ RU = {k: (a, b, c) for k, a, b, c in (x.split() for x in """
 """.strip().splitlines())}
 GEN = {"из", "около", "до", "от", "больше", "меньше", "среди", "для", "у", "менее", "более", "среднее", "сумма", "масса", "массы", "выборке", "ценой", "длина", "площадь", "после", "вместо", "без", "длиной", "длиною", "высотой", "весом", "массой", "выборка", "с", "объёмом", "группа", "расщепления", "сгорания", "образования"}
 NUM = r"(\d+(?:[.,]\d+)?|\$\d+(?:(?:\.|\{,\})\d+)?\$|(?<== )\d+\$)"
-_ru = re.compile(r"(?:(\S+)\s+)?" + NUM + r" (" + "|".join(sorted(RU, key=len, reverse=True)) + r")\b")
+_ru = re.compile(r"(?:(\S+)\s+)?" + NUM + r"([ \u00a0])(" + "|".join(sorted(RU, key=len, reverse=True)) + r")\b")
 _before = re.compile(r"(\S+)\s+" + NUM + r" [а-яё]+")
 def _prep(m):
     """The word that rules the case. After "и" it is the one before the number that came earlier: "из 3 мальчиков и 4 девочек"."""
@@ -98,7 +99,7 @@ def _prep(m):
         if x[1].lower() != "и": last = x[1]
     return last or "из"
 def _rf(m):
-    prev, num, w = m[1], m[2], m[3]; rule = _prep(m); n = num.strip("$").replace("{,}", ".").replace(",", "."); nom, acc, gen = RU[w]; head = (prev + " " if prev else "") + num + " "
+    prev, num, w = m[1], m[2], m[4]; rule = _prep(m); n = num.strip("$").replace("{,}", ".").replace(",", "."); nom, acc, gen = RU[w]; head = (prev + " " if prev else "") + num + m[3]
     if "." in n: return head + (w if w == "попытках" else gen)
     k = int(n); one = k % 10 == 1 and k % 100 != 11; few = k % 10 in (2, 3, 4) and k % 100 not in (12, 13, 14)
     if w == "попытках": return head + (nom if one else w)

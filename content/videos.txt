@@ -477,6 +477,9 @@
 3 PL-R0qM-A09uycJ5oYn-8FN2w3tbGsVGj4
 4 PL-R0qM-A09uxZDo4dGPiBHuK3b0Cu6CZ-
 5 PL-R0qM-A09uyoQQwZSTAu84sRIkK_Wpti
+6.1 GjthAOIJuJg
+6.2 EoigsJRGFjg
+6.3 7o2gT8Xdcpo
 
 = ap-human-geography en
 1 PL-R0qM-A09uy6reUsYIrhse27D0HkxjAA
@@ -811,7 +814,7 @@
 * kk PLP7XhKgy25vqcGQ5ggd9sBVKjIQNbqde5
 
 = ent-geography ru
-1 PLo8q60XhDXRTkZxldfUs7L8eSEbcGo-a9
+2 PLo8q60XhDXRTkZxldfUs7L8eSEbcGo-a9
 * PLAepylbifqNrfwlfp5Nmh48T0ahPKyuBy
 * kk PLP7XhKgy25vr9R5RTDHlUBM9eKZ3nlcGN
 
