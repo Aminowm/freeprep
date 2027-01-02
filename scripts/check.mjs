@@ -66,7 +66,7 @@ function question(q, at, topics, passages, seen) {
   else need(q.a.length && q.a.every(Boolean), `${at}: no answer`)
   for (const raw of [q.s, q.e, ...(q.c ?? []), ...(q.l ?? [])]) {
     // Programs between backquotes are shown as they are.
-    const text = raw.replace(/```\n[\s\S]*?\n```|`[^`\n]+`/g, 'code')
+    const text = raw.replace(/```\w*\n[\s\S]*?\n```|`[^`\n]+`/g, 'code')
     need(!text.includes('`'), `${at}: a backquote is not closed: ${raw}`)
     const plain = text.replace(/\\\$/g, '').replace(/\$\$([\s\S]+?)\$\$/g, (_, f) => { need(!/\$|[а-яә]{4}/i.test(f), `${at}: two formulas run together: ${text}`); return `$${f}$` })
     const bits = plain.split('$')

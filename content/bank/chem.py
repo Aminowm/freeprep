@@ -248,8 +248,10 @@ def oxn(f, e):
 def sgn(v): v = F(v); return f"${'+' if v > 0 else ''}{fr(v)}$"
 
 # ---- facts ----
+CODE = [False]
 def chem(s):
     """`H2SO4` in backquotes becomes a formula, `2H2 + O2 -> 2H2O` an equation (and its balance is checked)."""
+    if CODE[0]: return s   # in informatics backquotes mean program code
     return re.sub(r"`([^`]+)`", lambda m: Rx(m[1]).tex() if "->" in m[1] else ce(m[1]), s)
 def T3(en, ru, kk): return L(chem(en), chem(ru), chem(kk))
 DECKS = {}
