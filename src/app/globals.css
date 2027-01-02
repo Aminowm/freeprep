@@ -223,6 +223,9 @@ pre.code, code.code { display: block; margin: 0; padding: 0.8rem 1rem; border-in
 .graph .grid { stroke: var(--line); stroke-width: 1; } .graph .axis { stroke: var(--line-strong); stroke-width: 1.25; }
 .graph .line { fill: none; stroke: var(--series); stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; } .graph .seg { stroke: var(--series); stroke-width: 1.5; stroke-linecap: round; }
 .graph .dot { fill: var(--series); stroke: var(--bg); stroke-width: 1.5; } .graph .hole { fill: var(--bg); stroke: var(--series); stroke-width: 2; } .graph .barr { fill: var(--series); }
+/* The questions speak about white, gray and black squares, so these colors stay the same in the dark theme. */
+.robot rect { stroke: #8195a8; stroke-width: 1; } .robot .cell { fill: #fff; } .robot .wall { fill: #0c1824; } .robot .goal { fill: #b4bfca; } .robot .bot { fill: #1f6fcc; }
+.net line { stroke: var(--line-strong); stroke-width: 2; } .net circle { fill: var(--bg); stroke: var(--series); stroke-width: 2; } .net text { fill: var(--ink); font-weight: 700; font-size: 14px; }
 .verdict { display: grid; gap: 0.6rem; padding: 1rem 1.15rem; border-radius: 10px; background: var(--sunk); }
 .verdict.ok { background: var(--good-soft); } .verdict.no { background: var(--bad-soft); }
 .split { display: grid; gap: 1.5rem; }

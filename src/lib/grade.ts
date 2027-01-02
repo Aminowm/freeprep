@@ -16,8 +16,10 @@ export function toNumber(raw: string): number | null {
 export const isEmpty = (a: Answer | undefined) =>
   a === null || a === undefined || a === '' || (Array.isArray(a) && (a.length === 0 || a.every((v) => v < 0)))
 
+/** "Select two answers" of AP Computer Science Principles has four choices. It is worth 1 point, all or nothing. */
+const pair = (q: Question) => q.k === 'multi' && q.c.length === 4
 /** Points a question is worth. ЕНТ gives 2 points for matching and multiple answers. */
-export const maxPoints = (q: Question) => (q.k === 'multi' || q.k === 'match' ? 2 : q.k === 'open' ? 0 : 1)
+export const maxPoints = (q: Question) => (pair(q) ? 1 : q.k === 'multi' || q.k === 'match' ? 2 : q.k === 'open' ? 0 : 1)
 
 export function points(q: Question, a: Answer | undefined): number {
   if (isEmpty(a)) return 0
@@ -33,6 +35,7 @@ export function points(q: Question, a: Answer | undefined): number {
     case 'multi': {
       const got = a as number[]
       const wrong = got.filter((i) => !q.a.includes(i)).length + q.a.filter((i) => !got.includes(i)).length
+      if (pair(q)) return wrong === 0 ? 1 : 0
       return wrong === 0 ? 2 : wrong === 1 ? 1 : 0
     }
     case 'match':

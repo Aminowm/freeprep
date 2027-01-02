@@ -1,4 +1,4 @@
-import type { Graph } from '@/lib/types'
+import type { Graph, Grid, Net } from '@/lib/types'
 
 const W = 360, H = 260, L = 34, R = 14, T = 16, B = 28
 
@@ -10,8 +10,38 @@ function marks([a, b]: [number, number]) {
   return out
 }
 
-/** Draws the graph of a question from its numbers. */
-export function GraphView({ g, label }: { g: Graph; label: string }) {
+/** A robot is a triangle that points in its direction. */
+function GridView({ g, label }: { g: Grid; label: string }) {
+  const S = 34, w = g.m[0].length * S, h = g.m.length * S, [r, c, d] = g.r
+  return (
+    <figure className="graph robot" dir="ltr" style={{ maxWidth: w * 1.15 }}>
+      <svg viewBox={`-1 -1 ${w + 2} ${h + 2}`} role="img" aria-label={label}>
+        {g.m.flatMap((row, i) => [...row].map((x, j) => <rect key={`${i}.${j}`} className={x === '#' ? 'wall' : g.q?.[0] === i && g.q[1] === j ? 'goal' : 'cell'} x={j * S} y={i * S} width={S} height={S} />))}
+        <path className="bot" d="M0-11L9 9L0 4.5L-9 9z" transform={`translate(${(c + 0.5) * S} ${(r + 0.5) * S}) rotate(${d * 90})`} />
+      </svg>
+    </figure>
+  )
+}
+
+function NetView({ g, label }: { g: Net; label: string }) {
+  const X = (v: number) => 24 + v * 78, Y = (v: number) => 24 + v * 74
+  const w = X(Math.max(...g.n.map((p) => p[0]))) + 24, h = Y(Math.max(...g.n.map((p) => p[1]))) + 24
+  return (
+    <figure className="graph net" dir="ltr" style={{ maxWidth: w * 1.1 }}>
+      <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label}>
+        {g.e.map(([a, b]) => <line key={`${a}.${b}`} x1={X(g.n[a][0])} y1={Y(g.n[a][1])} x2={X(g.n[b][0])} y2={Y(g.n[b][1])} />)}
+        {g.n.map(([x, y, name]) => <g key={name}><circle cx={X(x)} cy={Y(y)} r="15" /><text x={X(x)} y={Y(y) + 5} textAnchor="middle">{name}</text></g>)}
+      </svg>
+    </figure>
+  )
+}
+
+/** Draws the figure of a question from its numbers. */
+export function GraphView({ g, label }: { g: Graph | Grid | Net; label: string }) {
+  return 'm' in g ? <GridView g={g} label={label} /> : 'n' in g ? <NetView g={g} label={label} /> : <PlotView g={g} label={label} />
+}
+
+function PlotView({ g, label }: { g: Graph; label: string }) {
   const X = (v: number) => L + ((v - g.x[0]) / (g.x[1] - g.x[0])) * (W - L - R)
   const Y = (v: number) => H - B - ((v - g.y[0]) / (g.y[1] - g.y[0])) * (H - T - B)
   const y0 = Y(Math.min(g.y[1], Math.max(g.y[0], 0))), x0 = X(Math.min(g.x[1], Math.max(g.x[0], 0)))

@@ -94,9 +94,9 @@ Data Collections: Arrays; ArrayList; 2D arrays; Searching and sorting; Recursion
 = ap-computer-science-principles | AP | AP CS Principles | AP Computer Science Principles | code | en | 1-5-1
 Creative Development: Collaboration; Program design; Debugging
 Data: Binary numbers; Compression; Extracting information
-Algorithms and Programming: Variables and lists; Conditionals; Loops; Procedures; Algorithm efficiency
+Algorithms and Programming: Variables and expressions; Lists and strings; Conditionals; Loops; Procedures; Random values and simulations; Algorithm efficiency
 Computer Systems and Networks: The internet; Fault tolerance; Parallel computing
-Impact of Computing: Digital divide; Bias; Crowdsourcing; Safe computing
+Impact of Computing: Beneficial and harmful effects; Digital divide; Bias; Crowdsourcing; Legal and ethical concerns; Safe computing
 
 = ap-biology | AP | AP Biology | AP Biology | leaf | en | 1-5-1
 Chemistry of Life: Water; Macromolecules; Structure and function

@@ -40,6 +40,11 @@ export type Graph = {
   yl?: string
 }
 
+/** A robot on a grid: rows of "." and "#", its place and direction (0 up, 1 right, 2 down, 3 left), the gray goal square. */
+export type Grid = { m: string[]; r: [number, number, number]; q?: [number, number] }
+/** Devices of a network (x 0 to 4, y 0 to 2, name) and the connections between them. */
+export type Net = { n: [number, number, string][]; e: [number, number][] }
+
 type Base = {
   id: string
   /** Topic id, "unit.topic". */
@@ -51,7 +56,7 @@ type Base = {
   /** Explanation in Russian, only where the course needs both. */
   er?: string
   p?: string
-  g?: Graph
+  g?: Graph | Grid | Net
   /** Questions of one family train the same step. */
   f?: string
   /** 1 if the question belongs to a mock. */
