@@ -373,7 +373,7 @@
   "set.tour": "Revoir le guide",
   "set.reset": "Rétablir l’apparence habituelle",
   "join.title": "Faisons d’abord connaissance",
-  "join.text": "Nous enverrons un code à six chiffres à votre adresse. Votre progression s’ouvrira ensuite sur n’importe quel appareil.",
+  "join.text": "Nous enverrons un code à votre adresse. Votre progression s’ouvrira ensuite sur n’importe quel appareil.",
   "join.email": "Votre e-mail",
   "join.agree": "J’accepte que le site conserve mon e-mail, ma classe et mes résultats, et que son propriétaire reçoive un message à propos de mon inscription. Si j’ai moins de 13 ans, je m’inscris avec un parent.",
   "join.send": "Recevoir le code",

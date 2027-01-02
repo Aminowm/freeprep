@@ -6,7 +6,7 @@ import { Icon, Plane } from '@/components/Icons'
 import { Join } from '@/components/Join'
 import { LangSelect } from '@/components/Shell'
 import { Stamp } from '@/components/Stamp'
-import { accountsOn, useAccount } from '@/lib/account'
+import { useAccount } from '@/lib/account'
 import { MAX_DIRS, TRACKS, allDirs, byId, destinations, dirIdOf, dirTrack, faceOf, trackName } from '@/lib/catalog'
 import { stampColor } from '@/lib/colors'
 import { useDirs, useExams } from '@/lib/exams'
@@ -44,10 +44,10 @@ export function Journey() {
   const onReady = useCallback(() => setDrawn(true), [])
 
   // The flight starts after the student has signed up and seen the short tour.
-  const { user } = useAccount()
+  const { user, checked, mail } = useAccount()
   const dirs = useDirs()
   const { ex } = useExams()
-  const joined = s.hydrated && Boolean(s.profile && s.tour) && (!accountsOn || Boolean(user))
+  const joined = s.hydrated && Boolean(s.profile && s.tour) && (Boolean(user) || (checked && !mail))
   const [asking, setAsking] = useState(false)
   const join = useRef<HTMLDialogElement>(null)
   const wantFly = useRef(false)
@@ -113,7 +113,7 @@ export function Journey() {
     if (!s.hydrated) return
     const q = new URLSearchParams(location.search)
     if (!q.has('join') && !q.has('fly')) return
-    if (accountsOn && !user && q.has('fly')) { /* still signing in */ } else history.replaceState(null, '', location.pathname)
+    if (!user && (mail || !checked) && q.has('fly')) { /* still signing in */ } else history.replaceState(null, '', location.pathname)
     if (joined) { wantFly.current = false; requestAnimationFrame(() => fly(1)) } else if (q.has('join')) setAsking(true)
   }, [s.hydrated, joined]) // eslint-disable-line react-hooks/exhaustive-deps
 

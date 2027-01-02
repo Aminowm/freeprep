@@ -38,36 +38,27 @@ npm run dev
 
 ### 2. Аккаунты: вход по почте и коду
 
-Пока этот шаг не сделан, сайт работает без входа: имя, экзамены и результаты хранятся в браузере ученика.
+Письма с кодом отправляет функция `mail` в Supabase. Сайт перед входом спрашивает её, может ли она отправлять. Если нет, он работает без входа: имя, экзамены и результаты хранятся в браузере ученика.
 
-1. Создайте проект на [supabase.com](https://supabase.com). Хватит бесплатного плана.
-2. Откройте SQL Editor, вставьте содержимое `supabase/schema.sql` и нажмите Run.
-3. Создайте пароль приложения для почты, с которой будут уходить письма. В Gmail: [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords) (нужна двухэтапная проверка).
-4. В Supabase откройте Authentication, Emails, SMTP Settings и включите свой SMTP: Host `smtp.gmail.com`, Port `465`, Username и Sender email это ваша почта, Password это пароль приложения. Без этого Supabase шлёт только 2 письма в час и только участникам команды.
-5. Там же в Templates откройте шаблоны **Magic link or OTP** и **Confirm sign up** и вставьте в оба вот такой текст:
+База и функция уже стоят в проекте FreePrep в Supabase. Осталось дать функции почту:
 
-   ```html
-   <h2>FreePrep</h2>
-   <p>Код для входа: <b>{{ .Token }}</b></p>
-   <p>Если вы не входили на сайт, просто удалите это письмо.</p>
-   ```
+1. Создайте пароль приложения для почты, с которой будут уходить письма. В Gmail: [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords) (нужна двухэтапная проверка). Ученики увидят этот адрес, поэтому удобнее завести отдельный ящик.
+2. В Supabase откройте проект FreePrep, Edge Functions, Secrets и добавьте секреты из таблицы. Redeploy не нужен.
 
-6. В Authentication, URL Configuration укажите адрес сайта в Site URL.
-7. В Vercel откройте Settings, Environment Variables и добавьте переменные из таблицы. Потом запустите Redeploy.
-
-| Переменная | Что в ней |
+| Секрет | Что в нём |
 | --- | --- |
-| `NEXT_PUBLIC_SUPABASE_URL` | Project URL из настроек Supabase |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | publishable или anon key оттуда же |
-| `OWNER_EMAIL` | куда присылать письма о новых учениках |
-| `MAIL_USER` | почта, с которой уходят эти письма |
+| `MAIL_USER` | почта, с которой уходят письма |
 | `MAIL_PASS` | пароль приложения от неё |
+| `OWNER_EMAIL` | куда присылать письма о новых учениках, если не на ту же почту |
+| `MAIL_HOST` | почтовый сервер, если это не Gmail |
 
-Письмо владельцу приходит один раз на каждого нового ученика: почта, класс и язык сайта. Ученик соглашается с этим при регистрации.
+Письмо владельцу приходит один раз на каждого нового ученика: почта, класс и язык сайта. Ученик соглашается с этим при регистрации. Всего сайт отправляет не больше 400 писем в сутки, потому что Gmail разрешает 500.
 
-Ключ `service_role` (secret) сайту не нужен. Не добавляйте его.
+Бесплатный проект Supabase засыпает, если им неделю почти не пользуются. Перед этим приходит письмо, а включается он кнопкой Resume project.
 
-Кнопка «Войти через Google» по желанию: включите Google в Supabase (Authentication, Sign In / Providers) и добавьте в Vercel `NEXT_PUBLIC_GOOGLE_LOGIN=1`.
+Чтобы поставить всё заново в другом проекте Supabase: выполните `supabase/schema.sql` в SQL Editor, загрузите функцию из `supabase/functions/mail` и добавьте в Vercel `NEXT_PUBLIC_SUPABASE_URL` (Project URL) и `NEXT_PUBLIC_SUPABASE_ANON_KEY` (publishable key). Ключ `service_role` (secret) сайту не нужен, не добавляйте его.
+
+Кнопка «Войти через Google» по желанию: включите Google в Supabase (Authentication, Sign In / Providers), укажите адрес сайта в URL Configuration и добавьте в Vercel `NEXT_PUBLIC_GOOGLE_LOGIN=1`.
 
 ### 3. ИИ
 

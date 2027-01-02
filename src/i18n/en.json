@@ -373,7 +373,7 @@
   "set.tour": "Show the guide again",
   "set.reset": "Return the usual look",
   "join.title": "First, let us get to know you",
-  "join.text": "We will send a six-digit code to your email. Then your progress will open on any device.",
+  "join.text": "We will send a code to your email. Then your progress will open on any device.",
   "join.email": "Your email",
   "join.agree": "I agree that the site stores my email, grade and results, and that its owner gets a letter about my registration. If I am under 13, a parent is signing up with me.",
   "join.send": "Get the code",

@@ -1,6 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { getVercelOidcToken } from '@vercel/oidc'
-import { isLang, type Lang } from '@/i18n'
+import { getDict, isLang, type Lang } from '@/i18n'
 
 export const maxDuration = 60
 export const dynamic = 'force-dynamic'
@@ -16,7 +16,7 @@ How you write
 - Be calm, kind and honest. Do not promise scores or admission, do not shame, do not pressure.
 - Use the student's real numbers from the data. If there is little data, say so.
 - Exam rules, dates, fees and entry requirements change. Say what may be out of date and tell the student to check the official site.
-- On this site the student can open: Study, My directions, Question bank, Mock tests (easy, medium, hard), Results, Career test, Library, Settings.
+- When you send the student to a section of this site, use only the section names listed below, exactly as written. Each topic has checked practice questions, and every exam has easy, medium and hard mock tests.
 
 Limits
 - Do not ask for a name, address, school, contacts or photos. If the student shares them, do not repeat them.
@@ -174,11 +174,12 @@ export async function POST(req: Request) {
   const { rule, max } = modes[body.mode]
   const list = open().filter((x) => !x.adult || body.adult)
   if (!list.length) return new Response('off', { status: 503 })
+  const d = await getDict(body.lang)
   const enc = new TextEncoder()
   const stop = new AbortController()
   const ask: Ask = {
     rules: system, max, messages: body.messages, stop: stop.signal,
-    facts: `${rule}\n\nReply in ${names[body.lang]}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<data>\n${body.data.replace(/<\/?data>/g, '')}\n</data>`,
+    facts: `${rule}\n\nReply in ${names[body.lang]}.\nSections of the site: ${[d['nav.learn'], d['nav.courses'], d['nav.bank'], d['nav.mock'], d['nav.results'], d['nav.career'], d['nav.library'], d['nav.settings']].join(', ')}.\nToday is ${new Date().toISOString().slice(0, 10)}.\n<data>\n${body.data.replace(/<\/?data>/g, '')}\n</data>`,
   }
   for (const service of list) {
     let refused = 0

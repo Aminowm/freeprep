@@ -407,7 +407,7 @@ Voltar à aparência normal
 
 # join
 Primeiro, vamos nos conhecer
-Vamos enviar um código de seis dígitos para o seu e-mail. Depois disso, seu progresso abre em qualquer aparelho.
+Vamos enviar um código para o seu e-mail. Depois disso, seu progresso abre em qualquer aparelho.
 Seu e-mail
 Concordo que o site guarde meu e-mail, série e resultados, e que o dono receba um e-mail sobre o meu cadastro. Se eu tiver menos de 13 anos, estou me cadastrando com um responsável.
 Receber o código

@@ -4,7 +4,7 @@ import { L, useT } from '@/components/I18n'
 import { Icon } from '@/components/Icons'
 import { Head, LangSelect } from '@/components/Shell'
 import { Tour } from '@/components/Tour'
-import { accountsOn, signOut, useAccount, wipeAccount } from '@/lib/account'
+import { signOut, useAccount, useSignIn, wipeAccount } from '@/lib/account'
 import { faceOf } from '@/lib/catalog'
 import { useDirs, useExams } from '@/lib/exams'
 import { emptyProgress, mergeProgress, snapshot, useStore, type Progress } from '@/lib/store'
@@ -56,6 +56,7 @@ function Privacy() {
   const { t } = useT()
   const ui = useUi()
   const { user } = useAccount()
+  const signIn = useSignIn()
   const { replace, reset } = useStore()
   const file = useRef<HTMLInputElement>(null)
   const ask = useRef<HTMLDialogElement>(null)
@@ -87,7 +88,7 @@ function Privacy() {
   }
   return (
     <Part id="privacy" title={t('set.privacy')}>
-      <div className="setrow wide"><p>{t('acc.privacy')}</p><ul className="rich facts"><li>{t(accountsOn ? 'set.stored1' : 'set.stored1local')}</li><li>{t('set.stored2')}</li><li>{t('set.stored3')}</li></ul></div>
+      <div className="setrow wide"><p>{t('acc.privacy')}</p><ul className="rich facts"><li>{t(signIn ? 'set.stored1' : 'set.stored1local')}</li><li>{t('set.stored2')}</li><li>{t('set.stored3')}</li></ul></div>
       <Row name={t('set.ai')} text={t('set.aiText')}><Switch label={t('set.ai')} on={ui.ai} set={(ai) => ui.put({ ai })} /></Row>
       <Row name={t('set.copy')} text={t('set.copyText')}><span className="row"><button type="button" className="btn line" onClick={save}>{t('acc.export')}</button><button type="button" className="btn line" onClick={() => file.current?.click()}>{t('acc.import')}</button></span>
         <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { void load(e.target.files?.[0]); e.target.value = '' }} /></Row>
@@ -102,13 +103,14 @@ function Privacy() {
 function Me() {
   const { t } = useT()
   const { user, state } = useAccount()
+  const signIn = useSignIn()
   const { profile, setProfile } = useStore()
   return (
     <Part id="account" title={t('set.account')}>
       <Row name={t('join.name')}><input className="input" maxLength={40} aria-label={t('join.name')} autoComplete="given-name" value={profile?.name ?? ''} onChange={(e) => setProfile({ name: e.target.value })} /></Row>
       <Row name={t('join.grade')}><Pick label={t('join.grade')} value={profile?.grade ?? 0} set={(grade) => setProfile({ grade })} options={[7, 8, 9, 10, 11, 12, 13].map((g) => [g, g > 12 ? t('join.gradeDone') : String(g)] as const)} /></Row>
       {user ? <Row name={user.email ?? ''} text={state === 'saving' ? t('acc.syncing') : state === 'error' ? t('acc.syncError') : t('acc.synced')}><button type="button" className="btn line" onClick={() => void signOut()}><Icon name="out" />{t('acc.signOut')}</button></Row>
-        : <div className="setrow wide"><p className="muted">{t(accountsOn ? 'acc.local' : 'acc.off')}</p></div>}
+        : <div className="setrow wide"><p className="muted">{t(signIn ? 'acc.local' : 'acc.off')}</p></div>}
     </Part>
   )
 }

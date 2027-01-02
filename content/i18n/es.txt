@@ -407,7 +407,7 @@ Volver al aspecto habitual
 
 # join
 Primero, vamos a conocernos
-Te enviaremos un código de seis cifras al correo. Así verás tu progreso en cualquier dispositivo.
+Te enviaremos un código al correo. Así verás tu progreso en cualquier dispositivo.
 Tu correo
 Acepto que el sitio guarde mi correo, curso y resultados, y que su dueño reciba un correo sobre mi registro. Si tengo menos de 13 años, me registro con mi madre, padre o tutor.
 Recibir el código

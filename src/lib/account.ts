@@ -9,8 +9,15 @@ export const accountsOn = Boolean(url && key)
 /** The Google button needs its own setup in Supabase, so it has its own switch. */
 export const googleOn = accountsOn && process.env.NEXT_PUBLIC_GOOGLE_LOGIN === '1'
 
-type Account = { user: User | null; state: 'off' | 'idle' | 'saving' | 'saved' | 'error'; /** True once it is known whether somebody is signed in. */ checked: boolean }
-export const useAccount = create<Account>(() => ({ user: null, state: accountsOn ? 'idle' : 'off', checked: !accountsOn }))
+type Account = { user: User | null; state: 'off' | 'idle' | 'saving' | 'saved' | 'error'
+  /** True once it is known whether somebody is signed in and, if not, whether signing in works now. */
+  checked: boolean
+  /** The service can send codes. Without it the site works as if there were no accounts. */
+  mail: boolean
+}
+export const useAccount = create<Account>(() => ({ user: null, state: accountsOn ? 'idle' : 'off', checked: !accountsOn, mail: false }))
+/** Signing in is offered only while it works, so nobody is locked out by a paused database or a wrong mail password. */
+export const useSignIn = () => useAccount((s) => Boolean(s.user) || s.mail)
 
 let client: Promise<SupabaseClient> | null = null
 const supabase = () => (client ??= import('@supabase/supabase-js').then((m) => m.createClient(url!, key!)))
@@ -19,20 +26,20 @@ export async function signIn(lang: string) {
   const s = await supabase()
   return s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${location.origin}/${lang}?join` } })
 }
-/** Sends a six-digit code. A new address gets an account, a known one just signs in. */
-export async function sendCode(email: string) {
-  const { error } = await (await supabase()).auth.signInWithOtp({ email, options: { shouldCreateUser: true } })
-  return error ? (error.status === 429 ? 'limit' : 'error') : null
+/** Whether a code can be sent at the moment. */
+const mailWorks = () => fetch(`${url}/functions/v1/mail`, { headers: { apikey: key! }, signal: AbortSignal.timeout(6000) }).then((r) => r.json()).then((x) => x.on === true).catch(() => false)
+/** Asks the function "mail" for a letter with a code. A new address gets an account, a known one just signs in. Gives the length of the code. */
+export async function sendCode(email: string, lang: string): Promise<{ digits?: number; error?: string }> {
+  const { data, error } = await (await supabase()).functions.invoke('mail', { body: { email, lang } })
+  return error ? { error: 'error' } : data
 }
 export async function checkCode(email: string, token: string) {
   const { data, error } = await (await supabase()).auth.verifyOtp({ email, token, type: 'email' })
   return error || !data.user ? 'bad' : null
 }
-/** Tells the owner of the site about a new student. The server checks the session and does it once per account. */
+/** Tells the owner of the site about a new student. The function checks the session and does it once per account. */
 export async function announce(lang: string) {
-  if (!accountsOn) return
-  const { data } = await (await supabase()).auth.getSession()
-  if (data.session) await fetch('/api/joined', { method: 'POST', headers: { authorization: `Bearer ${data.session.access_token}`, 'content-type': 'application/json' }, body: JSON.stringify({ lang, grade: useStore.getState().profile?.grade ?? null }) }).catch(() => {})
+  if (accountsOn && useAccount.getState().user) await (await supabase()).functions.invoke('mail', { body: { lang, grade: useStore.getState().profile?.grade ?? null } }).catch(() => {})
 }
 /** The progress stays in the account. The copy in this browser goes, so the next person here starts clean. */
 export async function signOut() {
@@ -109,7 +116,8 @@ export function startSync() {
     const { data } = s.auth.onAuthStateChange((_e, session) => {
       const user = session?.user ?? null
       const before = useAccount.getState().user
-      useAccount.setState({ user, checked: true })
+      useAccount.setState(user ? { user, checked: true, mail: true } : { user })
+      if (!user) void mailWorks().then((mail) => useAccount.setState({ mail, checked: true }))
       if (user && user.id !== before?.id) { ready = false; setTimeout(() => void sync(), 0) }
       if (!user) { ready = false; clearTimeout(timer); useAccount.setState({ state: 'idle' }) }
     })

@@ -407,7 +407,7 @@ Rétablir l’apparence habituelle
 
 # join
 Faisons d’abord connaissance
-Nous enverrons un code à six chiffres à votre adresse. Votre progression s’ouvrira ensuite sur n’importe quel appareil.
+Nous enverrons un code à votre adresse. Votre progression s’ouvrira ensuite sur n’importe quel appareil.
 Votre e-mail
 J’accepte que le site conserve mon e-mail, ma classe et mes résultats, et que son propriétaire reçoive un message à propos de mon inscription. Si j’ai moins de 13 ans, je m’inscris avec un parent.
 Recevoir le code
