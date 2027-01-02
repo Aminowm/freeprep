@@ -22,6 +22,8 @@ export type Mock = {
   kk?: 1
   answers?: Record<string, unknown>
   official?: string
+  /** Sections the student chose, by index, if the exam has a choice. */
+  parts?: number[]
 }
 export type Career = { at: number; axes: [number, number, number, number]; interests: number[]; /** Courses that fit the interests. */ exams?: string[] }
 

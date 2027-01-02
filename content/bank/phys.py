@@ -49,7 +49,8 @@ def an(R, stem, v, wrong, why, unit="", zero=False, **kw):
     pool = [F(x).limit_denominator(10 ** 12) if not isinstance(x, F) else x for x in wrong if x is not None]
     more = [v * k for k in (2, F(1, 2), F(3, 2), 4, F(1, 4), 3, F(5, 4), F(3, 4))]; head = more[:4]; R.shuffle(head)
     for x in pool + head + more[4:]:
-        if len(out) == 3: break
+        if len(out) == 4: break   # the fourth is used only where a question has five choices
+        if len(out) == 3 and v <= 100 < x and getattr(unit, "v", [unit])[0].strip() == "%": continue
         if x <= 0 < v or x == v or not ok(x, 3) or any(abs(x - y) <= abs(y) / 25 for y in [v] + out): continue
         out.append(x)
     if len(out) < 3: return None

@@ -451,6 +451,12 @@ a.item:hover { background: var(--sunk); }
 .join h2, .gate h2 { padding-inline-end: 2.5rem; font-size: 1.6rem; }
 .tick { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.7rem; align-items: start; font-size: 0.9375rem; line-height: 1.4; cursor: pointer; }
 .tick input { width: 1.35rem; height: 1.35rem; margin: 0; accent-color: var(--good); }
+.choice { max-width: 40rem; margin-top: 1.25rem; }
+.choice legend { padding: 0; margin-bottom: 0.5rem; }
+.choice legend .num { font-weight: 700; }
+.choice label { cursor: pointer; }
+.choice label:has(:disabled) { cursor: default; color: var(--muted); }
+.choice input { width: 1.35rem; height: 1.35rem; margin: 0; accent-color: var(--good); }
 .input.code { width: 12rem; font-size: 1.7rem; font-weight: 750; letter-spacing: 0.35em; text-align: center; }
 .tour-art { display: grid; place-items: center; height: 8.5rem; border-radius: 12px; background: linear-gradient(#8cc7ef, #dceffa); color: #10243a; font-size: 3rem; animation: land 0.35s ease-out; }
 @keyframes land { from { transform: translateY(8px) rotate(-1deg); opacity: 0.4; } }

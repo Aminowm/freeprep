@@ -16,7 +16,7 @@ import type { Answer, MockData, Passage, Question } from '@/lib/types'
 import { useMockFiles } from '@/lib/useCourse'
 import { Hard } from './Mocks'
 
-type Run = { sec: number; at: number; ends: number; began: number; used: number; answers: Record<string, Answer>; marked: string[] }
+type Run = { sec: number; at: number; ends: number; began: number; used: number; answers: Record<string, Answer>; marked: string[]; /** Chosen sections, if the exam has a choice. */ parts?: number[] }
 type Item = { course: string; lang: string; q: Question; p?: Passage }
 /** What the clock runs over. In the ЕНТ it is the whole exam, and the subjects are tabs inside it. */
 type Section = { title: string; lang: string; minutes: number; items: Item[]; tabs: { title: string; lang: string; from: number }[] }
@@ -32,33 +32,45 @@ export function MockRun({ id }: { id: string }) {
   const { data, error, retry } = useMockFiles(m ? mockFiles(m.courses, m.n, kk) : null)
   const [run, setRun] = useState<Run | null>(null)
   const [saved, setSaved] = useState<Run | null>(null)
+  const before = useStore((s) => (m?.opt ? s.mocks.findLast((x) => x.course === m.courses[0] && x.parts)?.parts : undefined))
+  const [ticked, setTicked] = useState<number[] | null>(null)
   useEffect(() => setSaved(read(key)), [key])
   useEffect(() => { if (run) try { localStorage.setItem(key, JSON.stringify(run)) } catch { /* private mode */ } }, [run, key])
-  const sections = useMemo(() => (m && data ? build(m, data, ex) : []), [m, data, ex])
+  const sections = useMemo(() => (m && data ? build(m, data, ex, run?.parts) : []), [m, data, ex, run?.parts])
   // The snow and the side menu would only distract here.
   useEffect(() => { const h = document.documentElement; if (run) h.dataset.exam = ''; else delete h.dataset.exam; return () => { delete h.dataset.exam } }, [run])
   if (!m) return hydrated ? <Choose /> : <p className="muted">{t('loading')}</p>
   const dir = dirsOf(m.courses)[0]
   const face = faceOf(dir, ex)
   if (!data) return <LoadState error={error} retry={retry} />
+  const [first, least, most] = m.opt ?? [m.parts.length, 0, 0]
+  const extra = ticked ?? before?.filter((i) => i >= first) ?? []
+  const ready = extra.length >= least && extra.length <= most
+  const begin = () => setRun({ sec: 0, at: 0, began: Date.now(), ends: Date.now() + (m.joint ? m.minutes : m.parts[0].minutes) * 6e4, used: 0, answers: {}, marked: [], ...(m.opt ? { parts: [...m.parts.keys()].filter((i) => i < first || extra.includes(i)) } : {}) })
+  const info = (p: MockDef['parts'][number]) => <><span lang={ex[p.course].lang} style={{ fontWeight: 600 }}>{p.title}</span><span className="num">{t('questions', { n: p.n })}{!m.joint && <>, {t('minutes', { n: p.minutes })}</>}</span></>
   if (!run) return (
     <>
       <nav className="small" style={{ marginBottom: '0.75rem' }}><L href={`/mock?dir=${dir.id}`}>{t('mock.title')}</L></nav>
       <Head title={t('mock.paper', { n: m.n })}><p style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem 1rem', alignItems: 'center' }}><span lang={face.lang}>{m.full || !dir.bundle ? face.title : ex[m.courses[0]].title}</span><span className={`lvl l${m.d}`}><Hard d={m.d} />{t(`q.d${m.d}`)}</span></p></Head>
-      <ul className="list" style={{ maxWidth: '40rem' }}>{m.parts.map((p, i) => <li key={i}><div className="item" style={{ gridTemplateColumns: '1fr auto' }}><span lang={ex[p.course].lang} style={{ fontWeight: 600 }}>{p.title}</span><span className="num">{t('questions', { n: p.n })}{!m.joint && <>, {t('minutes', { n: p.minutes })}</>}</span></div></li>)}</ul>
+      <ul className="list" style={{ maxWidth: '40rem' }}>{m.parts.slice(0, first).map((p, i) => <li key={i}><div className="item" style={{ gridTemplateColumns: '1fr auto' }}>{info(p)}</div></li>)}</ul>
+      {m.opt && <fieldset className="choice">
+        <legend>{least ? <>{t('mock.choose', { n: most })} <span className="num" aria-live="polite">{t('of', { a: extra.length, b: most })}</span></> : t('mock.optional')}</legend>
+        <ul className="list">{m.parts.slice(first).map((p, j) => { const i = first + j, on = extra.includes(i); return <li key={i}><label className="item" style={{ gridTemplateColumns: 'auto 1fr auto' }}><input type="checkbox" checked={on} disabled={!on && extra.length >= most} onChange={() => setTicked(on ? extra.filter((x) => x !== i) : [...extra, i])} />{info(p)}</label></li> })}</ul>
+      </fieldset>}
       {m.joint && <p style={{ marginTop: '1rem' }}>{t('mock.joint', { n: n(m.minutes) })}</p>}
       <ul className="rich facts" style={{ marginBlock: '1.5rem' }}><li>{t('mock.rule1')}</li><li>{t('mock.rule2')}</li><li>{t('mock.rule3')}</li><li>{t(`mock.note${m.d}`)}</li><li>{t('mock.rule4')}</li></ul>
       <div className="row">
         {saved && <button type="button" className="btn go big" onClick={() => setRun(saved)}>{t('mock.resume')}</button>}
-        <button type="button" className={`btn big ${saved ? 'line' : 'go'}`} onClick={() => setRun({ sec: 0, at: 0, began: Date.now(), ends: Date.now() + sections[0].minutes * 6e4, used: 0, answers: {}, marked: [] })}>{t('mock.begin')}</button>
+        <button type="button" className={`btn big ${saved ? 'line' : 'go'}`} disabled={!ready} onClick={begin}>{t('mock.begin')}</button>
       </div>
     </>
   )
   return <Player key={run.sec} m={m} kk={kk} sections={sections} run={run} setRun={setRun} done={() => { try { localStorage.removeItem(key) } catch { /* private mode */ } }} />
 }
 
-export function build(m: MockDef, data: MockData[], ex: ReturnType<typeof useExams>['ex']): Section[] {
-  const parts = data.flatMap((d, i) => d.parts.map((p) => ({ course: m.courses[i], title: p.title, minutes: p.minutes, items: p.items.map((q): Item => ({ course: m.courses[i], lang: ex[m.courses[i]].lang, q, p: q.p ? d.passages[q.p] : undefined })) })))
+export function build(m: MockDef, data: MockData[], ex: ReturnType<typeof useExams>['ex'], take?: number[]): Section[] {
+  const all = data.flatMap((d, i) => d.parts.map((p) => ({ course: m.courses[i], title: p.title, minutes: p.minutes, items: p.items.map((q): Item => ({ course: m.courses[i], lang: ex[m.courses[i]].lang, q, p: q.p ? d.passages[q.p] : undefined })) })))
+  const parts = take ? all.filter((_, i) => take.includes(i)) : all
   if (!m.joint) return parts.map((p) => ({ title: p.title, lang: ex[p.course].lang, minutes: p.minutes, items: p.items, tabs: [] }))
   let from = 0
   const tabs = parts.map((p) => { const x = { title: inside(ex[p.course]), lang: ex[p.course].lang, from }; from += p.items.length; return x })
@@ -96,7 +108,7 @@ function Player({ m, kk, sections, run, setRun, done }: { m: MockDef; kk: boolea
     })
     const mid = `${m.key}-${run.began}`
     const whole = subs.length > 1 ? { score: subs.reduce((a, x) => a + x.score, 0), max: subs.reduce((a, x) => a + x.max, 0), subs } : { score: subs[0].score, max: subs[0].max, topics: subs[0].topics }
-    const rec: Mock = { id: mid, course: m.courses[0], key: m.key, d: m.d, at: Date.now(), secs: used, answers: run.answers, ...(kk ? { kk: 1 as const } : {}), ...whole }
+    const rec: Mock = { id: mid, course: m.courses[0], key: m.key, d: m.d, at: Date.now(), secs: used, answers: run.answers, ...(kk ? { kk: 1 as const } : {}), ...(run.parts ? { parts: run.parts } : {}), ...whole }
     addMock(rec, all.filter(({ q: x }) => x.k !== 'open' && !isEmpty(run.answers[x.id])).map(({ course: c, q: x }) => ({ c, t: x.t, id: x.id, right: isRight(x, run.answers[x.id]) })))
     done()
     router.replace(`/${lang}/results/${mid}`)

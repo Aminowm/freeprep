@@ -225,6 +225,8 @@
   "mock.rule4": "Nous avons écrit ces questions nous-mêmes, au format de l’examen. Le score officiel peut être différent.",
   "mock.finishAll": "Terminer l’examen blanc",
   "mock.finishAllAsk": "Terminer l’examen blanc et voir le résultat ?",
+  "mock.choose": "Choisissez encore {n} sections. Votre université précise lesquelles il lui faut.",
+  "mock.optional": "Cette section est facultative. Cochez-la si vos universités la demandent.",
   "results.title": "Résultats",
   "results.lead": "Tous vos examens blancs, les nôtres et les officiels.",
   "results.empty": "Pas encore de résultats",

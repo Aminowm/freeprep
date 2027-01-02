@@ -60,13 +60,52 @@ def numeric_answer(q):
     forms = [f"{v.numerator}/{v.denominator}", f"{float(v):.4f}".rstrip("0").rstrip(".")] if v.denominator > 1 else [str(v.numerator)]
     return {**{k: z for k, z in q.items() if k not in ("c", "a", "k", "_v")}, "k": "num", "a": forms}
 
-def finish(it, lang, prefix, num):
+# British spelling for the British tests. Whole words only: "perimeter" and "ammeter" stay as they are.
+UK = [(re.compile(rf"(?<!\\)\b{a}", re.I), b) for a, b in {
+    r"((?:kilo|centi|milli|micro|nano)?)meter(s?)\b": r"\1metre\2", r"((?:milli)?)liter(s?)\b": r"\1litre\2", r"((?:dis|un|multi)?)color(s|ed|less|ful|ing)?\b": r"\1colour\2", r"aluminum\b": "aluminium",
+    r"center(s?)\b": r"centre\1", r"centered\b": "centred", r"gray(er)?\b": r"grey\1", r"vapor(s?)\b": r"vapour\1", r"neighbor(\w*)": r"neighbour\1", r"mold(s|y)?\b": r"mould\1", r"hemoglobin\b": "haemoglobin",
+    r"hemophilia(c?)\b": r"haemophilia\1", r"anemi(a|c)\b": r"anaemi\1", r"(behavi|fav|lab|od|tum|harb|hon)or(s?)\b": r"\1our\2", r"favorable\b": "favourable", r"favorite\b": "favourite", r"fiber(s?)\b": r"fibre\1", r"(travel|label|model|cancel|fuel)(ed|ing|er|ers)\b": r"\1l\2",
+    r"defense\b": "defence", r"feces\b": "faeces", r"esophagus\b": "oesophagus", r"estrogen\b": "oestrogen", r"leukemia\b": "leukaemia", r"plow(s|ed|ing)?\b": r"plough\1", r"maneuver(s?)\b": r"manoeuvre\1", r"fetus\b": "foetus", r"gasoline\b": "petrol"}.items()]
+# The same templates serve several countries. Exams in English write V for voltage, f for frequency, W for work, and a, r in a sequence.
+ALONE = r"(?<![A-Za-z\\]){}(?![A-Za-z])"
+volt, freq, work, phi = (ALONE.format("U"), "V"), (r"(\\[A-Za-z]+)?\\nu(?![A-Za-z])", lambda m: f"{m[1]} f" if m[1] else "f"), (ALONE.format("A"), "W"), (ALONE.format("A"), r"\\phi")
+WEST = [(re.compile(a), b) for a, b in [
+    (r"i_|u_trans|q_cap$", [volt]), ("q_volt", [volt, work]), ("q_cap_ratio", [volt, (r"\\varepsilon\\varepsilon_0S", r"\\kappa\\varepsilon_0A")]), (r"o_|v_|w_lam|h_photon|h_ratio|h_power|n_idea", [freq]), (r"h_ein|h_red|h_what|h_stop", [phi, freq, volt]),
+    (r"t_mol|t_mend", [(r"(\\[A-Za-z]+)?\\nu(?![A-Za-z])", lambda m: f"{m[1]} n" if m[1] else "n")]), (r"t_first|t_isobar_work|t_proc|t_engine", [work]), ("t_melt", [(r"\\lambda m", "mL"), (ALONE.format("rm"), "mL")]), (r"geo_(n|sum|inf|mean)$", [(ALONE.format("b"), "a"), (ALONE.format("q"), "r")])]]
+MATHS = re.compile(r"\$\$.+?\$\$|\$[^$]+\$", re.S)
+def western(f, x):
+    subs = next((b for a, b in WEST if a.match(f)), None)
+    if not subs: return x
+    def one(s):
+        if isinstance(s, list): return [one(v) for v in s]
+        if not isinstance(s, str): return s
+        def sub(m):
+            z = m[0]
+            for a, b in subs: z = re.sub(a, b, z)
+            return z
+        return MATHS.sub(sub, s)
+    return {k: one(z) if k in ("s", "e", "c") else z for k, z in x.items()}
+# Litres of the chemistry and biology templates, in the units of British papers.
+DM = [(re.compile(a), b) for a, b in [(r"(?<=[\d$}] )mL\b", "cm³"), (r"(?<=[\d$}] )L\b", "dm³"), (r"\bmol/L\b", "mol/dm³"), (r"\bmol/\(L·s\)", "mol/(dm³·s)"), (r"\bL/mol\b", "dm³/mol"), (r"\bg/L\b", "g/dm³")]]
+def british(x):
+    if isinstance(x, dict): return {k: british(v) for k, v in x.items()}
+    if isinstance(x, list): return [british(v) for v in x]
+    if not isinstance(x, str): return x
+    # The roman numbers of blood groups are not used there either.
+    x = re.sub(r"\b(O|A|B|AB) \((?:I|II|III|IV)\)", r"\1", x)
+    for a, b in DM: x = a.sub(b, x)
+    for a, b in UK: x = a.sub(lambda m: (lambda z: z[:1].upper() + z[1:] if m[0][0].isupper() else z)(m.expand(b)), x)
+    return x
+
+def finish(it, lang, prefix, num, uk=False, west=False):
     """One finished question in one language."""
     q = it["q"][lang]; h = random.Random(core.seed(it["f"], it["i"], prefix, "num")).random()
     if "_v" in q:
         if h < num and len(str(q["_v"])) <= 6 and "Which" not in q["s"]: q = numeric_answer(q)
         else: q = {k: z for k, z in q.items() if k != "_v"}
     q = {k: z for k, z in q.items() if k not in ("_o", "_k")}
+    if west: q = western(it["f"], q)
+    if uk: q = {k: british(z) if k in ("s", "e", "c", "p", "g", "l") else z for k, z in q.items()}
     return {"id": f"{prefix}{it['f']}.{it['i']}", "f": it["f"], "t": it["t"], "d": it["d"], **q}
 
 def lift_passages(items, extra=None):
@@ -163,6 +202,7 @@ def main():
     for cid in only:
         c, e = plan.COURSES[cid], ids[cid]; shutil.rmtree(OUT / "q" / cid, ignore_errors=True); shutil.rmtree(OUT / "mock" / cid, ignore_errors=True)
         topics = [f"{u+1}.{t+1}" for u, un in enumerate(e["units"]) for t in range(len(un["topics"]))]; items, passages, mock = old_bank(cid, c); counts = {}
+        west = c["langs"] == [0] and not cid.startswith("csca")
         if c.get("plan"): assert set(c["plan"]) == set(topics), (cid, set(c["plan"]) ^ set(topics))
         for lg in c["langs"]:
             tail = ".kk.json" if lg == 2 else ".json"
@@ -170,14 +210,14 @@ def main():
                 mine = [dict(q) for q in items if q["t"] == t and not (c.get("keepmock") and q.get("m"))] if lg != 2 else []
                 if c.get("plan"):
                     for q in mine: q.pop("m", None)
-                    mine += [finish(it, lg, f"{cid}/{t}.", c.get("num", 0)) for k, tt, got in made if (k, tt) == (cid, t) for it in got]
+                    mine += [finish(it, lg, f"{cid}/{t}.", c.get("num", 0), c.get("uk"), west) for k, tt, got in made if (k, tt) == (cid, t) for it in got]
                 if not mine: continue
                 ps = lift_passages(mine, passages); counts[t] = sum(1 for q in mine if not q.get("m")); total += len(mine)
                 dump(OUT / "q" / cid / (t + tail), {"items": mine, "passages": ps})
             for n, lv, parts in exams.get(cid, []):
                 ps, done = {}, []
                 for i, (title, minutes, its) in enumerate(parts):
-                    qs = [finish(it, lg, f"{cid}/m{n}.{i}.", c.get("num", 0)) for it in its]; ps |= lift_passages(qs); total += len(qs)
+                    qs = [finish(it, lg, f"{cid}/m{n}.{i}.", c.get("num", 0), c.get("uk"), west) for it in its]; ps |= lift_passages(qs); total += len(qs)
                     done.append({"title": plan.TITLES_KK.get(title, title) if lg == 2 else title, "minutes": minutes, "items": qs})
                 dump(OUT / "mock" / cid / (str(n) + tail), {"d": lv, "parts": done, "passages": ps})
         if not c.get("plan") and mock:
@@ -186,13 +226,14 @@ def main():
             e["levels"] = [2]; e["parts"] = [{"title": s["title"], "minutes": s["minutes"], "n": len(s["ids"])} for s in mock]
         elif cid in exams:
             e["levels"] = [lv for _, lv, _ in exams[cid]]; e["parts"] = [{"title": a, "minutes": b, "n": len(its)} for a, b, its in exams[cid][0][2]]
+        if c.get("opt"): e["opt"] = c["opt"]   # parts from this number on are free to choose: at least, at most
         e["deep"] = True; e["bank"] = counts
         for tail in ("", ".kk"):
             f = ROOT / "content/notes" / f"{cid}{tail}.md"
             if f.exists():
                 parts = re.split(r"^## (\d+\.\d+)\s*$", f.read_text(encoding="utf-8"), flags=re.M)[1:]
                 notes = {k: v.strip() for k, v in zip(parts[::2], parts[1::2])}
-                if "chemistry" in cid: notes = {k: chem.chem(v) for k, v in notes.items()}  # formulas in backquotes
+                if "chemistry" in cid or cid in ("ent-biology", "esat"): notes = {k: chem.chem(v) for k, v in notes.items()}  # formulas in backquotes
                 assert set(notes) <= set(topics), (cid, set(notes) - set(topics))
                 dump(OUT / "notes" / f"{cid}{tail}.json", notes)
         low = {t: counts.get(t, 0) for t in topics if counts.get(t, 0) < PER_TOPIC}

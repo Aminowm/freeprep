@@ -225,6 +225,8 @@
   "mock.rule4": "题目由我们按考试形式自己编写。官方分数可能会不同。",
   "mock.finishAll": "结束模拟考试",
   "mock.finishAllAsk": "结束模拟考试并查看成绩吗？",
+  "mock.choose": "请再选 {n} 个部分。需要哪些，以你申请的大学要求为准。",
+  "mock.optional": "这一部分可以选做。如果你申请的大学需要，请勾选。",
   "results.title": "成绩",
   "results.lead": "你的全部模拟考试，包括本站的和官方的。",
   "results.empty": "还没有成绩",

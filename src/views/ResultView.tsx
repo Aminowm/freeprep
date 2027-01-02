@@ -32,7 +32,7 @@ export function ResultView({ id }: { id: string }) {
   const [show, setShow] = useState<'wrong' | 'all'>('wrong')
   const [every, setEvery] = useState(false)
   const { data, error, retry } = useMockFiles(def ? mockFiles(def.courses, def.n, kk) : null)
-  const rows = useMemo<Row[]>(() => (def && data && m ? build(def, data, ex).flatMap((s) => s.items).map((x, i) => { const a = m.answers?.[x.q.id] as Answer | undefined; return { ...x, i, a, ok: isRight(x.q, a) } }) : []), [def, data, m, ex])
+  const rows = useMemo<Row[]>(() => (def && data && m ? build(def, data, ex, m.parts).flatMap((s) => s.items).map((x, i) => { const a = m.answers?.[x.q.id] as Answer | undefined; return { ...x, i, a, ok: isRight(x.q, a) } }) : []), [def, data, m, ex])
   if (!m || !byId[m.course]) return hydrated ? <div className="empty"><h1>{t('notFound')}</h1><L className="btn" href="/results">{t('results.title')}</L></div> : <p className="muted">{t('loading')}</p>
   const face = m.subs ? faceOf(dirsOf(courses)[0], ex) : ex[m.course]
   const subs = m.subs ?? [{ course: m.course, score: m.score, max: m.max, topics: m.topics ?? {} }]

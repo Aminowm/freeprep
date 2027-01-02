@@ -504,8 +504,11 @@ Mathematical Reasoning: Logic of arguments; Necessary and sufficient; Errors in 
 
 = esat | UK | ESAT | ESAT, Engineering and Science Admissions Test | atom | en | 1-9-0.1
 ~ 120 | 81
-Mathematics 1: Algebra; Geometry; Statistics and probability
-Choose two more: Mathematics 2; Physics; Chemistry; Biology
+Mathematics 1: Algebra and graphs; Geometry and measures; Statistics and probability; Number, ratio, and proportion
+Mathematics 2: Algebra, sequences, and logarithms; Coordinate geometry and trigonometry; Differentiation and integration; Graphs of functions
+Physics: Mechanics; Electricity and magnetism; Waves; Heat, matter, and radioactivity
+Chemistry: Atoms, periodic table, and bonding; Reactions and calculations; Acids, redox, and electrolysis; Rates and energy; Organic chemistry, metals, and air
+Biology: Cells, enzymes, and transport; Cell division, genetics, and DNA; Human and animal physiology; Plants and ecosystems
 
 = testdaf | DE | TestDaF | TestDaF | globe | de | 3-5-1
 Lesen: Kurztexte; Zeitungstext; Wissenschaftlicher Text

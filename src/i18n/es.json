@@ -225,6 +225,8 @@
   "mock.rule4": "Hemos escrito las preguntas nosotros, con el formato del examen. La nota oficial puede ser distinta.",
   "mock.finishAll": "Terminar el simulacro",
   "mock.finishAllAsk": "¿Terminar el simulacro y ver el resultado?",
+  "mock.choose": "Elige {n} secciones más. Tu universidad indica cuáles necesita.",
+  "mock.optional": "Esta sección es opcional. Márcala si tus universidades la piden.",
   "results.title": "Resultados",
   "results.lead": "Todos tus simulacros, los nuestros y los oficiales.",
   "results.empty": "Aún no hay resultados",

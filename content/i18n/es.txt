@@ -245,6 +245,8 @@ Es un simulacro difícil: hay más preguntas difíciles de lo normal.
 Hemos escrito las preguntas nosotros, con el formato del examen. La nota oficial puede ser distinta.
 Terminar el simulacro
 ¿Terminar el simulacro y ver el resultado?
+Elige {n} secciones más. Tu universidad indica cuáles necesita.
+Esta sección es opcional. Márcala si tus universidades la piden.
 
 # results
 Resultados

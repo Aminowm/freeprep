@@ -245,6 +245,8 @@ Este é um simulado difícil: há mais questões difíceis que o normal.
 Nós mesmos escrevemos as questões no formato do exame. A nota oficial pode ser diferente.
 Terminar o simulado
 Terminar o simulado e ver o resultado?
+Escolha mais {n} seções. Sua universidade informa quais são exigidas.
+Esta seção é opcional. Marque-a se as suas universidades a pedirem.
 
 # results
 Resultados

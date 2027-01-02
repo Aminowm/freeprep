@@ -75,7 +75,7 @@ export function Mocks() {
             <li key={m.key} className="mock">
               <div className="between"><h3>{t('mock.paper', { n: m.n })}</h3><span className={`lvl l${m.d}`}><Hard d={m.d} />{t(`q.d${m.d}`)}</span></div>
               {dir.bundle && <p lang={m.full ? undefined : ex[m.courses[0]].lang}>{m.full ? t('mock.full') : inside(ex[m.courses[0]])}</p>}
-              <p className="small muted">{list(t('questions', { n: n(m.questions) }), t('minutes', { n: m.minutes }), m.parts.length > 1 && t('mock.parts', { n: m.parts.length }))}</p>
+              <p className="small muted">{list(t('questions', { n: n(m.questions) }), t('minutes', { n: m.minutes }), m.count > 1 && t('mock.parts', { n: m.count }))}</p>
               {last ? <div><p className="small">{t('mock.lastLine', { s: `${last.score}/${last.max}`, d: date(last.at, { day: 'numeric', month: 'short' }) })}</p><span className="bar" title={`${best}%`}><i style={{ width: `${best}%` }} /></span></div> : null}
               <div className="row">
                 {state === 'going' ? <L className="btn go" href={`/mock/${m.key}`}>{t('continue')}<span className="vh"> {t('mock.paper', { n: m.n })}</span></L>

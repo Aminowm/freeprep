@@ -13,13 +13,23 @@ export type MockDef = {
   parts: MockPart[]
   minutes: number
   questions: number
+  /** Sections a student takes. Some exams let you choose, so there can be more in `parts`. */
+  count: number
+  opt?: [number, number, number]
   /** All subjects share one timer. */
   joint: boolean
 }
 
+/** Minutes, questions and sections of a mock, without the sections that the student may leave out. */
+export function amount(parts: { minutes: number; n: number }[], opt?: [number, number, number]) {
+  const take = opt ? parts.slice(0, opt[0] + opt[1]) : parts
+  return { m: take.reduce((a, p) => a + p.minutes, 0), q: take.reduce((a, p) => a + p.n, 0), count: take.length }
+}
 function define(key: string, n: number, courses: string[], full: boolean, ex: Exams, joint?: number): MockDef {
   const parts = courses.flatMap((c) => (ex[c].parts ?? []).map((p) => ({ ...p, course: c })))
-  return { key, n, d: ex[courses[0]].levels![n - 1], courses, full, parts, minutes: joint ?? parts.reduce((a, p) => a + p.minutes, 0), questions: parts.reduce((a, p) => a + p.n, 0), joint: Boolean(joint) }
+  const opt = courses.length === 1 ? ex[courses[0]].opt : undefined
+  const { m, q, count } = amount(parts, opt)
+  return { key, n, d: ex[courses[0]].levels![n - 1], courses, full, parts, minutes: joint ?? m, questions: q, count, opt, joint: Boolean(joint) }
 }
 const count = (c: string) => byId[c]?.levels?.length ?? 0
 /** Full exams exist only when every chosen subject has all ten variants. */

@@ -7,6 +7,7 @@ import { Icon } from '@/components/Icons'
 import { LevelMark } from '@/components/Level'
 import { SwapDialog } from './Courses'
 import { dirIdOf } from '@/lib/catalog'
+import { amount } from '@/lib/mocks'
 import { useExams } from '@/lib/exams'
 import { useStore } from '@/lib/store'
 import { courseProgress, nextStep } from '@/lib/progress'
@@ -23,7 +24,7 @@ export function Course({ id }: { id: string }) {
   const step = nextStep(e, s)
   const mine = s.courses.includes(id)
   const links = linksFor(e, lang)
-  const total = e.parts?.reduce((a, m) => ({ q: a.q + m.n, m: a.m + m.minutes }), { q: 0, m: 0 })
+  const total = e.parts && amount(e.parts, e.opt)
   return (
     <>
       <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) auto', gap: '1.25rem', alignItems: 'start' }}>

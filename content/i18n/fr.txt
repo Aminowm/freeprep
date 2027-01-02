@@ -245,6 +245,8 @@ C’est un examen difficile : plus de questions difficiles que d’habitude.
 Nous avons écrit ces questions nous-mêmes, au format de l’examen. Le score officiel peut être différent.
 Terminer l’examen blanc
 Terminer l’examen blanc et voir le résultat ?
+Choisissez encore {n} sections. Votre université précise lesquelles il lui faut.
+Cette section est facultative. Cochez-la si vos universités la demandent.
 
 # results
 Résultats

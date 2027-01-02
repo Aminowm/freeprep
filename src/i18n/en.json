@@ -225,6 +225,8 @@
   "mock.rule4": "We wrote the questions ourselves in the format of the exam. An official score may be different.",
   "mock.finishAll": "Finish the mock",
   "mock.finishAllAsk": "Finish the mock and see the result?",
+  "mock.choose": "Choose {n} more sections. Your university says which ones it needs.",
+  "mock.optional": "This section is optional. Tick it if your universities ask for it.",
   "results.title": "Results",
   "results.lead": "All your mock tests, ours and official.",
   "results.empty": "No results yet",

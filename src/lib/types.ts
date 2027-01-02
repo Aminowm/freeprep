@@ -17,6 +17,8 @@ export type Exam = {
   levels?: (1 | 2 | 3)[]
   /** Sections of a mock. They are the same in every mock of the course. */
   parts?: { title: string; minutes: number; n: number }[]
+  /** The parts from this index on are chosen by the student: index, at least, at most. */
+  opt?: [number, number, number]
   /** Kazakh names, for the exam that is taken in Kazakh or Russian. */
   kk?: { short: string; title: string; units: { name: string; topics: string[] }[] }
 }
