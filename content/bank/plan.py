@@ -94,6 +94,43 @@ CHEC = {
  "1.1": CHC + CHW, "1.2": CHT + Q("y", "coef mass lim yield") + ["qs_ionic", "qx_is"], "1.3": CHS,
  "2.1": CHA, "2.2": CHP, "2.3": CHB, "2.4": CHR, "2.5": CHX + CHE, "3.1": CHM, "3.2": CHN,
  "4.1": CHH, "4.2": CHO + CHZ + Q("v", "name base react deck"), "4.3": CHL + ["qn_test", "qn_gas"]}
+CHAP = {
+ "1.1": W("ac_comb ac_mixt ac_mfor ac_hydr ac_most ac_mdeck") + Q("c", "M nm N atoms which") + Q("w", "el mass most emp hyd"),
+ "1.2": W("ac_msavg ac_msid ac_msab ac_mspair ac_msdeck") + Q("a", "mean isotope parts"),
+ "1.3": W("ac_cfion ac_pesid ac_pesn ac_coul ac_cfkind ac_cfdeck") + Q("a", "conf outer unpair iso_e ion"),
+ "1.4": W("ac_ieid ac_ierank ac_ionsize ac_zeff ac_trdeck") + Q("p", "order ionrad place"),
+ "2.1": W("ac_pe ac_latt ac_lratio ac_alloy ac_solid ac_blen ac_bodeck") + Q("b", "type which polar formula"),
+ "2.2": W("ac_lwval ac_lwlp ac_lwfc ac_lwoct ac_lwdeck") + Q("b", "sigma"),
+ "2.3": W("ac_rsord ac_rsavg ac_rslen ac_rswhich ac_rsdeck"),
+ "2.4": W("ac_vsg ac_vsa ac_vsp ac_vsc ac_vsdeck") + Q("b", "shape hyb"),
+ "3.1": W("ad_ftype ad_fbp ad_fvap ad_fpair ad_fsol ad_fdeck"),
+ "3.2": W("ad_gas ad_gasm ad_gaspart ad_gascomb ad_gasrx ad_gaswat ad_gaske ad_gasmax ad_gdeck"),
+ "3.3": W("ad_soion ad_somix ad_soprep ad_sorf ad_sodil ad_sdeck") + Q("s", "c dilc"),
+ "3.4": W("ad_spe ad_spbeer ad_spline ad_sptype ad_sprank ad_spdeck"),
+ "4.1": W("ad_nieq ad_nisp ad_niab ad_nideck") + Q("s", "ionic ppt strong ions"),
+ "4.2": W("ad_stleft ad_stgrav ad_stsol ad_stgas ad_stdeck") + Q("y", "coef mass yield lim gasvol"),
+ "4.3": W("ad_tieq ad_tirx ad_tisol ad_tierr ad_tivol ad_tideck") + Q("s", "neut"),
+ "4.4": W("ad_rxhalf ad_rxboth ad_rxmol ad_rxdeck") + Q("x", "on which half agent is coef"),
+ "5.1": W("ae_rel ae_init ae_fact ae_unit ae_half ae_integ ae_plot ae_rdeck") + Q("r", "rate law"),
+ "5.2": W("ae_mrate ae_minter ae_mover ae_melem ae_mdiag ae_mdeck"),
+ "5.3": W("ae_diag ae_dcalc ae_arr ae_slope ae_edeck"),
+ "5.4": W("ae_cdiag ae_ceff ae_cfac ae_ckind ae_cdeck"),
+ "6.1": W("ae_q ae_qmetal ae_qsol ae_qph ae_hcurve ae_qdeck"),
+ "6.2": W("ae_hform ae_hst ae_hsign ae_hdeck") + Q("r", "heat"),
+ "6.3": W("ae_hess ae_hess3 ae_hscale ae_hsum ae_hsdeck"),
+ "6.4": W("ae_bond ae_bcount ae_bsgn ae_bdeck") + Q("r", "bond"),
+ "7.1": W("ag_kexp ag_kmod ag_kcomb ag_ice ag_icesq ag_qk ag_kpp ag_kdeck") + Q("r", "K Kval eqm"),
+ "7.2": W("ag_levol ag_leadd ag_letemp ag_leyield ag_legraph ag_ledeck") + Q("r", "lech press"),
+ "7.3": W("ag_spexp ag_spks ag_spq ag_spcom ag_sprank ag_spdeck"),
+ "8.1": W("ag_phc ag_phmix ag_phdil ag_phkw ag_phdeck") + Q("s", "ph"),
+ "8.2": W("ag_wph ag_wka ag_wkb ag_wrank ag_wconj ag_wstr ag_wdeck") + Q("s", "hyd"),
+ "8.3": W("ag_hh ag_hhr ag_hhmix ag_hhadd ag_hhmake ag_hhpick ag_hhcap ag_hhdeck"),
+ "8.4": W("ag_tcurve ag_tind ag_tspec ag_tpart ag_teq ag_tdeck"),
+ "9.1": W("ah_scalc ah_ssign ah_srank ah_sph ah_sdeck"),
+ "9.2": W("ah_gcalc ah_gt ah_gsign ah_gk ah_gform ah_gcoup ah_gq ah_gdeck"),
+ "9.3": W("ah_ecell ah_espon ah_eparts ah_eg ah_econ ah_edeck") + Q("e", "cell"),
+ "9.4": W("ah_fmass ah_fsame ah_fgas ah_fmin ah_fdeck") + Q("e", "melt prod")}
+FRQC = [{"ak_weak": "8.4", "ak_cell": "9.3"}, {"ak_eq": "7.1", "ak_ther": "9.2"}, {"ak_kin": "5.1", "ak_cal": "6.1"}, {"ak_ksp": "7.3", "ak_ions": "4.1"}, {"ak_imf": "3.1", "ak_coul": "2.1"}, {"ak_beer": "3.4", "ak_redox": "4.3"}, {"ak_pes": "1.3", "ak_lewis": "2.4"}]
 CHEE = {
  "1.1": CHA + W("z_chatom_multi z_match_chconf"), "1.2": CHP, "1.3": CHB + W("z_chbond_multi z_match_chbond z_match_chname"), "1.4": CHR + W("z_cheq_multi"), "1.5": CHS + W("z_chsol_multi"),
  "2.1": CHM + W("z_chreact_multi z_chacid_multi z_match_chtriv"), "2.2": CHN + W("z_choxide_multi z_match_chgas z_match_chion"), "2.3": CHX + W("z_chred_multi z_match_chox z_match_chtype"), "2.4": CHE + W("z_match_chel"),
@@ -183,6 +220,7 @@ COURSES = {
  "ap-physics-1": dict(langs=[0], plan=PHY1, apart=True, parts=[("Section I, multiple choice", 80, 40, share(PHY1, 12, 20, 20, 12, 12, 6, 6, 12)), ("Section II, free response", 100, 4, None)], frq=PHYF),
  "ap-physics-c-mechanics": dict(langs=[0], plan=PHYM, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHYM, 12.5, 22.5, 20, 15, 12.5, 12.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQM),
  "ap-physics-c-electricity-and-magnetism": dict(langs=[0], plan=PHEM, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHEM, 20, 15, 12.5, 20, 17.5, 15)), ("Section II, free response", 100, 4, None)], frq=FRQE),
+ "ap-chemistry": dict(langs=[0], plan=CHAP, apart=True, fresh=True, us=True, parts=[("Section I, multiple choice", 90, 60, share(CHAP, 8, 8, 18.5, 8, 8, 8, 8, 13, 8)), ("Section II, free response", 105, 7, None)], frq=FRQC),
  "ap-physics-2": dict(langs=[0], plan=PHY2, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHY2, 16.5, 16.5, 16.5, 11, 13.5, 13.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQ2),
  "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
@@ -209,5 +247,5 @@ COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, 
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
 ACT = {**act_eng.PLAN, **act_math.PLAN, **act_eng.READ, **act_sciq.PLAN}
 COURSES["act"] = dict(opt=[3, 0, 1], langs=[0], plan=ACT, apart=True, fresh=True, parts=[("English", 35, 50, act_eng.mock_english), ("Mathematics (calculator allowed)", 50, 45, {"2.1": 9, "2.2": 10, "2.3": 9, "2.4": 9, "2.5": 8}), ("Reading", 40, 36, act_eng.mock_reading), ("Science (optional)", 40, 40, act_sciq.mock_science)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_em phys_em2 phys_em3 phys_ent chem chem1 chem2 chem3 chem4 chem_ent bio bio1 bio2 bio3 bio4 bio_ent tmua tmua_r tmua_p esat rw_words rw_gram rw_cards rw_evid act_eng act_sciq act_math")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_em phys_em2 phys_em3 phys_ent chem chem1 chem2 chem3 chem4 chem_ent chem_ap chem_ap2 chem_ap3 chem_ap4 chem_ap5 chem_ap6 bio bio1 bio2 bio3 bio4 bio_ent tmua tmua_r tmua_p esat rw_words rw_gram rw_cards rw_evid act_eng act_sciq act_math")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Химия": "Химия", "Биология": "Биология", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}

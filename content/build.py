@@ -97,6 +97,15 @@ def british(x):
     for a, b in UK: x = a.sub(lambda m: (lambda z: z[:1].upper() + z[1:] if m[0][0].isupper() else z)(m.expand(b)), x)
     return x
 
+# The chemistry templates in the spelling and the units of American papers.
+US = [(re.compile(a), b) for a, b in [(r"\balumini(?=um|de)", "alumin"), (r"\bAlumini(?=um)", "Alumin"), (r"\bmol/L\b", "M"), (r"\bmol/\(L·s\)", "M/s")]]
+def american(x):
+    if isinstance(x, dict): return {k: american(v) for k, v in x.items()}
+    if isinstance(x, list): return [american(v) for v in x]
+    if isinstance(x, str):
+        for a, b in US: x = a.sub(b, x)
+    return x
+
 def finish(it, lang, prefix, num, uk=False, west=False):
     """One finished question in one language."""
     q = it["q"][lang]; h = random.Random(core.seed(it["f"], it["i"], prefix, "num")).random()
@@ -105,7 +114,8 @@ def finish(it, lang, prefix, num, uk=False, west=False):
         else: q = {k: z for k, z in q.items() if k != "_v"}
     q = {k: z for k, z in q.items() if k not in ("_o", "_k")}
     if west: q = western(it["f"], q)
-    if uk: q = {k: british(z) if k in ("s", "e", "c", "p", "g", "l") else z for k, z in q.items()}
+    if uk == "us": q = {k: american(z) if k in ("s", "e", "c", "p", "g", "l", "a") else z for k, z in q.items()}
+    elif uk: q = {k: british(z) if k in ("s", "e", "c", "p", "g", "l") else z for k, z in q.items()}
     return {"id": f"{prefix}{it['f']}.{it['i']}", "f": it["f"], "t": it["t"], "d": it["d"], **q}
 
 def lift_passages(items, extra=None):
@@ -210,14 +220,14 @@ def main():
                 mine = [dict(q) for q in items if q["t"] == t and not (c.get("keepmock") and q.get("m"))] if lg != 2 else []
                 if c.get("plan"):
                     for q in mine: q.pop("m", None)
-                    mine += [finish(it, lg, f"{cid}/{t}.", c.get("num", 0), c.get("uk"), west) for k, tt, got in made if (k, tt) == (cid, t) for it in got]
+                    mine += [finish(it, lg, f"{cid}/{t}.", c.get("num", 0), c.get("uk") or ("us" if c.get("us") else None), west) for k, tt, got in made if (k, tt) == (cid, t) for it in got]
                 if not mine: continue
                 ps = lift_passages(mine, passages); counts[t] = sum(1 for q in mine if not q.get("m")); total += len(mine)
                 dump(OUT / "q" / cid / (t + tail), {"items": mine, "passages": ps})
             for n, lv, parts in exams.get(cid, []):
                 ps, done = {}, []
                 for i, (title, minutes, its) in enumerate(parts):
-                    qs = [finish(it, lg, f"{cid}/m{n}.{i}.", c.get("num", 0), c.get("uk"), west) for it in its]; ps |= lift_passages(qs); total += len(qs)
+                    qs = [finish(it, lg, f"{cid}/m{n}.{i}.", c.get("num", 0), c.get("uk") or ("us" if c.get("us") else None), west) for it in its]; ps |= lift_passages(qs); total += len(qs)
                     done.append({"title": plan.TITLES_KK.get(title, title) if lg == 2 else title, "minutes": minutes, "items": qs})
                 dump(OUT / "mock" / cid / (str(n) + tail), {"d": lv, "parts": done, "passages": ps})
         if not c.get("plan") and mock:
