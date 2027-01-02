@@ -34,6 +34,7 @@ export function GraphView({ g, label }: { g: Graph; label: string }) {
         {g.l?.map((p, i) => <polyline key={i} className="line" points={p.map(([a, b]) => `${X(a)},${Y(b)}`).join(' ')} />)}
         {g.d?.map(([a, b], i) => <circle key={i} className="dot" cx={X(a)} cy={Y(b)} r="4" />)}
         {g.o?.map(([a, b], i) => <circle key={i} className="hole" cx={X(a)} cy={Y(b)} r="4" />)}
+        {g.t?.map(([a, b, name], i) => <text key={i} x={X(a)} y={Y(b)} dx={X(a) > W - 50 ? -4 : 5} dy={-6} textAnchor={X(a) > W - 50 ? 'end' : 'start'} className="tag">{name}</text>)}
         {!g.b && <><text x={W - R} y={y0 - 7} textAnchor="end" className="name">{g.xl ?? 'x'}</text><text x={x0 + 7} y={T + 3} className="name">{g.yl ?? 'y'}</text></>}
       </svg>
     </figure>

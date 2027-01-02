@@ -32,6 +32,8 @@ export type Graph = {
   d?: [number, number][]
   s?: [number, number, number, number][]
   b?: [number | string, number][]
+  /** Names of lines and points, each next to its place. */
+  t?: [number, number, string][]
   xl?: string
   yl?: string
 }
