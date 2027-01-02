@@ -155,7 +155,7 @@ def old_bank(cid, c):
 
 def practice(a):
     cid, t = a; c = plan.COURSES[cid]
-    return cid, t, core.fill(cid, t, c["plan"][t], c.get("per", {}).get(t, PER_TOPIC), c["langs"], salt="p" + t if c.get("apart") else "p", n=c.get("n", 4))
+    return cid, t, core.fill(cid, t, c["plan"][t], c.get("per", {}).get(t, PER_TOPIC), c["langs"], salt="p" + t if c.get("apart") else "p", n=c.get("n", 4), hold="deck" in c)
 
 def spread(weights, n, R):
     """n topics, as close to the weights as possible."""
@@ -166,12 +166,13 @@ def spread(weights, n, R):
 def mocks(cid):
     c = plan.COURSES[cid]; lg = c["langs"]; taken = set(TAKEN[cid]); out = []
     for n, lv in enumerate(c.get("levels", plan.LEVELS), 1):
-        R = random.Random(core.seed(cid, "mock", n)); parts, used = [], {}
+        R = random.Random(core.seed(cid, "mock", n)); parts, used, kinds = [], {}, {}; ending = lambda x: x.rsplit("_", 1)[-1]
         def pick(names, t):
             """A new question from one of the templates, the least used first."""
             for name in sorted(names, key=lambda x: (used.get(x, 0), R.random())):
+                if kinds.get(ending(name), 0) >= c.get("cap", {}).get(ending(name), 999): continue
                 got = core.fill(cid, t, [name], 1, lg, salt=f"m{n}.{used.get(name, 0)}", taken=taken, n=c.get("n", 4))
-                if got: used[name] = used.get(name, 0) + 1; got[0]["i"] = f"{used[name]}"; return got[0]
+                if got: used[name] = used.get(name, 0) + 1; kinds[ending(name)] = kinds.get(ending(name), 0) + 1; got[0]["i"] = f"{used[name]}"; return got[0]
             return None
         def slots(k, weights, only=None):
             ts = spread(weights, k, R); mix = plan.MIX[lv]; want = {d: round(k * mix[d - 1]) for d in (1, 2, 3)}; want[2] += k - sum(want.values()); res = []
@@ -181,6 +182,8 @@ def mocks(cid):
                 order = [(d, have(t, d)) for d in sorted((1, 2, 3), key=lambda d: (want[d] <= 0, -want[d]))]
                 # another kind of question is better than the same kind twice in one mock
                 if c.get("fresh"): order = [(d, [x for x in xs if not used.get(x)]) for d, xs in order] + order
+                # "deck": how often a question about ideas comes first
+                if "deck" in c and R.random() < c["deck"]: order = [(d, [x for x in xs if ending(x) == "deck" and not used.get(x) and want[d] > 0]) for d, xs in order] + order
                 for d, xs in order:
                     q = pick(xs, t) if xs else None
                     if q: want[d] -= 1; res.append(q); break

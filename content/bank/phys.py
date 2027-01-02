@@ -6,13 +6,14 @@ a forgotten square, a missing half, a product instead of a quotient.
 from .core import *
 import math
 
+BIG = 1e5   # from here on a number is written with a power of ten
 def n_(v):
     """A number the way it is written in physics: 12, 0.35, 2.4 \\times 10^{5}."""
     if isinstance(v, str): return v
     v = F(v).limit_denominator(10 ** 15) if not isinstance(v, F) else v
     if v == 0: return "0"
     a = abs(float(v))
-    if 1e-3 <= a < 1e5:
+    if 1e-3 <= a < BIG:
         s = f"{float(v):.6f}".rstrip("0").rstrip("."); return s
     e = math.floor(math.log10(a) + 1e-12); m = f"{float(v) / 10 ** e:.4f}".rstrip("0").rstrip(".")
     return (rf"{m} \times 10^{{{e}}}" if m not in ("1", "-1") else ("-" if m[0] == "-" else "") + rf"10^{{{e}}}")

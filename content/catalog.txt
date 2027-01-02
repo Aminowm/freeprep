@@ -124,8 +124,8 @@ The Living World, Ecosystems: Biomes; Nutrient cycles; Food webs; Productivity
 The Living World, Biodiversity: Ecosystem services; Island biogeography; Succession
 Populations: Survivorship; Carrying capacity; Demographic transition
 Earth Systems and Resources: Plate tectonics; Soil; Atmosphere; Watersheds; El Niño
-Land and Water Use: Agriculture; Irrigation; Pest control; Mining; Urbanization
-Energy Resources and Consumption: Fossil fuels; Nuclear; Solar; Wind; Energy conservation
+Land and Water Use: Agriculture; Irrigation; Pest control; Mining; Urbanization; Forests and fishing
+Energy Resources and Consumption: Fossil fuels; Nuclear; Solar; Wind; Energy conservation; Hydropower, geothermal and biomass
 Atmospheric Pollution: Smog; Thermal inversion; Indoor air; Acid rain
 Aquatic and Terrestrial Pollution: Dead zones; Bioaccumulation; Solid waste; Sewage treatment
 Global Change: Ozone; Climate change; Ocean acidification; Invasive species

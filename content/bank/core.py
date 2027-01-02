@@ -185,7 +185,10 @@ def key(q):
     if "g" in q: return q["s"] + repr(q["g"])
     return q["s"] if re.search(r"\d", q["s"]) else q["s"] + "|" + "|".join(sorted(map(str, q.get("c", []))))
 
-def fill(course, topic, names, count, langs, salt="p", taken=None, n=4):
+def held(name, k):
+    """Every second card of a deck is kept for the mocks: there are few of them, and practice would take them all."""
+    m = re.search(r"(\d+)$", k); return name.endswith("_deck") and bool(m) and int(m[1]) % 2 == 1
+def fill(course, topic, names, count, langs, salt="p", taken=None, n=4, hold=False):
     """`count` different questions for a topic, taking templates in turn."""
     taken = set() if taken is None else taken
     out, tries, dead = [], {x: 0 for x in names}, set()
@@ -196,7 +199,7 @@ def fill(course, topic, names, count, langs, salt="p", taken=None, n=4):
             while fails < 60:
                 i = tries[name]; tries[name] += 1
                 v = variant(name, course, salt, i, langs, n)
-                if v is None or key(v[langs[0]]) in taken or course.startswith("ap-") and len(v[langs[0]].get("c", "-----")) < n: fails += 1; continue
+                if v is None or key(v[langs[0]]) in taken or hold and held(name, key(v[langs[0]])) or course.startswith("ap-") and len(v[langs[0]].get("c", "-----")) < n: fails += 1; continue
                 taken.add(key(v[langs[0]])); out.append({"f": name, "i": i, "t": topic, "d": T[name][1], "q": v}); break
             else: dead.add(name)
     return out
