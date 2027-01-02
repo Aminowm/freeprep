@@ -57,7 +57,7 @@ export const gradeText = (g: number) => (g > 12 ? 'finished school' : String(g))
 export const describe = (e: { title: string }, topic: string, q: Question, a: Answer | undefined, passage?: string) => [
   `Exam: ${e.title}. Topic: ${topic}.`, passage && `Text:\n${passage.slice(0, 3000)}`, `Question:\n${q.s}`,
   'c' in q && `Choices: ${q.c.map((c, i) => `${String.fromCharCode(65 + i)}) ${c}`).join('; ')}`, q.g && `Graph data: ${JSON.stringify(q.g).slice(0, 900)}`,
-  `Verified right answer: ${q.k === 'open' ? q.a.join('; ') : keyText(q)}`, `Explanation of the site: ${q.e}`, `Student's answer: ${answerText(q, a) || 'none'}`,
+  `Verified right answer: ${q.k === 'open' ? q.a.join('; ') : keyText(q)}`, `Explanation of the site: ${q.e}`, `My answer: ${answerText(q, a) || 'none'}`,
 ].filter(Boolean).join('\n').slice(0, 8800)
 
 /** A whole mock in text. */
@@ -68,6 +68,6 @@ export function describeMock(m: Mock, ex: Exams, items: { course: string; q: Que
     `Mock level: ${m.d ? LEVEL[m.d] : 'unknown'}. Score ${m.score} of ${m.max} (${percent(m)}%). Time used: ${Math.round((m.secs ?? 0) / 60)} minutes. Left blank: ${wrong.filter((x) => x.a == null || x.a === '').length}.`,
     ...subs.map((s) => `${ex[s.course].title}: ${s.score}/${s.max}. By topic: ${Object.entries(s.topics).map(([t, [a, b]]) => `${topicName(ex[s.course], t)} ${a}/${b}`).join('; ')}.`),
     `Questions answered wrongly:`,
-    ...wrong.slice(0, 22).map(({ course, q, a }) => `- [${topicName(ex[course], q.t)}, level ${q.d}] ${q.s.replace(/\s+/g, ' ').slice(0, 170)} | right: ${keyText(q).slice(0, 60)} | student: ${(answerText(q, a) || 'blank').slice(0, 60)}`),
+    ...wrong.slice(0, 22).map(({ course, q, a }) => `- [${topicName(ex[course], q.t)}, level ${q.d}] ${q.s.replace(/\s+/g, ' ').slice(0, 170)} | right: ${keyText(q).slice(0, 60)} | I answered: ${(answerText(q, a) || 'blank').slice(0, 60)}`),
   ].join('\n').slice(0, 9000)
 }

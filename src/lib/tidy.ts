@@ -8,3 +8,5 @@ export const tidy = (text: string) => text
   .replace(/^#{1,6} +(.+)$/gm, (_, h: string) => '**' + h.replace(/\*\*/g, '') + '**')
   .replace(/^(-{3,}|\*{3,})$/gm, '')
   .replace(/^[*•] +/gm, '- ')
+  // A list right under a line of text is a block of its own.
+  .replace(/^(?![-|\s]|\d+\. )(.+)\n(?=- |\d+\. )/gm, '$1\n\n')
