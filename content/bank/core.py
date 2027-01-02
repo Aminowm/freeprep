@@ -95,7 +95,8 @@ def openq(stem, model, points, **kw): return dict(k="open", s=stem, e=model, a=p
 # A number such as 2 \\times 10^{5} that a template left outside of $...$.
 BARE = re.compile(r"\\\$|\$\$.+?\$\$|\$[^$]*\$|((?:-?\d+(?:\.\d+)? \\(?:times|cdot) )?10\^\{-?\d+\})", re.S)
 def fix(s, lang):
-    """Local habits: 3,5 and (2; 3) in Russian and Kazakh."""
+    """Local habits: 3,5 and (2; 3) in Russian and Kazakh. Programs between backquotes stay as they are."""
+    if "`" in s: return "".join(x if x[:1] == "`" else fix(x, lang) for x in re.split(r"(```[\s\S]*?```|`[^`\n]+`)", s))
     s = agree(re.sub(r"(?<!\{\})\^\{1\}", "", s), lang)
     if "^{" in s: s = BARE.sub(lambda m: f"${m[1]}$" if m[1] else m[0], s)
     if lang == 0: return re.sub(r"\b([Aa]) (?=(?:8|11|18|8\d|8\d\d)(?:\D|$))", r"\1n ", s.replace("§", ", "))
@@ -105,7 +106,7 @@ def fix(s, lang):
     return "$".join(parts)
 
 def numeric(s):
-    s = s.replace("$", "").replace("{,}", ".").replace("−", "-").strip()
+    s = s.replace("$", "").replace("{,}", ".").replace("−", "-").strip("` ")
     m = re.fullmatch(r"(-?)\\d?frac\{(\d+)\}\{(\d+)\}", s)
     if m: return (-1 if m[1] else 1) * int(m[2]) / int(m[3])
     m = re.match(r"^\\?\$?(-?\d+(?:[.,]\d+)?)(?:\D*)$", s.replace(r"\,", " "))
@@ -188,7 +189,7 @@ def fill(course, topic, names, count, langs, salt="p", taken=None, n=4):
     """`count` different questions for a topic, taking templates in turn."""
     taken = set() if taken is None else taken
     out, tries, dead = [], {x: 0 for x in names}, set()
-    while len(out) < count and len(dead) < len(names):
+    while len(out) < count and len(dead) < len(set(names)):
         for name in names:
             if name in dead or len(out) >= count: continue
             fails = 0

@@ -59,7 +59,10 @@ function question(q, at, topics, passages, seen) {
   else if (q.k === 'multi') need(q.a.length && q.a.every((a) => inside(a, q.c)), `${at}: answers are not among the choices`)
   else if (q.k === 'match') need(q.a.length === q.l.length && q.a.every((a) => inside(a, q.c)), `${at}: pairs do not fit`)
   else need(q.a.length && q.a.every(Boolean), `${at}: no answer`)
-  for (const text of [q.s, q.e, ...(q.c ?? []), ...(q.l ?? [])]) {
+  for (const raw of [q.s, q.e, ...(q.c ?? []), ...(q.l ?? [])]) {
+    // Programs between backquotes are shown as they are.
+    const text = raw.replace(/```\n[\s\S]*?\n```|`[^`\n]+`/g, 'code')
+    need(!text.includes('`'), `${at}: a backquote is not closed: ${raw}`)
     const plain = text.replace(/\\\$/g, '').replace(/\$\$([\s\S]+?)\$\$/g, (_, f) => { need(!/\$|[а-яә]{4}/i.test(f), `${at}: two formulas run together: ${text}`); return `$${f}$` })
     const bits = plain.split('$')
     for (let i = 0; i < bits.length; i += 2) need(!/\\[a-zA-Z]|[\^_]\{/.test(bits[i]), `${at}: a formula is outside of $: ${text}`)

@@ -150,7 +150,9 @@ BIOA = {
 FRQBI = [{"bq_enz": "3.1", "bq_cycle": "4.4", "bq_lac": "6.4", "bq_resp": "3.3", "bq_sig": "4.1", "bq_root": "8.3"}, {"br_rep": "8.2", "br_osm": "2.4", "br_light": "3.2", "br_mut": "6.5", "br_salt": "2.4", "br_temp": "3.1"},
  {"bs_perm": "2.2", "bs_selec": "7.1", "bs_auxin": "4.1", "bs_niche": "8.3", "bs_decomp": "8.1", "bs_bact": "7.1", "bs_pcrq": "6.6", "bs_ferm": "3.3", "bs_behav": "7.1", "bs_pred": "8.3"}, {"bt_fever": "4.2", "bt_mito": "5.3", "bt_frog": "7.4", "bt_cf": "2.3", "bt_epig": "6.4", "bt_sickle": "6.5", "bt_ozone": "8.3", "bt_polyp": "7.4", "bt_wolf": "8.3", "bt_plant": "3.2"},
  {"bu_dna": "5.1", "bu_web": "8.1", "bu_osm": "2.4", "bu_tree": "7.3", "bu_energy": "3.1", "bu_path": "4.1"}, {"bv_hw": "7.1", "bv_prom": "6.4", "bv_link": "5.3", "bv_inh": "3.1", "bv_aa": "7.2", "bv_pop": "8.2"}]
-def pre(p, names): return [f"{p}_{x}" for x in names.split()]
+def pre(p, names):
+    """Names with a common beginning; "sum*2" comes twice as often."""
+    xs = [(x.split("*") + ["1"])[:2] for x in names.split()]; return [f"{p}_{x}" for k in range(1, 4) for x, n in xs if int(n) >= k]
 # Economics: unit 1 is shared by the two courses.
 ECMI = {
  "1.1": pre("e11", "terms sets deck facts point curve shift sys"), "1.2": pre("e12", "next cash college line table shape ca_out ca_in oc terms gain deck facts"), "1.3": pre("m13", "net mbmc mu rule need bundle deck facts"),
@@ -240,6 +242,13 @@ ESAT = {
  "4.5": Q("h", "class iso burn carb deck") + Q("o", "class group name") + Q("m", "iron get deck") + ["es_ch_org"],
  "5.1": W("bc_org bc_mol bc_memb bc_level bc_true bc_mag bc_sv bm_proc bm_enz bm_true bm_osm bm_rate es_d_cell es_d_met es_bio_cell"), "5.2": W("bd_ph bd_mm bd_rep bd_true bd_chr bd_num bd_dna bd_gam bg_term bg_true bg_mono bg_who bg_inc bg_sex bg_blood bn_term bn_mut bn_acid bn_true bn_comp bn_charg bn_len be_term be_sel be_true es_d_div es_bio_gene"),
  "5.3": W("bh_horm bh_vit bh_org bh_nerv bh_sys bh_blood bh_true bh_card bh_food ba_feat ba_pulse es_d_man"), "5.4": W("bp_tis bp_flow bp_true bp_trans bk_term bk_rel bk_relx bk_role bk_fact bk_true bk_chain bk_ten bk_pop bo_cycle bo_co2 bo_acc es_d_plant es_d_sph")}
+# ---- AP Computer Science A ----
+CSA = {
+    "1.1": pre("j11", "type trace*2 concat*2 print swap decl esc deck facts"), "1.2": pre("j12", "int*2 mix*2 cast*2 comp digit avg round time neg over deck facts"), "1.3": pre("j13", "sub*2 idx nest cmp eq imm len pick*2 exc deck facts"), "1.4": pre("j14", "eval*2 rand range*2 rdbl prob form*2 type deck facts"), "1.5": pre("j15", "sig*2 nest*2 order obj alias*2 null deck facts"),
+    "2.1": pre("j21", "pick*2 two morgan*2 words count short*2 const deck facts"), "2.2": pre("j22", "chain*2 sep*2 mod nest brace max same*2 test str ret deck facts"), "2.3": pre("j23", "trace*3 count digits*2 out inf cond gcd first deck facts"), "2.4": pre("j24", "sum*2 out times*2 str*2 conv what*2 find deck facts"), "2.5": pre("j25", "count*3 tri*2 pick sum*2 str grow deck facts"),
+    "3.1": pre("j31", "pick*2 two default*2 shadow call*2 guard ref deck facts"), "3.2": pre("j32", "trace*2 pick*2 value*2 obj str head*2 self deck facts"), "3.3": pre("j33", "private*2 block*2 hide*2 where*2 same deck facts"), "3.4": pre("j34", "count*2 mix*2 call*2 ctx id choose deck facts"),
+    "4.1": pre("j41", "access loop*2 shift*2 pick*2 bounds each alias str deck facts"), "4.2": pre("j42", "ops*2 ret*2 loop*2 type pick*2 obj deck facts"), "4.3": pre("j43", "access sum*2 order*2 fill pick*2 change deck facts"), "4.4": pre("j44", "bin*2 pass*2 lin steps count merge deck facts"), "4.5": pre("j45", "ret*3 out*2 str calls base*2 arr deck facts"), "4.6": pre("j46", "sum*2 mix*2 line*2 split*2 type pick data deck facts")}
+FRQCSA = [{"qa_goal": "2.3", "qa_game": "2.4", "qa_num": "2.4", "qa_ticket": "2.2"}, {"qb_printer": "3.2", "qb_streak": "3.2", "qb_lock": "3.1", "qb_card": "3.1"}, {"qc_avg": "4.2", "qc_remove": "4.2", "qc_best": "4.2", "qc_new": "4.2"}, {"qd_row": "4.3", "qd_count": "4.3", "qd_near": "4.3", "qd_change": "4.3"}]
 def share(plan, *units):
     """The share of each unit in the exam, divided between its topics."""
     us = [t.split(".")[0] for t in plan]; return {t: units[int(t.split(".")[0]) - 1] / us.count(t.split(".")[0]) for t in plan}
@@ -256,6 +265,7 @@ COURSES = {
  "ap-biology": dict(langs=[0], plan=BIOA, apart=True, fresh=True, us=True, parts=[("Section I, multiple choice", 90, 60, share(BIOA, 9, 11, 13.5, 12, 9, 14, 17, 14.5)), ("Section II, free response", 90, 6, None)], frq=FRQBI),
  "ap-microeconomics": dict(langs=[0], plan=ECMI, apart=True, fresh=True, us=True, n=5, parts=[("Section I, multiple choice", 70, 60, share(ECMI, 13.5, 22.5, 23.5, 18.5, 11.5, 10.5)), ("Section II, free response", 60, 3, None)], frq=FRQMI),
  "ap-macroeconomics": dict(langs=[0], plan=ECMA, apart=True, fresh=True, us=True, n=5, parts=[("Section I, multiple choice", 70, 60, share(ECMA, 7.5, 14.5, 22, 20.5, 25, 11.5)), ("Section II, free response", 60, 3, None)], frq=FRQMA),
+ "ap-computer-science-a": dict(langs=[0], plan=CSA, apart=True, fresh=True, us=True, parts=[("Section I, multiple choice", 90, 42, share(CSA, 20, 30, 14, 35)), ("Section II, free response", 90, 4, None)], frq=FRQCSA),
  "ap-physics-2": dict(langs=[0], plan=PHY2, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHY2, 16.5, 16.5, 16.5, 11, 13.5, 13.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQ2),
  "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
@@ -282,5 +292,5 @@ COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, 
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
 ACT = {**act_eng.PLAN, **act_math.PLAN, **act_eng.READ, **act_sciq.PLAN}
 COURSES["act"] = dict(opt=[3, 0, 1], langs=[0], plan=ACT, apart=True, fresh=True, parts=[("English", 35, 50, act_eng.mock_english), ("Mathematics (calculator allowed)", 50, 45, {"2.1": 9, "2.2": 10, "2.3": 9, "2.4": 9, "2.5": 8}), ("Reading", 40, 36, act_eng.mock_reading), ("Science (optional)", 40, 40, act_sciq.mock_science)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_em phys_em2 phys_em3 phys_ent chem chem1 chem2 chem3 chem4 chem_ent chem_ap chem_ap2 chem_ap3 chem_ap4 chem_ap5 chem_ap6 bio bio1 bio2 bio3 bio4 bio_ent bio_ap bio_ap2 bio_ap3 bio_ap4 bio_ap5 econ econ_mi econ_mi2 econ_mi3 econ_mi4 econ_fr econ_ma econ_ma2 econ_fr2 tmua tmua_r tmua_p esat rw_words rw_gram rw_cards rw_evid act_eng act_sciq act_math")
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_em phys_em2 phys_em3 phys_ent chem chem1 chem2 chem3 chem4 chem_ent chem_ap chem_ap2 chem_ap3 chem_ap4 chem_ap5 chem_ap6 bio bio1 bio2 bio3 bio4 bio_ent bio_ap bio_ap2 bio_ap3 bio_ap4 bio_ap5 econ econ_mi econ_mi2 econ_mi3 econ_mi4 econ_fr econ_ma econ_ma2 econ_fr2 csa csa2 csa3 csa4 csa_fr tmua tmua_r tmua_p esat rw_words rw_gram rw_cards rw_evid act_eng act_sciq act_math")
 TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Химия": "Химия", "Биология": "Биология", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}

@@ -24,15 +24,16 @@ def number(t, comma):
 
 def chains(text, comma):
     """Pairs of neighbouring sides with the sign between them."""
+    text = re.sub(r"```[\s\S]*?```|`[^`\n]+`", " # ", text)      # programs are checked in Java
     for f in re.findall(r"(?<!\\)\$\$?(.+?)(?<!\\)\$", text.replace("$$", "$"), re.S):
         for part in re.split(r",\s|;|\\q?quad|\\Rightarrow|\\to|\\\\", f):
             s = re.split(r"(=|\\approx|≈)", part)
             for i in range(0, len(s) - 2, 2): yield s[i], s[i + 1], s[i + 2]
     plain = re.sub(r"(?<!\\)\$\$?.+?(?<!\\)\$\$?", " # ", text, flags=re.S)
     if comma: plain = re.sub(r"(?<=\d),(?=\d)", ".", plain)
-    for m in re.finditer(r"((?:[\d.()+×·: %−-]|\\\$)+?) ?([=≈]) ?((?:[\d.()+×·: %−-]|\\\$)+)", plain):
+    for m in re.finditer(r"((?:[\d.()+×·:/ %−-]|\\\$)+?) ?([=≈]) ?((?:[\d.()+×·:/ %−-]|\\\$)+)", plain):
         a = re.sub(r"^.*?[\d)%.]: |^ *[.:] ", "", m[1]).strip(" .:")
-        if re.search(r"[×·:+−]", a[1:]): yield a, m[2], m[3].strip(" .:,")
+        if re.search(r"[×·:/+−]", a[1:]): yield a, m[2], m[3].strip(" .:,")
 
 seen, wrong, rough = 0, collections.Counter(), collections.Counter(); show = {}
 for path in sorted(glob.glob(f"{ROOT}/q/*/*.json") + glob.glob(f"{ROOT}/mock/*/*.json")):

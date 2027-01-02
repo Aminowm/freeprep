@@ -4,7 +4,7 @@ import type { Answer, Question, Passage } from '@/lib/types'
 import { keyText } from '@/lib/answers'
 import { isRight, points } from '@/lib/grade'
 import { useT } from './I18n'
-import { Rich, inline } from './Rich'
+import { Choice, Rich, inline } from './Rich'
 import { Audio } from './Audio'
 import { GraphView } from './Graph'
 import { Icon } from './Icons'
@@ -39,7 +39,7 @@ export function QuestionView({ q, lang, value, onChange, shown }: { q: Question;
             const cls = shown ? (good ? 'ok' : on ? 'no' : '') : ''
             return (
               <button key={i} type="button" role={multi ? 'checkbox' : 'radio'} aria-checked={on} disabled={shown} className={`opt ${multi ? 'sq' : ''} ${cls}`} onClick={() => onChange(multi ? (on ? sel.filter((x) => x !== i) : [...sel, i].sort((a, b) => a - b)) : i)}>
-                <span className="key" aria-hidden="true">{KEYS[i]}</span><span>{inline(c)}</span>
+                <span className="key" aria-hidden="true">{KEYS[i]}</span><span><Choice text={c} /></span>
                 {shown && (good || on) ? <span><Icon name={good ? 'check' : 'close'} /><span className="vh">{good ? t('q.right') : t('q.wrong')}</span></span> : <span />}
               </button>
             )
