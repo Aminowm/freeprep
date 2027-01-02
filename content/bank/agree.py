@@ -73,18 +73,34 @@ RU = {k: (a, b, c) for k, a, b, c in (x.split() for x in """
 витков виток виток витка
 колебаний колебание колебание колебания
 оборотов оборот оборот оборота
+электронов электрон электрон электрона
+протонов протон протон протона
+нейтронов нейтрон нейтрон нейтрона
+нуклонов нуклон нуклон нуклона
+атомов атом атом атома
+вариантов вариант вариант варианта
+стаканов стакан стакан стакана
 """.strip().splitlines())}
-GEN = {"из", "около", "до", "от", "больше", "меньше", "среди", "для", "у", "менее", "более", "среднее", "сумма", "масса", "массы", "выборке", "ценой", "длина", "площадь", "после", "вместо", "без", "длиной", "длиною", "высотой", "весом", "массой", "выборка", "с", "объёмом", "группа", "и"}
-NUM = r"(\d+(?:[.,]\d+)?|\$\d+(?:(?:\.|\{,\})\d+)?\$)"
+GEN = {"из", "около", "до", "от", "больше", "меньше", "среди", "для", "у", "менее", "более", "среднее", "сумма", "масса", "массы", "выборке", "ценой", "длина", "площадь", "после", "вместо", "без", "длиной", "длиною", "высотой", "весом", "массой", "выборка", "с", "объёмом", "группа"}
+NUM = r"(\d+(?:[.,]\d+)?|\$\d+(?:(?:\.|\{,\})\d+)?\$|(?<== )\d+\$)"
 _ru = re.compile(r"(?:(\S+)\s+)?" + NUM + r" (" + "|".join(sorted(RU, key=len, reverse=True)) + r")\b")
+_before = re.compile(r"(\S+)\s+" + NUM + r" [а-яё]+")
+def _prep(m):
+    """The word that rules the case. After "и" it is the one before the number that came earlier: "из 3 мальчиков и 4 девочек"."""
+    prev = m[1]
+    if (prev or "").lower() != "и": return prev
+    last = None
+    for x in _before.finditer(m.string, 0, m.start(1)):
+        if x[1].lower() != "и": last = x[1]
+    return last or "из"
 def _rf(m):
-    prev, num, w = m[1], m[2], m[3]; n = num.strip("$").replace("{,}", ".").replace(",", "."); nom, acc, gen = RU[w]; head = (prev + " " if prev else "") + num + " "
+    prev, num, w = m[1], m[2], m[3]; rule = _prep(m); n = num.strip("$").replace("{,}", ".").replace(",", "."); nom, acc, gen = RU[w]; head = (prev + " " if prev else "") + num + " "
     if "." in n: return head + (w if w == "попытках" else gen)
     k = int(n); one = k % 10 == 1 and k % 100 != 11; few = k % 10 in (2, 3, 4) and k % 100 not in (12, 13, 14)
     if w == "попытках": return head + (nom if one else w)
-    if (prev or "").lower().strip("«(,.:;") in GEN: return head + (gen if one and w != "рабочих" else "рабочего" if one else w)
+    if (rule or "").lower().strip("«(,.:;") in GEN: return head + (gen if one and w != "рабочих" else "рабочего" if one else w)
     if w == "лет": return head + ("год" if one else "года" if few else "лет")
-    return head + (("рабочего" if w == "рабочих" else acc) if one and prev and prev.lower() in ("за", "через", "в", "на", "наберут", "выбрать", "выбирают", "выбрали", "взять", "опросили") else nom if one else gen if few else w)
+    return head + (("рабочего" if w == "рабочих" else acc) if one and rule and rule.lower() in ("за", "через", "в", "на", "наберут", "выбрать", "выбирают", "выбрали", "взять", "опросили") else nom if one else gen if few else w)
 def ru(s): return _ru.sub(_rf, s)
 
 # Kazakh: last spoken word of a number decides vowel harmony and the first consonant.
