@@ -82,6 +82,23 @@ PHYE = {
  "3.1": ELS + W("z_charge_multi"), "3.2": DCC + W("z_circ_multi z_match_res"), "3.3": MAG, "3.4": IND + W("z_match_el"),
  "4.1": OSC + W("z_match_osc"), "4.2": WAV + W("z_wave_multi"), "4.3": OPT + W("z_lens_multi"), "4.4": WOP + W("z_match_light"),
  "5.1": PHO + W("z_photo_multi"), "5.2": W("n_comp n_bohr n_charge n_idea") + NUC + W("z_nuc_multi z_match_nuc z_match_rays"), "5.3": W("a_planet a_kepler a_parallax a_light a_hubble a_wien a_height a_star a_mag a_syn z_match_sky")}
+# Chemistry: a letter for the subject, then the names of its templates.
+def Q(c, names): return [f"q{c}_{x}" for x in names.split()]
+CHA, CHP, CHB = Q("a", "parts ion conf outer unpair iso_e mean isotope find deck true"), Q("p", "find place trend order ionrad oxide percent deck"), Q("b", "type which row lattice polar formula name sigma shape hyb deck true")
+CHC, CHW, CHY = Q("c", "M nm V N atoms dens which mixgas deck"), Q("w", "el mass most emp hyd dens ore"), Q("y", "coef mass yield imp lim gasvol")
+CHS, CHR = Q("s", "w dil mix c dilc neut ph solub rho strong ions hyd ppt ionic deck"), Q("r", "rate vh law lech press K Kval eqm heat bond deck true")
+CHX, CHE = Q("x", "on which half agent is coef role deck"), Q("e", "prod which melt far amt cell deck")
+CHM, CHN, CHT, CHL = Q("m", "act disp acid h2 plate iron triv chain get deck"), Q("n", "chain anh oxt halo test gas deck"), Q("t", "type find class react prod"), Q("l", "sep prep collect glass deck true")
+CHH, CHO, CHZ, CHV = Q("h", "name draw class iso carb mark burn M react br deck"), Q("o", "class group name deg calc test chain deck"), Q("z", "triv ester calc react find deck"), Q("v", "name base pep calc react deck true")
+CHEC = {
+ "1.1": CHC + CHW, "1.2": CHT + Q("y", "coef mass lim yield") + ["qs_ionic", "qx_is"], "1.3": CHS,
+ "2.1": CHA, "2.2": CHP, "2.3": CHB, "2.4": CHR, "2.5": CHX + CHE, "3.1": CHM, "3.2": CHN,
+ "4.1": CHH, "4.2": CHO + CHZ + Q("v", "name base react deck"), "4.3": CHL + ["qn_test", "qn_gas"]}
+CHEE = {
+ "1.1": CHA + W("z_chatom_multi z_match_chconf"), "1.2": CHP, "1.3": CHB + W("z_chbond_multi z_match_chbond z_match_chname"), "1.4": CHR + W("z_cheq_multi"), "1.5": CHS + W("z_chsol_multi"),
+ "2.1": CHM + W("z_chreact_multi z_chacid_multi z_match_chtriv"), "2.2": CHN + W("z_choxide_multi z_match_chgas z_match_chion"), "2.3": CHX + W("z_chred_multi z_match_chox z_match_chtype"), "2.4": CHE + W("z_match_chel"),
+ "3.1": CHH + W("z_chiso_multi z_match_chgen"), "3.2": CHO + W("z_chorg_multi z_match_chclass"), "3.3": CHZ + W("z_match_chorgn"), "3.4": CHV,
+ "4.1": CHC + W("z_chmole_multi z_match_chM z_match_chcalc"), "4.2": CHW, "4.3": CHY}
 # The four kinds of free-response tasks of AP Physics 1, in the order of the exam.
 PHYF = [{"r_f_math1": "4.3", "r_f_math2": "3.3", "r_f_math3": "5.2"}, {"r_f_rep1": "1.3", "r_f_rep2": "7.3", "r_f_rep3": "4.2"}, {"r_f_lab1": "7.2", "r_f_lab2": "2.4", "r_f_lab3": "2.3"}, {"r_f_qual1": "6.3", "r_f_qual2": "4.1", "r_f_qual3": "8.2", "r_f_qual4": "6.4"}]
 
@@ -139,6 +156,8 @@ COURSES = {
  "ap-physics-2": dict(langs=[0], plan=PHY2, apart=True, fresh=True, parts=[("Section I, multiple choice", 80, 40, share(PHY2, 16.5, 16.5, 16.5, 11, 13.5, 13.5, 12.5)), ("Section II, free response", 100, 4, None)], frq=FRQ2),
  "csca-physics": dict(langs=[0], plan=PHYC, apart=True, parts=[("Physics", 60, 48, w(PHYC))]),
  "ent-physics": dict(langs=[1, 2], plan=PHYE, apart=True, parts=[("Физика", 100, 40, w(PHYE, u1=1.3))], ent=True, ctx={"y_road": "1.1", "y_sled": "1.2", "y_kettle": "2.3", "y_gas": "2.2", "y_circuit": "3.2", "y_pend": "4.1", "y_lens": "4.3", "y_decay": "5.2"}),
+ "csca-chemistry": dict(langs=[0], plan=CHEC, apart=True, fresh=True, parts=[("Chemistry", 60, 48, w(CHEC))]),
+ "ent-chemistry": dict(langs=[1, 2], plan=CHEE, apart=True, fresh=True, parts=[("Химия", 100, 40, w(CHEE))], ent=True, ctx={"y_salt": "1.5", "y_cyl": "4.1", "y_lime": "4.3", "y_hyd": "2.1", "y_elec": "2.4", "y_rate": "1.4", "y_fuel": "3.1", "y_vin": "3.3"}),
  "ap-calculus-ab": dict(langs=[0], plan=CALC, old="ap_calc", parts=[("Section I, Part A (no calculator)", 62, 29, w(CALC)), ("Section I, Part B (calculator allowed)", 38, 13, w(CALC)), ("Section II, free response", 90, 6, None)], frq=FRQ),
  "ap-precalculus": dict(langs=[0], plan=PREC, apart=True, parts=[("Section I, Part A (no calculator)", 65, 29, share(PREC, 35, 32, 33, 0)), ("Section I, Part B (calculator allowed)", 40, 13, share(PREC, 35, 32, 33, 0)), ("Section II, free response", 70, 4, None)], frq=FRQP),
  "tmua": dict(langs=[0], plan=TMUA, apart=True, fresh=True, up=True, n=5, parts=[("Paper 1: Applications of Mathematical Knowledge (no calculator)", 75, 20, {t: 4 for t in TMUA if t[0] == "1"}), ("Paper 2: Mathematical Reasoning (no calculator)", 75, 20, {**{t: 7 / 5 for t in TMUA if t[0] == "1"}, "2.1": 3, "2.2": 4, "2.3": 3, "2.4": 3})]),
@@ -158,5 +177,5 @@ COURSES["topik-1"] = dict(langs=[0], plan=topik.PLAN, old="topik1", apart=True, 
 COURSES["ielts"] = dict(langs=[0], plan=ielts.PLAN, old="ielts", apart=True, keepmock=True, per={"3.2": 150}, parts=[("Listening", 30, 40, ielts.mock_listening), ("Academic Reading", 60, 40, ielts.mock_reading), ("Writing", 60, 2, ielts_talk.mock_writing), ("Speaking", 14, 3, ielts_talk.mock_speaking)])
 ACT = {**act_eng.PLAN, **act_math.PLAN, **act_eng.READ, **act_sciq.PLAN}
 COURSES["act"] = dict(langs=[0], plan=ACT, apart=True, fresh=True, parts=[("English", 35, 50, act_eng.mock_english), ("Mathematics (calculator allowed)", 50, 45, {"2.1": 9, "2.2": 10, "2.3": 9, "2.4": 9, "2.5": 8}), ("Reading", 40, 36, act_eng.mock_reading), ("Science (optional)", 40, 40, act_sciq.mock_science)])
-MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent tmua tmua_r tmua_p rw_words rw_gram rw_cards rw_evid act_eng act_sciq act_math")
-TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}
+MODULES = W("algebra quad dataq geometry functions calc calc_bc series precalc stats mathlit phys phys2 phys3 phys_rot phys_c phys_ap2 phys_ap2b phys_ap2c phys_ap2d phys_ent chem chem1 chem2 chem3 chem4 chem_ent tmua tmua_r tmua_p rw_words rw_gram rw_cards rw_evid act_eng act_sciq act_math")
+TITLES_KK = {"Математика": "Математика", "Физика": "Физика", "Химия": "Химия", "Математическая грамотность": "Математикалық сауаттылық", "Грамотность чтения": "Оқу сауаттылығы", "История Казахстана": "Қазақстан тарихы"}

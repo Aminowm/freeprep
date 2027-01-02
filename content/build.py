@@ -9,7 +9,7 @@ from fractions import Fraction as F
 from multiprocessing import Pool
 warnings.filterwarnings("ignore")
 import extra
-from bank import core, mathlit, plan
+from bank import chem, core, mathlit, plan
 for m in plan.MODULES: importlib.import_module("bank." + m)
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT, SRC = ROOT / "public/data", ROOT / "src/data"
@@ -192,6 +192,7 @@ def main():
             if f.exists():
                 parts = re.split(r"^## (\d+\.\d+)\s*$", f.read_text(encoding="utf-8"), flags=re.M)[1:]
                 notes = {k: v.strip() for k, v in zip(parts[::2], parts[1::2])}
+                if "chemistry" in cid: notes = {k: chem.chem(v) for k, v in notes.items()}  # formulas in backquotes
                 assert set(notes) <= set(topics), (cid, set(notes) - set(topics))
                 dump(OUT / "notes" / f"{cid}{tail}.json", notes)
         low = {t: counts.get(t, 0) for t in topics if counts.get(t, 0) < PER_TOPIC}

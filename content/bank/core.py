@@ -92,9 +92,12 @@ def gap(stem, answers, why, **kw): return dict(k="text", s=stem, a=answers, e=wh
 def fixed(stem, choices, i, why, **kw): return dict(k="mc", s=stem, c=choices, a=i, e=why, **kw)
 def openq(stem, model, points, **kw): return dict(k="open", s=stem, e=model, a=points, **kw)
 
+# A number such as 2 \\times 10^{5} that a template left outside of $...$.
+BARE = re.compile(r"\\\$|\$\$.+?\$\$|\$[^$]*\$|((?:-?\d+(?:\.\d+)? \\(?:times|cdot) )?10\^\{-?\d+\})", re.S)
 def fix(s, lang):
     """Local habits: 3,5 and (2; 3) in Russian and Kazakh."""
     s = agree(re.sub(r"(?<!\{\})\^\{1\}", "", s), lang)
+    if "^{" in s: s = BARE.sub(lambda m: f"${m[1]}$" if m[1] else m[0], s)
     if lang == 0: return re.sub(r"\b([Aa]) (?=(?:8|11|18|8\d|8\d\d)(?:\D|$))", r"\1n ", s.replace("§", ", "))
     s = s.replace(r"\arctan", r"\arctg").replace(r"\tan", r"\tg").replace(r"\cot", r"\ctg")
     parts = s.replace("§", "; ").split("$")

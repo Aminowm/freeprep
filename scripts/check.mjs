@@ -60,7 +60,9 @@ function question(q, at, topics, passages, seen) {
   else if (q.k === 'match') need(q.a.length === q.l.length && q.a.every((a) => inside(a, q.c)), `${at}: pairs do not fit`)
   else need(q.a.length && q.a.every(Boolean), `${at}: no answer`)
   for (const text of [q.s, q.e, ...(q.c ?? []), ...(q.l ?? [])]) {
-    const bits = text.replace(/\\\$/g, '').split('$')
+    const plain = text.replace(/\\\$/g, '').replace(/\$\$([\s\S]+?)\$\$/g, (_, f) => { need(!/\$|[а-яә]{4}/i.test(f), `${at}: two formulas run together: ${text}`); return `$${f}$` })
+    const bits = plain.split('$')
+    for (let i = 0; i < bits.length; i += 2) need(!/\\[a-zA-Z]|[\^_]\{/.test(bits[i]), `${at}: a formula is outside of $: ${text}`)
     need(bits.length % 2, `${at}: a formula is not closed: ${text}`)
     for (let i = 1; i < bits.length; i += 2) {
       try { katex.renderToString(bits[i].replace(/\\([tc])g\b/g, '\\tan').replace(/\\arc(c?)tg\b/g, '\\arctan'), { throwOnError: true, strict: false }) } catch (x) { need(false, `${at}: ${x.message}`) }
