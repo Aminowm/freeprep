@@ -195,7 +195,7 @@ def fill(course, topic, names, count, langs, salt="p", taken=None, n=4):
             while fails < 60:
                 i = tries[name]; tries[name] += 1
                 v = variant(name, course, salt, i, langs, n)
-                if v is None or key(v[langs[0]]) in taken: fails += 1; continue
+                if v is None or key(v[langs[0]]) in taken or course.startswith("ap-") and len(v[langs[0]].get("c", "-----")) < n: fails += 1; continue
                 taken.add(key(v[langs[0]])); out.append({"f": name, "i": i, "t": topic, "d": T[name][1], "q": v}); break
             else: dead.add(name)
     return out

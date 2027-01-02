@@ -294,7 +294,7 @@ def _(R):
     f = fifths(R); nm = ["lowest fifth", "second fifth", "middle fifth", "fourth fifth", "highest fifth"]; w = R.choice(["cum", "top", "gap"]); i = R.randint(2, 4); t = table(["households by income", "share of total income"], [(a, pct(b)) for a, b in zip(nm, f)]); S = f"The table shows how the income of a country is shared.\n\n{t}\n\n"
     if w == "cum": return num(R, S + f"The Lorenz curve shows the share of income that goes to the poorest part of households. What is its height at {20 * i}% of households?", sum(f[:i]), [f[i - 1], 20 * i, sum(f[:i - 1]), 100 - sum(f[:i]), sum(f[:i + 1])], f"Add the shares from the bottom: {' + '.join(map(str, f[:i]))} = {sum(f[:i])}%. With full equality it would be {20 * i}%.", pct)
     if w == "top": return num(R, S + "What share of income goes to the richest 40% of households?", f[3] + f[4], [f[4], f[3], 40, 100 - f[3] - f[4], f[2] + f[3]], f"They are the two highest fifths: {f[3]}% + {f[4]}% = {f[3] + f[4]}%.", pct)
-    return num(R, S + "With full equality, how much larger would the share of the lowest fifth be?", 20 - f[0], [20, f[0], f[4] - 20, f[4] - f[0], 25 - f[0]], f"With full equality each fifth would get 20%. 20% − {f[0]}% = {20 - f[0]} percentage points.", lambda v: f"{dec(v)} percentage points")
+    return num(R, S + "With full equality, how much larger would the share of the lowest fifth be?", 20 - f[0], [20, f[0], f[4] - 20, f[4] - f[0], 25 - f[0]], f"With full equality each fifth would get 20%. 20% − {f[0]}% = {20 - f[0]} percentage point{'' if f[0] == 19 else 's'}.", lambda v: f"{dec(v)} percentage points")
 @tpl("m63_gini", 1)
 def _(R):
     g = R.sample(range(22, 65), 4); c = R.sample(LANDS, 4); hi = R.random() < .5; i = (max if hi else min)(range(4), key=lambda j: g[j])

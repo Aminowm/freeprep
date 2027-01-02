@@ -3,10 +3,11 @@ import math
 from .core import *
 from .bio_ap import lines, semi, up, terms1
 def dec(v):
-    v = F(v); s = f"{float(abs(v)):.2f}".rstrip("0").rstrip(".") if v.denominator > 1 else str(abs(int(v))); return ("−" if v < 0 else "") + s
+    v = F(v); s = f"{float(abs(v)):.{4 if 10000 % v.denominator == 0 else 2}f}".rstrip("0").rstrip(".") if v.denominator > 1 else str(abs(int(v))); return ("−" if v < 0 else "") + s
 def usd(v):
     v = F(v); return ("−" if v < 0 else "") + r"\$" + (f"{float(abs(v)):.2f}" if v.denominator > 1 else str(abs(int(v))))
-def bn(v): return usd(v) + " billion"
+def bn(v): v = F(v); return ("−" if v < 0 else "") + r"\$" + dec(abs(v)) + " billion"
+def mn(v): return bn(v).replace("billion", "million")
 def pct(v): return dec(v) + "%"
 def nice(v, d=100): return (F(v) * d).denominator == 1
 def num(R, stem, v, wrong, why, f=dec, neg=False, whole=False, **kw):
@@ -38,9 +39,11 @@ def facts5(name, level, about, text):
         if R.random() < .35: return mc(f"Which statement about {about} is **false**?", R.choice(fa), R.sample(tr, 4), "The other four statements are true.")
         return mc(f"Which statement about {about} is **true**?", R.choice(tr), R.sample(fa, 4), "Each of the other four statements contains a mistake.")
 WD = {1: "increases", -1: "decreases", 0: "does not change"}
+def many(p): h = re.split(r" (?:of|to|for|in|with|on|from|by) ", p)[0]; return h[-1] == "s" and h[-2:] != "ss"
+WP = {1: "increase", -1: "decrease", 0: "do not change"}
 def say(parts, code):
     """Two or three changes in one sentence; 2 means that the direction is unknown."""
-    a = [f"{p} {WD[c]}" if c != 2 else f"the change in {p} cannot be determined" for p, c in zip(parts, code)]; return up(a[0] + ", and " + a[1] if len(a) == 2 else ", ".join(a[:-1]) + ", and " + a[-1] if len(a) > 2 else a[0])
+    a = [f"{p} {(WP if many(p) else WD)[c]}" if c != 2 else f"the change in {p} cannot be determined" for p, c in zip(parts, code)]; return up(a[0] + ", and " + a[1] if len(a) == 2 else ", ".join(a[:-1]) + ", and " + a[-1] if len(a) > 2 else a[0])
 def move(R, stem, parts, code, why, zero=True, **kw):
     """What happens to two or three things: the choices are other combinations of directions."""
     code = tuple(code); n = len(code); pool = [()]
@@ -53,6 +56,9 @@ def move(R, stem, parts, code, why, zero=True, **kw):
 def graph(x, y, ls, tags, dots=(), xl="Q", yl="P"):
     """A graph with named lines: ls is a list of polylines, tags of (x, y, name)."""
     return dict(x=list(x), y=list(y), l=[[[float(a), float(b)] for a, b in p] for p in ls], t=[[float(a), float(b), s] for a, b, s in tags], xl=xl, yl=yl, **({"d": [[float(a), float(b)] for a, b in dots]} if dots else {}))
+def down(t, top=10.5, bot=1.7):
+    """A line with x + y = t that stays clear of the axis names, and the place for its name."""
+    x = min(9.4, t - bot); return [(max(0, t - top), min(top, t)), (x, t - x)], (x, t - x)
 def table(head, rows): return "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "\n".join("| " + " | ".join(str(x) for x in r) + " |" for r in rows)
 ONE = {"tons": "ton", "rolls": "roll", "loads": "load", "bags": "bag", "pairs": "pair", "tanks": "tank", "boxes": "box", "barrels": "barrel", "cars": "car", "computers": "computer", "bicycles": "bicycle", "phones": "phone", "toys": "toy"}
 def qty(v, u):
