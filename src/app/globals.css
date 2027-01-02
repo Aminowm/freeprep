@@ -149,6 +149,9 @@ textarea.input { padding-block: 0.65rem; resize: vertical; line-height: 1.5; }
   .main { padding: 1.35rem 1rem 3rem; }
 }
 .sheet { width: min(30rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.35rem; border: 0; border-radius: 14px; background: var(--paper); color: var(--ink); box-shadow: 0 20px 60px rgb(16 36 58 / 0.35); filter: brightness(calc(1 - var(--dim, 0))); }
+.sheet.ref { width: min(60rem, calc(100vw - 2rem)); overflow: auto; }
+.sheet.ref .rich { max-width: none; }
+.sheet.ref .between { position: sticky; top: -1.35rem; margin-top: -1.35rem; padding-block: 1.1rem 0.6rem; background: var(--paper); z-index: 1; }
 .sheet::backdrop { background: rgb(16 36 58 / 0.45); }
 @media (max-width: 860px) { .sheet.low { margin: auto auto 0; width: 100%; max-width: 100%; border-radius: 14px 14px 0 0; padding-bottom: calc(1.35rem + env(safe-area-inset-bottom)); } }
 
@@ -180,10 +183,12 @@ a:has(> .stamp) { text-decoration: none; }
 .rich th, .table th { font-weight: 650; border-bottom-color: var(--line-strong); }
 .scroll { overflow-x: auto; max-width: 100%; }
 /* Programs. Long lines scroll inside the block, and the page does not move. */
-code, .code, .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 0.92em; tab-size: 4; }
+code, pre.code, .mono { font-family: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 0.92em; tab-size: 4; }
 code:not(.code) { padding: 0.08em 0.3em; border-radius: 4px; background: var(--sunk); white-space: break-spaces; }
-.code { display: block; margin: 0; padding: 0.8rem 1rem; border-inline-start: 3px solid var(--sky); background: var(--sunk); line-height: 1.5; white-space: pre; overflow-x: auto; max-width: 100%; min-width: 0; text-align: left; }
+pre.code, code.code { display: block; margin: 0; padding: 0.8rem 1rem; border-inline-start: 3px solid var(--sky); background: var(--sunk); line-height: 1.5; white-space: pre; overflow-x: auto; max-width: 100%; min-width: 0; text-align: left; }
 .opt .code { padding: 0.1rem 0; border: 0; background: none; }
+/* On a phone a long line is broken, because a hidden end could change the answer. */
+@media (max-width: 640px) { pre.code, code.code { padding-inline: 0.7rem; font-size: 0.84em; white-space: pre-wrap; overflow-wrap: anywhere; } .opt code.code { padding-inline: 0; } }
 .opt code:not(.code) { padding: 0; background: none; }
 .opt > span { min-width: 0; }
 .stem, .rich > * { min-width: 0; }

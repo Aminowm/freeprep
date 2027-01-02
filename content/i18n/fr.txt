@@ -219,6 +219,8 @@ Marquée
 Terminer la section
 Terminer cette section ? Vous ne pourrez pas y revenir.
 Sans réponse : {n}
+Fiche de référence
+À l’examen réel, on reçoit une fiche semblable.
 Continuer à répondre
 Examen complet
 Moyenne de vos derniers examens blancs ({k}) : {n} %

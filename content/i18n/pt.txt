@@ -219,6 +219,8 @@ Marcada
 Encerrar a seção
 Encerrar esta seção? Não será possível voltar a ela.
 Sem resposta: {n}
+Folha de consulta
+Na prova real também há uma folha parecida.
 Continuar resolvendo
 Exame completo
 Média dos seus últimos simulados ({k}): {n}%

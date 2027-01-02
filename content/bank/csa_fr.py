@@ -8,7 +8,7 @@ from .csa4 import arr, arr2
 def task(stem, parts, pts): L_ = "abc"; one = len(parts) == 1; return openq(stem + "\n\n" + "\n\n".join(("" if one else f"**({L_[i]})** ") + q for i, (q, _a) in enumerate(parts)), "\n\n".join(("" if one else f"**({L_[i]})**\n\n") + a for i, (_q, a) in enumerate(parts)), pts)
 def ok(decl, code, want): CHK.append(([ded(d) for d in decl], ded(code), "eq", want, {})); return want
 def run_(decl, code): r = jrun(ded(code), [ded(d) for d in decl]); assert "!" not in r, (code, r); ok(decl, code, r); return r
-NOTE = "You may use the Java Quick Reference of the exam."
+NOTE = "You may use the Java reference sheet."
 # ---- question 1 ----
 @tpl("qa_goal", 2)
 def _(R):
@@ -35,7 +35,7 @@ def _(R):
     if not any(x[2] < 0 for x in rows) or int(r) < 5 or len(rows) < p: return None
     th = {3: "third", 4: "fourth", 5: "fifth"}[p]
     return task(f"The class `Game` is a part of a word game. {NOTE}\n\n" + J(cls("Game", "/** Returns the points of the given round. The first round has the number 1. The number can be negative. */\npublic int getPoints(int round) {\n    /* implementation not shown */\n}", "/** To be written in part (a) */\npublic int play(int rounds)", "/** To be written in part (b) */\npublic String hide(String word)", "// Other parts of the class are not shown.")), [
-        (f"Write the method `play`. It plays the rounds 1 to `rounds` and returns the final score. The rules are:\n\n- The score begins at 0, and the points of each round are added to it.\n- The points of every {th} round are multiplied by {q}.\n- If the score becomes negative after a round, it is set to 0.\n- If the score is {mx} or more after a round, the game ends at once.\n\nYou must call `getPoints`. For example, `play({n})` returns {r} for these data:\n\n" + table(["round", "`getPoints`", "points after the multiplication", "score"], rows), J(A)),
+        (f"Write the method `play`. It plays the rounds 1 to `rounds` and returns the final score. The rules are:\n\n- The score begins at 0, and the points of each round are added to it.\n- The points of every {th} round are multiplied by {q}.\n- If the score becomes negative after a round, it is set to 0.\n- If the score is {mx} or more after a round, the game ends at once.\n\nYou must call `getPoints`. For example, `play({n})` returns {r} for these data:\n\n" + table(["round", "`getPoints`", "points used", "score"], rows), J(A)),
         (f"Write the method `hide`. It returns the word with every letter except the first {'and the last one ' if two else 'one '}replaced with `{ch}`. Assume that the word has at least two letters. For example, `hide(\"{w}\")` returns `\"{v}\"`.", J(B))],
         ["(a) The loop goes over the rounds 1 to `rounds`", "(a) `getPoints` is called once in each round with the right argument", f"(a) Every {th} round is found with `%`, and its points are multiplied by {q}", "(a) A negative score is set to 0 after the addition", f"(a) The game ends at {mx} or more, and the score is returned in every case", "(b) The loop adds the sign the right number of times", "(b) The first letter " + ("and the last letter are" if two else "is") + " taken with `substring`, and the joined text is returned"])
 @tpl("qa_num", 2)

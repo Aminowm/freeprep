@@ -199,6 +199,8 @@
   "mock.finishSection": "Terminar la sección",
   "mock.finishAsk": "¿Terminar esta sección? No podrás volver a ella.",
   "mock.unanswered": "Sin responder: {n}",
+  "mock.ref": "Hoja de referencia",
+  "mock.refAbout": "En el examen real también dan una hoja parecida.",
   "mock.keep": "Seguir trabajando",
   "mock.full": "Examen completo",
   "mock.average": "Media de tus últimos simulacros ({k}): {n}%",

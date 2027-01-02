@@ -5,7 +5,7 @@ import { Head, LoadState } from '@/components/Shell'
 import { Stamp } from '@/components/Stamp'
 import { AiText } from '@/components/AiText'
 import { Mini } from '@/components/Mini'
-import { Rich } from '@/components/Rich'
+import { Choice, Rich } from '@/components/Rich'
 import { PassageView, QuestionView, Verdict } from '@/components/Question'
 import { describe, describeMock } from '@/lib/advice'
 import { byId, byIdKk, dirsOf, faceOf, inside, topicName } from '@/lib/catalog'
@@ -91,7 +91,7 @@ function Review({ r, kk, save, title, exam }: { r: Row; kk: boolean; save: strin
       {open && <div className="stack" style={{ gap: '1.25rem', paddingBlock: '1rem 1.5rem' }}>
         {p && <details><summary>{t('q.passage')}{p.title && `: ${p.title}`}</summary><PassageView p={p} lang={r.lang} /></details>}
         <QuestionView q={q} lang={r.lang} value={a} onChange={() => {}} shown />
-        {q.k === 'open' ? <>{a ? <div className="passage"><p className="small muted">{t('results.your')}</p><p style={{ whiteSpace: 'pre-wrap' }}>{String(a)}</p></div> : null}<div className="aside" lang={r.lang}><Rich text={q.e} /></div><ul className="rich facts" lang={r.lang}>{q.a.map((x) => <li key={x}>{x}</li>)}</ul></> : <Verdict q={q} value={a} lang={r.lang} />}
+        {q.k === 'open' ? <>{a ? <div className="passage"><p className="small muted">{t('results.your')}</p><p className={q.e.includes('```') ? 'mono' : ''} style={{ whiteSpace: 'pre-wrap' }}>{String(a)}</p></div> : null}<div className="aside" lang={r.lang}><Rich text={q.e} /></div><ul className="rich facts" lang={r.lang}>{q.a.map((x) => <li key={x}><Choice text={x} /></li>)}</ul></> : <Verdict q={q} value={a} lang={r.lang} />}
         <AiText mode="question" save={save} label={t('ai.simpler')} data={() => describe(exam, title, q, a, p?.text || p?.audio?.map((x) => x[1]).join('\n'))} />
         {q.k !== 'open' && <Mini course={course} lang={r.lang} kk={kk} q={q} />}
       </div>}</details></li>

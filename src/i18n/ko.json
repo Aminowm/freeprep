@@ -199,6 +199,8 @@
   "mock.finishSection": "영역 끝내기",
   "mock.finishAsk": "이 영역을 끝낼까요? 다시 돌아올 수 없습니다.",
   "mock.unanswered": "답하지 않은 문제: {n}",
+  "mock.ref": "참고 자료",
+  "mock.refAbout": "실제 시험에서도 비슷한 자료를 줍니다.",
   "mock.keep": "계속 풀기",
   "mock.full": "전체 시험",
   "mock.average": "최근 모의고사({k}회) 평균: {n}%",

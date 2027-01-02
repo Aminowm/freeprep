@@ -199,6 +199,8 @@
   "mock.finishSection": "Encerrar a seção",
   "mock.finishAsk": "Encerrar esta seção? Não será possível voltar a ela.",
   "mock.unanswered": "Sem resposta: {n}",
+  "mock.ref": "Folha de consulta",
+  "mock.refAbout": "Na prova real também há uma folha parecida.",
   "mock.keep": "Continuar resolvendo",
   "mock.full": "Exame completo",
   "mock.average": "Média dos seus últimos simulados ({k}): {n}%",

@@ -199,6 +199,8 @@
   "mock.finishSection": "结束本部分",
   "mock.finishAsk": "要结束这一部分吗？结束后无法返回。",
   "mock.unanswered": "未作答：{n}",
+  "mock.ref": "参考资料",
+  "mock.refAbout": "真正的考试也会提供类似的参考页。",
   "mock.keep": "继续答题",
   "mock.full": "完整考试",
   "mock.average": "最近几次模拟（{k}）的平均成绩：{n}%",

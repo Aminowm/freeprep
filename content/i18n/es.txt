@@ -219,6 +219,8 @@ Marcada
 Terminar la sección
 ¿Terminar esta sección? No podrás volver a ella.
 Sin responder: {n}
+Hoja de referencia
+En el examen real también dan una hoja parecida.
 Seguir trabajando
 Examen completo
 Media de tus últimos simulacros ({k}): {n}%

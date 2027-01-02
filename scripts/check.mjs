@@ -27,6 +27,11 @@ for (const e of exams) {
   if (!e.deep) continue
   const notes = read(`public/data/notes/${e.id}.json`)
   for (const t of topics) need(notes[t], `${e.id} ${t}: no notes`)
+  if (e.ref) {
+    const text = read(`public/data/ref/${e.id}.json`).text, formula = /\$\$([\s\S]+?)\$\$|\$([^$\n]+)\$/g
+    for (const f of text.matchAll(formula)) { try { katex.renderToString(f[1] ?? f[2], { throwOnError: true, strict: false }) } catch (x) { need(false, `${e.id} sheet: ${x.message}`) } }
+    need(!/[$\\{}]/.test(text.replace(formula, '').replace(/`[^`]*`/g, '')), `${e.id} sheet: a formula is not closed`)
+  }
   for (const tail of e.kk && exists(`public/data/q/${e.id}/1.1.kk.json`) ? ['.json', '.kk.json'] : ['.json']) {
     const seen = new Set()
     for (const t of topics) {

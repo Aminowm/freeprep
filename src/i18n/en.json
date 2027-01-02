@@ -199,6 +199,8 @@
   "mock.finishSection": "Finish the section",
   "mock.finishAsk": "Finish this section? You will not be able to return to it.",
   "mock.unanswered": "Unanswered: {n}",
+  "mock.ref": "Reference sheet",
+  "mock.refAbout": "The real exam gives a similar sheet.",
   "mock.keep": "Keep working",
   "mock.full": "Full exam",
   "mock.average": "Average of your latest mocks ({k}): {n}%",

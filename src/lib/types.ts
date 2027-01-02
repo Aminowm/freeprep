@@ -11,6 +11,8 @@ export type Exam = {
   questions?: number
   /** Own questions, notes and a timed mock exist on this site. */
   deep?: boolean
+  /** The real exam gives a sheet with formulas, and the site has one too. */
+  ref?: boolean
   /** Practice questions per topic, mock questions excluded. */
   bank?: Record<string, number>
   /** Difficulty of each mock. Mock 1 is the first number. */

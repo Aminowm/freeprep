@@ -6,6 +6,7 @@ import { Head, LoadState } from '@/components/Shell'
 import { Icon } from '@/components/Icons'
 import { PassageView, QuestionView } from '@/components/Question'
 import { OpenTask } from '@/components/OpenTask'
+import { Rich } from '@/components/Rich'
 import { Choose } from '@/components/Dirs'
 import { dirsOf, faceOf, inside } from '@/lib/catalog'
 import { useExams } from '@/lib/exams'
@@ -13,7 +14,7 @@ import { isEmpty, isRight, maxPoints, points } from '@/lib/grade'
 import { mockByKey, mockFiles, runKey, type MockDef } from '@/lib/mocks'
 import { useStore, type Mock } from '@/lib/store'
 import type { Answer, MockData, Passage, Question } from '@/lib/types'
-import { useMockFiles } from '@/lib/useCourse'
+import { getJson, useMockFiles } from '@/lib/useCourse'
 import { Hard } from './Mocks'
 
 type Run = { sec: number; at: number; ends: number; began: number; used: number; answers: Record<string, Answer>; marked: string[]; /** Chosen sections, if the exam has a choice. */ parts?: number[] }
@@ -84,6 +85,7 @@ function Player({ m, kk, sections, run, setRun, done }: { m: MockDef; kk: boolea
   const sec = sections[run.sec]
   const { course, lang: qLang, q, p } = sec.items[run.at]
   const [left, setLeft] = useState(() => Math.max(0, run.ends - Date.now()))
+  const sheet = useExams().ex[course].ref
   const ask = useRef<HTMLDialogElement>(null)
   const over = useRef(false)
   const box = useRef<HTMLDivElement>(null)
@@ -139,7 +141,7 @@ function Player({ m, kk, sections, run, setRun, done }: { m: MockDef; kk: boolea
         {p && <PassageView key={q.p} p={p} lang={qLang} exam />}
         <div className="stack">
           <div className="between"><p className="num" style={{ fontWeight: 650 }}>{t('of', { a: run.at - from + 1, b: to - from })}</p>
-            <button type="button" className="btn quiet" aria-pressed={marked} onClick={() => setRun({ ...run, marked: marked ? run.marked.filter((x) => x !== q.id) : [...run.marked, q.id] })}><Icon name="flag" />{marked ? t('mock.marked') : t('mock.mark')}</button></div>
+            <span className="row" style={{ gap: 0 }}>{sheet && <Sheet key={course} course={course} />}<button type="button" className="btn quiet" aria-pressed={marked} onClick={() => setRun({ ...run, marked: marked ? run.marked.filter((x) => x !== q.id) : [...run.marked, q.id] })}><Icon name="flag" />{marked ? t('mock.marked') : t('mock.mark')}</button></span></div>
           <QuestionView key={q.id} q={q} lang={qLang} value={run.answers[q.id]} onChange={put} />
           {q.k === 'open' && <OpenTask key={q.id} q={q} lang={qLang} exam onText={(x) => put(x.trim() ? x : null)} onDone={() => {}} />}
           <div className="row"><button type="button" className="btn line" disabled={run.at === 0} onClick={() => go(run.at - 1)}>{t('back')}</button>
@@ -154,4 +156,21 @@ function Player({ m, kk, sections, run, setRun, done }: { m: MockDef; kk: boolea
         <div className="row"><button type="button" className="btn" onClick={() => { ask.current?.close(); finish() }}>{t(last ? 'mock.finishAll' : 'mock.finishSection')}</button><button type="button" className="btn line" onClick={() => ask.current?.close()}>{t('mock.keep')}</button></div></div></dialog>
     </div>
   )
+}
+
+/** The sheet with formulas that the real exam gives as well. */
+function Sheet({ course }: { course: string }) {
+  const { t } = useT()
+  const box = useRef<HTMLDialogElement>(null)
+  const [text, setText] = useState('')
+  const [bad, setBad] = useState(false)
+  const show = () => { setBad(false); box.current?.showModal(); getJson<{ text: string }>(`/data/ref/${course}.json`).then((x) => setText(x.text), () => setBad(true)) }
+  return <>
+    <button type="button" className="btn quiet" aria-haspopup="dialog" onClick={show}><Icon name="learn" />{t('mock.ref')}</button>
+    <dialog ref={box} className="sheet ref" aria-labelledby="ref" onClick={(e) => { if (e.target === box.current) box.current?.close() }}><div className="stack">
+      <div className="between"><h2 id="ref">{t('mock.ref')}</h2><button type="button" className="btn line" onClick={() => box.current?.close()}>{t('close')}</button></div>
+      <p className="small muted">{t('mock.refAbout')}</p>
+      {text ? <div lang="en"><Rich text={text} /></div> : <p className="muted" role="status">{t(bad ? 'loadError' : 'loading')}</p>}
+    </div></dialog>
+  </>
 }

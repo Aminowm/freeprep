@@ -4,7 +4,7 @@ Practice:  public/data/q/<course>/<topic>.json   {items, passages}
 Mocks:     public/data/mock/<course>/<n>.json    {d, parts: [{title, minutes, items}], passages}
 Kazakh versions of the ЕНТ courses end in .kk.json.
 """
-import hashlib, importlib, json, pathlib, random, re, shutil, sys, warnings
+import math, hashlib, importlib, json, pathlib, random, re, shutil, sys, warnings
 from fractions import Fraction as F
 from multiprocessing import Pool
 warnings.filterwarnings("ignore")
@@ -117,6 +117,24 @@ def finish(it, lang, prefix, num, uk=False, west=False):
     if uk == "us": q = {k: american(z) if k in ("s", "e", "c", "p", "g", "l", "a") else z for k, z in q.items()}
     elif uk: q = {k: british(z) if k in ("s", "e", "c", "p", "g", "l") else z for k, z in q.items()}
     return {"id": f"{prefix}{it['f']}.{it['i']}", "f": it["f"], "t": it["t"], "d": it["d"], **q}
+
+def sheet(text):
+    """A sheet of formulas. The tables of critical values are calculated."""
+    def chi(x, k):      # share above x
+        t = z = 1.0 / math.gamma(k / 2 + 1)
+        for i in range(1, 400): t *= x / 2 / (k / 2 + i); z += t
+        return 1 - z * (x / 2) ** (k / 2) * math.exp(-x / 2)
+    def tail(x, k):     # share above x, Simpson's rule
+        c = math.exp(math.lgamma((k + 1) / 2) - math.lgamma(k / 2)) / math.sqrt(k * math.pi) if k else 1 / math.sqrt(2 * math.pi); f = lambda u: c * (1 + u * u / k) ** (-(k + 1) / 2) if k else c * math.exp(-u * u / 2); h = x / 400
+        return .5 - h / 3 * sum((1 if i in (0, 400) else 4 if i % 2 else 2) * f(i * h) for i in range(401))
+    def find(f, want):
+        a, b = 0.0, 200.0
+        for _ in range(60): m = (a + b) / 2; a, b = (m, b) if f(m) > want else (a, m)
+        return a
+    text = text.replace("{chi}\n", "".join(f"| {p} | " + " | ".join(f"{find(lambda x: chi(x, k), p):.2f}" for k in range(1, 9)) + " |\n" for p in (.05, .01)))
+    text = text.replace("{tstar}\n", "".join(f"| {k or '$z$'} | " + " | ".join(f"{find(lambda x: tail(x, k), (1 - c) / 2):.3f}" for c in (.9, .95, .98, .99)) + " |\n" for k in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 20, 25, 30, 40, 50, 100, 0)))
+    ms = [f"{x.en} {x.sym} {float(x.a):g}" for x in sorted(chem.EL.values(), key=lambda x: x.z)]; rows = ["| " + " | ".join((ms + [""] * 3)[i:i + 3]) + " |" for i in range(0, len(ms), 3)]
+    return text.replace("{masses}", "\n".join(["| element, mass | element, mass | element, mass |", "|---|---|---|", *rows]))
 
 def lift_passages(items, extra=None):
     """Texts live once per file; questions point at them."""
@@ -246,6 +264,8 @@ def main():
                 if "chemistry" in cid or cid in ("ent-biology", "esat"): notes = {k: chem.chem(v) for k, v in notes.items()}  # formulas in backquotes
                 assert set(notes) <= set(topics), (cid, set(notes) - set(topics))
                 dump(OUT / "notes" / f"{cid}{tail}.json", notes)
+        f = ROOT / "content/ref" / f"{cid}.md"      # the sheet that the real exam gives as well
+        if f.exists(): e["ref"] = True; dump(OUT / "ref" / f"{cid}.json", {"text": american(sheet(f.read_text(encoding="utf-8")))})
         low = {t: counts.get(t, 0) for t in topics if counts.get(t, 0) < PER_TOPIC}
         print(f"{cid:16} {sum(counts.values()):5} practice, mocks {len(e.get('levels', []))}, fewer than {PER_TOPIC}: {low or '-'}")
     if len(only) == len(plan.COURSES): dump(SRC / "catalog.json", cat)
